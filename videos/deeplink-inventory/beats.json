@@ -1,0 +1,12 @@
+[
+  { "scene": 1, "text": "This is the Deeplink Inventory." },
+  { "scene": 1, "text": "It's a menu of every place a link can open inside YouVersion." },
+  { "scene": 1, "text": "No need to remember any tricky link formats." },
+  { "scene": 2, "text": "Search for what you need," },
+  { "scene": 2, "text": "or browse the categories." },
+  { "scene": 3, "text": "Pick a destination, like Open a passage." },
+  { "scene": 4, "text": "Fill in the details it asks for, such as the version, book, and chapter." },
+  { "scene": 5, "text": "Then create the link." },
+  { "scene": 5, "text": "Copy the URL, or download the QR code to print and share." },
+  { "scene": 5, "text": "Every tap is tracked, so you can see exactly how it performs." }
+]

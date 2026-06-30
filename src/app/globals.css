@@ -1,0 +1,1048 @@
+@import "tailwindcss";
+@plugin '@tailwindcss/forms';
+@plugin '@tailwindcss/typography';
+
+/*
+ * Drive Tailwind's `dark:` variant from the `.dark` class (toggled by
+ * next-themes) instead of the default `prefers-color-scheme` media query.
+ * Without this, `dark:` utilities follow the OS setting while our token-based
+ * `.dark {}` overrides follow the toggle — so picking "Light" on a dark-mode OS
+ * left `dark:`-styled surfaces (e.g. the nav header) dark while the rest of the
+ * page went light.
+ */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * Design tokens mirror Bible.com (YouVersion): near-black #121212, brand red #FF3D4D,
+ * Tailwind gray scale for borders/muted text, white/warm-white surfaces, border-first depth.
+ * Type: Inter for everything (UI/body and display headings), self-hosted via next/font/google
+ * (exposed as --font-inter in layout.tsx). Inter's tall x-height reads larger at the same size,
+ * so it improves legibility over the previous grotesk. Fallbacks degrade to the system UI stack.
+ */
+
+@theme {
+  /* Semantic palette */
+  --color-cream: #f6f7f8;
+  --color-charcoal: #121212;
+  /* Slightly darker than #5f5f5d for AAA contrast on white (~7:1) — easier to read. */
+  --color-muted: #52514f;
+  --color-off-white: #f9fafb;
+  --color-border-passive: #e5e7eb;
+  --color-border: #e5e7eb;
+  --color-ring-blue: rgba(59, 130, 246, 0.5);
+
+  /* Brand (Bible.com): signature red + warm peach accent */
+  --color-brand: #ff3d4d;
+  --color-brand-hover: #f03b3b;
+  --color-peach: #f8cb94;
+  --color-warm-white: #fcfafa;
+  --color-ink: #121212;
+  --color-on-ink: #fcfafa;
+
+  /* Legacy aliases — map to design system for gradual TSX migration */
+  --color-yv-red: #ff3d4d;
+  --color-warm-neutral: #f6f7f8;
+  --color-warm-neutral-dark: #121212;
+  --color-gray-2: #f9fafb;
+  --color-gray-5: #f6f7f8;
+  --color-gray-10: #e5e7eb;
+  --color-gray-15: #d1d5db;
+  --color-gray-20: #9ca3af;
+  --color-gray-25: #5f5f5d;
+  --color-gray-30: #5f5f5d;
+  --color-gray-35: #474545;
+  --color-gray-40: #353333;
+  --color-gray-45: #232121;
+  --color-gray-48: #121212;
+  --color-gray-50: #121212;
+  --color-orange-10: #faeceb;
+  --color-orange-20: #e59f9a;
+  --color-orange-30: #ca3e35;
+  --color-orange-40: #7a2629;
+  --color-green-10: #eef6f0;
+  --color-green-30: #57a16c;
+  --color-teal-10: #e6f2f3;
+  --color-teal-30: #007b89;
+  --color-blue-10: #e7f2fd;
+  --color-blue-30: #3d79c2;
+  --color-purple-10: #f2eef3;
+  --color-purple-30: #79518a;
+  --color-amber-10: #FEF5EB;
+  --color-amber-30: #975C11;
+  --color-green-40: #346148;
+
+  --font-sans:
+    var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  /* Headings now use Inter too; alias kept so existing .yv-heading-* rules need no churn. */
+  --font-serif: var(--font-sans);
+}
+
+:root {
+  color-scheme: light;
+
+  --yv-brand: #ff3d4d;
+  --yv-brand-hover: #f03b3b;
+  --yv-brand-tint: rgba(255, 61, 77, 0.08);
+
+  --yv-background: #ffffff;
+  --yv-surface: #ffffff;
+  --yv-surface-strong: #fcfafa;
+  --yv-surface-card: #ffffff;
+  --yv-surface-muted: rgba(18, 18, 18, 0.04);
+  --yv-border: #e5e7eb;
+  --yv-border-interactive: rgba(18, 18, 18, 0.4);
+  --yv-border-strong: rgba(18, 18, 18, 0.4);
+  --yv-text: #121212;
+  --yv-text-soft: #52514f;
+  --yv-text-faint: #52514f;
+  --yv-button-text-on-dark: #fcfafa;
+  --yv-focus-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+  --yv-inset-button:
+    rgba(255, 255, 255, 0.2) 0px 0.5px 0px 0px inset, rgba(0, 0, 0, 0.2) 0px 0px 0px 0.5px inset,
+    rgba(0, 0, 0, 0.05) 0px 1px 2px 0px;
+
+  --yv-radius-micro: 4px;
+  --yv-radius-standard: 6px;
+  --yv-radius-compact: 8px;
+  --yv-radius-card: 12px;
+  --yv-radius-container: 16px;
+  --yv-radius-pill: 9999px;
+}
+
+.dark {
+  color-scheme: dark;
+
+  --color-charcoal: #f4f4f5;
+  --color-muted: #a1a1aa;
+  --color-cream: #27272a;
+  --color-off-white: #fafafa;
+  --color-border-passive: #3f3f46;
+  --color-border: #3f3f46;
+  --color-warm-white: #18181b;
+  --color-ink: #e4e4e7;
+  --color-on-ink: #18181b;
+
+  --yv-background: #18181b;
+  --yv-surface: #1f1f23;
+  --yv-surface-strong: #232328;
+  --yv-surface-card: #1f1f23;
+  --yv-surface-muted: rgba(255, 255, 255, 0.04);
+  --yv-border: #3f3f46;
+  --yv-text: #f4f4f5;
+  --yv-text-soft: #a1a1aa;
+  --yv-text-faint: #a1a1aa;
+
+  --color-amber-10: #3d2800;
+  --color-amber-30: #e8b15a;
+  --color-green-40: #6ec98a;
+
+  /* Info (blue) + warning (orange) surface tokens used by admin info cards —
+     flip to dark backgrounds with light text so they don't render as bright
+     panels on the dark page. */
+  --color-blue-10: #14253a;
+  --color-blue-30: #7fb0e8;
+  --color-orange-10: #3a1f1d;
+  --color-orange-20: #5c3a37;
+  --color-orange-40: #e8a59f;
+}
+
+html {
+  background: var(--yv-background);
+}
+
+body {
+  min-height: 100vh;
+  background: var(--yv-background);
+  color: var(--yv-text);
+  font-family: var(--font-sans);
+  font-weight: 400;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+
+::selection {
+  background: color-mix(in srgb, var(--color-charcoal) 12%, transparent);
+}
+
+@layer base {
+  /* In @layer base so Tailwind `text-*` utilities on <a> (e.g. Next Link) win in the cascade. */
+  a {
+    color: inherit;
+  }
+}
+
+body.cursor-wait,
+body.cursor-wait * {
+  cursor: wait !important;
+}
+
+body.cursor-fetching,
+body.cursor-fetching * {
+  cursor: wait !important;
+}
+
+body.cursor-fetching {
+  cursor:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='10' stroke='%231c1c1c' stroke-width='2' fill='none' stroke-dasharray='31.416' stroke-dashoffset='31.416'%3E%3Canimate attributeName='stroke-dashoffset' values='31.416;0;31.416' dur='1s' repeatCount='indefinite'/%3E%3C/circle%3E%3C/svg%3E")
+      12 12,
+    wait !important;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+.shimmer-text {
+  display: inline-block;
+  background: linear-gradient(
+    90deg,
+    rgba(18, 18, 18, 0.35) 0%,
+    rgba(18, 18, 18, 0.35) 35%,
+    rgba(18, 18, 18, 0.75) 50%,
+    rgba(18, 18, 18, 0.35) 65%,
+    rgba(18, 18, 18, 0.35) 100%
+  );
+  background-size: 200% 100%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shimmer 2s ease-in-out infinite;
+  font-weight: 600;
+}
+
+/*
+ * Motion system — pure CSS feedback for async states (fetching, searching, loading)
+ * and entrances. Every animation here is gated off by the prefers-reduced-motion
+ * rule at the bottom of this file; `both` fill modes ensure end states stay visible.
+ */
+
+@keyframes yv-sweep {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes yv-rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes yv-scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes yv-pop {
+  0% {
+    transform: scale(0.4);
+  }
+  60% {
+    transform: scale(1.15);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes yv-toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes yv-dots {
+  0% {
+    content: "";
+  }
+  25% {
+    content: ".";
+  }
+  50% {
+    content: "..";
+  }
+  75% {
+    content: "...";
+  }
+}
+
+@keyframes yv-progress-drain {
+  from {
+    transform: scaleX(1);
+  }
+  to {
+    transform: scaleX(0);
+  }
+}
+
+.yv-skeleton {
+  position: relative;
+  overflow: hidden;
+  background: rgba(18, 18, 18, 0.08);
+  border-radius: var(--yv-radius-micro);
+}
+
+.yv-skeleton::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.65), transparent);
+  animation: yv-sweep 1.6s ease-in-out infinite;
+}
+
+.yv-rise-in {
+  animation: yv-rise-in 300ms ease-out both;
+}
+
+.yv-scale-in {
+  animation: yv-scale-in 150ms ease-out both;
+}
+
+.yv-pop {
+  animation: yv-pop 250ms cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+.yv-toast-in {
+  animation: yv-toast-in 250ms ease-out both;
+}
+
+.yv-dots::after {
+  content: "";
+  display: inline-block;
+  width: 1.2em;
+  text-align: left;
+  animation: yv-dots 1.2s steps(1) infinite;
+}
+
+/* Banner needs relative+hidden for the drain bar; modifier avoids touching .yv-banner globally. */
+.yv-banner-animated {
+  position: relative;
+  overflow: hidden;
+}
+
+.yv-notif-progress {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  height: 2px;
+  background: currentColor;
+  opacity: 0.3;
+  transform-origin: start;
+  animation: yv-progress-drain linear both;
+}
+
+.yv-card-lift {
+  transition:
+    transform 150ms ease,
+    box-shadow 150ms ease,
+    border-color 150ms ease,
+    background-color 150ms ease;
+}
+
+.yv-card-lift:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(18, 18, 18, 0.08);
+}
+
+/* Animated collapse via the grid-template-rows 0fr→1fr trick (no measured heights). */
+.yv-collapse {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition:
+    grid-template-rows 300ms ease,
+    opacity 300ms ease;
+}
+
+.yv-collapse > * {
+  overflow: hidden;
+  min-height: 0;
+}
+
+.yv-collapse-open {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.yv-shell {
+  margin: 0 auto;
+  width: 100%;
+  max-width: 1200px;
+  padding: 0 24px 56px;
+}
+
+.yv-page {
+  padding-top: 32px;
+}
+
+.yv-page-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.yv-kicker {
+  color: rgba(252, 251, 248, 0.72);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+}
+
+.yv-kicker-light {
+  color: var(--yv-text-faint);
+}
+
+.yv-eyebrow {
+  color: var(--yv-text-faint);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.yv-panel {
+  border: 1px solid var(--yv-border);
+  border-radius: var(--yv-radius-card);
+  background: var(--yv-surface-card);
+  box-shadow: none;
+}
+
+.yv-panel-muted {
+  border: 1px solid var(--yv-border);
+  border-radius: var(--yv-radius-card);
+  background: var(--yv-surface-muted);
+}
+
+/* Panel with a thin brand-red inline-start accent — the recurring, restrained brand cue. */
+.yv-panel-accent {
+  border: 1px solid var(--yv-border);
+  border-inline-start: 3px solid var(--yv-brand);
+  border-radius: var(--yv-radius-card);
+  background: var(--yv-surface-card);
+}
+
+/* Brand hero panel — the bold red gradient moment, matching PageHero. */
+.yv-panel-dark {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--yv-radius-container);
+  background: linear-gradient(to bottom right, #ff3d4d, #fb4a52, #f8a86b);
+  color: #fcfafa;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+.yv-panel-dark::after {
+  content: "";
+  position: absolute;
+  top: -5rem;
+  /* Decorative blur blob — physical `right` is intentional; mirroring would look wrong. */
+  right: -4rem;
+  width: 16rem;
+  height: 16rem;
+  pointer-events: none;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.15);
+  filter: blur(40px);
+}
+
+.yv-heading-xl {
+  font-family: var(--font-serif);
+  font-size: clamp(2.5rem, 5.5vw, 4rem);
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  font-weight: 600;
+}
+
+.yv-heading-lg {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 3vw, 3rem);
+  line-height: 1.1;
+  letter-spacing: -0.015em;
+  font-weight: 600;
+}
+
+.yv-heading-md {
+  font-family: var(--font-serif);
+  font-size: clamp(1.4rem, 2vw, 2rem);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  font-weight: 600;
+}
+
+.yv-lead {
+  max-width: 48rem;
+  color: rgba(252, 251, 248, 0.82);
+  font-size: 1.125rem;
+  line-height: 1.38;
+  font-weight: 400;
+}
+
+.yv-lead-light {
+  color: var(--yv-text-soft);
+}
+
+.yv-stat-card {
+  border: 1px solid rgba(252, 251, 248, 0.14);
+  border-radius: var(--yv-radius-card);
+  background: rgba(252, 251, 248, 0.05);
+  padding: 18px;
+}
+
+.yv-stat-label {
+  color: rgba(252, 251, 248, 0.62);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.yv-stat-value {
+  margin-top: 10px;
+  font-family: var(--font-serif);
+  font-size: 2.1rem;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  font-weight: 600;
+}
+
+.yv-stat-copy {
+  margin-top: 8px;
+  color: rgba(252, 251, 248, 0.72);
+  font-size: 0.88rem;
+  line-height: 1.45;
+  font-weight: 400;
+}
+
+.yv-section {
+  padding: 28px;
+}
+
+.yv-section-tight {
+  padding: 22px;
+}
+
+.yv-section-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.yv-divider {
+  height: 1px;
+  width: 100%;
+  background: var(--yv-border);
+}
+
+.yv-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.yv-label {
+  color: var(--yv-text);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.yv-subtle {
+  color: var(--yv-text-faint);
+  font-size: 0.78rem;
+  line-height: 1.45;
+}
+
+.yv-input,
+.yv-select,
+.yv-textarea,
+.yv-editor {
+  width: 100%;
+  border: 1px solid var(--yv-border);
+  border-radius: var(--yv-radius-standard);
+  background: var(--yv-surface);
+  color: var(--yv-text);
+  box-shadow: none;
+  transition:
+    border-color 150ms ease,
+    box-shadow 150ms ease,
+    background-color 150ms ease;
+}
+
+.yv-input,
+.yv-select,
+.yv-editor {
+  min-height: 48px;
+  padding: 12px 16px;
+}
+
+.yv-textarea {
+  min-height: 120px;
+  padding: 12px 16px;
+}
+
+.yv-input::placeholder,
+.yv-textarea::placeholder {
+  color: #5f5f5d;
+}
+
+.yv-input:focus,
+.yv-select:focus,
+.yv-textarea:focus,
+.yv-editor:focus,
+.yv-editor:focus-within {
+  outline: none;
+  border-color: rgba(59, 130, 246, 0.45);
+  box-shadow:
+    0 0 0 2px rgba(59, 130, 246, 0.5),
+    var(--yv-focus-shadow);
+  background: var(--yv-surface);
+}
+
+.yv-button-primary,
+.yv-button-brand,
+.yv-button-secondary,
+.yv-button-ghost,
+.yv-button-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: var(--yv-radius-standard);
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+  padding: 8px 16px;
+  min-height: 40px;
+  transition:
+    opacity 150ms ease,
+    background-color 150ms ease,
+    border-color 150ms ease,
+    color 150ms ease,
+    box-shadow 150ms ease,
+    transform 100ms ease;
+}
+
+/* Tactile press feedback shared by every clickable yv control. */
+.yv-button-primary:active:not(:disabled),
+.yv-button-brand:active:not(:disabled),
+.yv-button-secondary:active:not(:disabled),
+.yv-button-ghost:active:not(:disabled),
+button.yv-pill:active:not(:disabled),
+button.yv-chip:active:not(:disabled),
+button.yv-tab:active:not(:disabled),
+.yv-toolbar-button:active:not(:disabled),
+.yv-segmented-option:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.yv-button-primary {
+  border: none;
+  background: var(--color-ink);
+  color: var(--color-on-ink);
+  box-shadow: var(--yv-inset-button);
+}
+
+.yv-button-primary:hover:not(:disabled) {
+  opacity: 0.92;
+}
+
+.yv-button-primary:focus-visible {
+  outline: none;
+  box-shadow: var(--yv-inset-button), var(--yv-focus-shadow);
+}
+
+.yv-button-primary:active:not(:disabled) {
+  opacity: 0.8;
+}
+
+.yv-button-brand {
+  border: none;
+  background: var(--yv-brand);
+  color: var(--yv-button-text-on-dark);
+}
+
+.yv-button-brand:hover:not(:disabled) {
+  background: var(--yv-brand-hover);
+}
+
+.yv-button-brand:focus-visible {
+  outline: none;
+  box-shadow: var(--yv-focus-shadow);
+}
+
+.yv-button-brand:active:not(:disabled) {
+  opacity: 0.85;
+}
+
+.yv-button-secondary {
+  border: 1px solid var(--yv-border-interactive);
+  background: transparent;
+  color: var(--yv-text);
+}
+
+.yv-button-secondary:hover:not(:disabled) {
+  opacity: 0.85;
+}
+
+.yv-button-secondary:focus-visible {
+  outline: none;
+  box-shadow: var(--yv-focus-shadow);
+}
+
+.yv-button-ghost {
+  border: 1px solid var(--yv-border);
+  background: var(--yv-surface);
+  color: var(--yv-text);
+}
+
+.yv-button-ghost:hover:not(:disabled) {
+  opacity: 0.85;
+}
+
+.yv-button-ghost:focus-visible {
+  outline: none;
+  box-shadow: var(--yv-focus-shadow);
+}
+
+.yv-button-link {
+  padding-inline: 0;
+  min-height: auto;
+  border: none;
+  background: transparent;
+  color: var(--yv-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.yv-button-link:hover:not(:disabled) {
+  opacity: 0.85;
+}
+
+.yv-button-link:focus-visible {
+  outline: none;
+  box-shadow: var(--yv-focus-shadow);
+  border-radius: 2px;
+}
+
+.yv-button-primary:disabled,
+.yv-button-brand:disabled,
+.yv-button-secondary:disabled,
+.yv-button-ghost:disabled,
+.yv-button-link:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.yv-pill,
+.yv-chip,
+.yv-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: var(--yv-radius-pill);
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.5;
+  /* Keep every tab on a single line so longer localized labels (e.g. Spanish
+     "Colecciones de planes") don't wrap and make pills different heights. */
+  white-space: nowrap;
+}
+
+.yv-pill {
+  padding: 10px 14px;
+  border: 1px solid var(--yv-border);
+  background: var(--yv-surface);
+  color: var(--yv-text-soft);
+}
+
+.yv-chip {
+  padding: 8px 12px;
+  background: rgba(18, 18, 18, 0.06);
+  color: var(--yv-text);
+  border: 1px solid transparent;
+}
+
+.yv-tab {
+  padding: 10px 16px;
+  border: 1px solid var(--yv-border);
+  background: var(--yv-surface);
+  color: var(--yv-text-soft);
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+.yv-tab-active {
+  background: var(--color-ink);
+  color: var(--color-on-ink);
+  border-color: var(--color-ink);
+  box-shadow: none;
+}
+
+/* Segmented control — single pill housing equal-weight view options. */
+.yv-segmented {
+  display: inline-flex;
+  align-items: stretch;
+  gap: 4px;
+  padding: 4px;
+  border: 1px solid var(--yv-border);
+  border-radius: var(--yv-radius-pill);
+  background: var(--yv-surface-muted);
+}
+
+.yv-segmented-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: var(--yv-radius-pill);
+  background: transparent;
+  color: var(--yv-text-soft);
+  font-size: 0.92rem;
+  font-weight: 400;
+  line-height: 1.4;
+  white-space: nowrap;
+  transition:
+    background-color 150ms ease,
+    color 150ms ease,
+    box-shadow 150ms ease,
+    transform 100ms ease;
+}
+
+.yv-segmented-option:hover:not(:disabled):not(.yv-segmented-active) {
+  color: var(--yv-text);
+  background: rgba(18, 18, 18, 0.05);
+}
+
+.yv-segmented-option:focus-visible {
+  outline: none;
+  box-shadow: var(--yv-focus-shadow);
+}
+
+.yv-segmented-option:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.yv-segmented-active {
+  background: var(--color-ink);
+  color: var(--color-on-ink);
+  box-shadow: var(--yv-inset-button);
+}
+
+.yv-segmented-count {
+  font-size: 0.78rem;
+  opacity: 0.7;
+}
+
+/* Numbered journey badge — brand red marks the live step, charcoal outline otherwise. */
+.yv-step-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  border: 1.5px solid var(--yv-border-strong);
+  border-radius: var(--yv-radius-pill);
+  color: var(--yv-text);
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.yv-step-badge-active {
+  border-color: var(--yv-brand);
+  background: var(--yv-brand);
+  color: #fcfafa;
+}
+
+.yv-code {
+  border: 1px solid var(--yv-border);
+  border-radius: var(--yv-radius-compact);
+  background: rgba(18, 18, 18, 0.94);
+  color: rgba(252, 251, 248, 0.92);
+  font-family: ui-monospace, "SFMono-Regular", monospace;
+}
+
+.yv-card-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.yv-result-card {
+  border: 1px solid var(--yv-border);
+  border-radius: var(--yv-radius-card);
+  background: var(--yv-surface-card);
+  padding: 18px;
+}
+
+.yv-result-card-accent {
+  border-color: rgba(18, 18, 18, 0.18);
+  background: rgba(18, 18, 18, 0.03);
+}
+
+.yv-banner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-radius: var(--yv-radius-standard);
+  padding: 14px 16px;
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+
+.yv-banner-info {
+  border: 1px solid rgba(61, 121, 194, 0.18);
+  background: rgba(231, 242, 253, 0.9);
+  color: #29537a;
+}
+
+.yv-banner-success {
+  border: 1px solid rgba(87, 161, 108, 0.18);
+  background: rgba(238, 246, 240, 0.96);
+  color: #346148;
+}
+
+.yv-banner-error {
+  border: 1px solid rgba(202, 62, 53, 0.18);
+  background: rgba(250, 236, 235, 0.96);
+  color: #7a2629;
+}
+
+.yv-banner-warning {
+  border: 1px solid rgba(151, 92, 17, 0.18);
+  background: rgba(254, 245, 235, 0.96);
+  color: #975C11;
+}
+
+.dark .yv-banner-warning {
+  border: 1px solid rgba(232, 177, 90, 0.18);
+  background: rgba(61, 40, 0, 0.96);
+  color: #e8b15a;
+}
+
+.yv-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.yv-toolbar-button {
+  border: 1px solid var(--yv-border);
+  border-radius: var(--yv-radius-pill);
+  background: var(--yv-surface);
+  color: var(--yv-text-soft);
+  font-size: 0.78rem;
+  font-weight: 400;
+  padding: 10px 14px;
+  transition:
+    background-color 150ms ease,
+    border-color 150ms ease,
+    color 150ms ease,
+    opacity 150ms ease;
+}
+
+.yv-toolbar-button:hover {
+  background: rgba(18, 18, 18, 0.04);
+  color: var(--yv-text);
+}
+
+.yv-toolbar-button-active {
+  background: var(--color-ink);
+  border-color: var(--color-ink);
+  color: var(--color-on-ink);
+}
+
+.yv-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(18, 18, 18, 0.4);
+  backdrop-filter: blur(8px);
+}
+
+.yv-modal {
+  width: 100%;
+  max-width: 540px;
+  overflow: hidden;
+  border: 1px solid var(--yv-border);
+  border-radius: var(--yv-radius-card);
+  background: var(--yv-surface-card);
+  box-shadow: var(--yv-focus-shadow);
+}
+
+.yv-modal-header,
+.yv-modal-body,
+.yv-modal-footer {
+  padding: 20px 22px;
+}
+
+.yv-modal-header {
+  border-bottom: 1px solid var(--yv-border);
+}
+
+.yv-modal-footer {
+  border-top: 1px solid var(--yv-border);
+}
+
+@media (max-width: 900px) {
+  .yv-shell {
+    padding: 0 16px 48px;
+  }
+
+  .yv-page {
+    padding-top: 24px;
+  }
+
+  .yv-section {
+    padding: 22px;
+  }
+}
+
+/*
+ * Kill all motion for users who request it. Fill-mode `both` animations land on
+ * their end state, so nothing is left invisible or mid-transition.
+ */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

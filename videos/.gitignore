@@ -1,0 +1,7 @@
+# Generated narration + render artifacts (the deliverable MP4s live in /public/tutorials)
+**/narration.wav
+**/timings.js
+**/out/
+**/.tts-tmp/
+**/node_modules/
+.hyperframes/

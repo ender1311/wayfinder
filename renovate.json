@@ -1,0 +1,45 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended"],
+  "automerge": false,
+  "automergeType": "pr",
+  "platformAutomerge": true,
+  "packageRules": [
+    {
+      "description": "Auto-merge patch updates after 3 days of stability",
+      "matchUpdateTypes": ["patch"],
+      "automerge": true,
+      "automergeType": "pr",
+      "platformAutomerge": true,
+      "minimumReleaseAge": "3 days"
+    },
+    {
+      "description": "Auto-merge vulnerability alerts immediately — later rule overrides minimumReleaseAge above",
+      "isVulnerabilityAlert": true,
+      "automerge": true,
+      "automergeType": "pr",
+      "platformAutomerge": true,
+      "minimumReleaseAge": "0 days"
+    },
+    {
+      "description": "Group all Bun version bumps together",
+      "matchPackageNames": ["bun", "oven/bun"],
+      "groupName": "bun"
+    },
+    {
+      "description": "Group React ecosystem updates",
+      "matchPackageNames": ["react", "react-dom", "@types/react", "@types/react-dom"],
+      "groupName": "react"
+    },
+    {
+      "description": "Group Tailwind ecosystem updates",
+      "matchPackageNames": [
+        "tailwindcss",
+        "@tailwindcss/forms",
+        "@tailwindcss/typography",
+        "@tailwindcss/postcss"
+      ],
+      "groupName": "tailwindcss"
+    }
+  ]
+}

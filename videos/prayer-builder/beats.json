@@ -1,0 +1,12 @@
+[
+  { "scene": 1, "text": "Meet the Prayer Builder." },
+  { "scene": 1, "text": "Write a prayer once, and share it as a link that opens right inside the Bible app." },
+  { "scene": 2, "text": "First, choose your language." },
+  { "scene": 3, "text": "Give your prayer a short, clear title." },
+  { "scene": 4, "text": "Then write the prayer itself." },
+  { "scene": 4, "text": "Use the toolbar to make text bold, add bullets, or clean up the formatting." },
+  { "scene": 5, "text": "Want to track it? Add a source, medium, and campaign." },
+  { "scene": 5, "text": "These are optional, but handy for your reports." },
+  { "scene": 6, "text": "When you're happy, copy the deep link," },
+  { "scene": 6, "text": "or create a short Branch link to share anywhere." }
+]

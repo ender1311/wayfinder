@@ -1,0 +1,121 @@
+workflow:
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'
+    - if: '$CI_PIPELINE_SOURCE == "web"'
+    - when: never
+
+stages:
+  - prepare
+  - validate
+  - deploy
+
+default:
+  image: oven/bun:1.3.2
+  interruptible: true
+
+variables:
+  BUN_INSTALL_CACHE_DIR: .bun/install/cache
+  NEXT_TELEMETRY_DISABLED: "1"
+  NODE_OPTIONS: "--max-old-space-size=4096"
+
+install:
+  stage: prepare
+  script:
+    - bun install --frozen-lockfile
+  cache:
+    key:
+      files:
+        - bun.lock
+    paths:
+      - .bun/install/cache
+      - node_modules
+    policy: push
+
+audit:
+  stage: validate
+  cache:
+    key:
+      files:
+        - bun.lock
+    paths:
+      - .bun/install/cache
+      - node_modules
+    policy: pull
+  script:
+    - bun install --frozen-lockfile
+    - bun audit --level=high
+
+lint:
+  stage: validate
+  cache:
+    key:
+      files:
+        - bun.lock
+    paths:
+      - .bun/install/cache
+      - node_modules
+    policy: pull
+  script:
+    - bun install --frozen-lockfile
+    - bun run lint
+
+typecheck:
+  stage: validate
+  cache:
+    key:
+      files:
+        - bun.lock
+    paths:
+      - .bun/install/cache
+      - node_modules
+    policy: pull
+  script:
+    - bun install --frozen-lockfile
+    - bun run typecheck
+
+test:
+  stage: validate
+  timeout: 10m
+  cache:
+    key:
+      files:
+        - bun.lock
+    paths:
+      - .bun/install/cache
+      - node_modules
+    policy: pull
+  script:
+    - bun install --frozen-lockfile
+    - bun run test
+
+.vercel_deploy:
+  stage: deploy
+  needs:
+    - lint
+    - typecheck
+    - test
+    - audit
+  before_script:
+    - bun install --frozen-lockfile
+    - test -n "$VERCEL_TOKEN" || (echo "Missing VERCEL_TOKEN" && exit 1)
+    - test -n "$VERCEL_ORG_ID" || (echo "Missing VERCEL_ORG_ID" && exit 1)
+    - test -n "$VERCEL_PROJECT_ID" || (echo "Missing VERCEL_PROJECT_ID" && exit 1)
+
+deploy_preview:
+  extends: .vercel_deploy
+  script:
+    - bunx vercel pull --yes --environment=preview --token="$VERCEL_TOKEN"
+    - bunx vercel build --token="$VERCEL_TOKEN"
+    - bunx vercel deploy --prebuilt --token="$VERCEL_TOKEN"
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event" && $VERCEL_TOKEN && $VERCEL_ORG_ID && $VERCEL_PROJECT_ID'
+
+deploy_production:
+  extends: .vercel_deploy
+  script:
+    - bunx vercel pull --yes --environment=production --token="$VERCEL_TOKEN"
+    - bunx vercel build --prod --token="$VERCEL_TOKEN"
+    - bunx vercel deploy --prebuilt --prod --token="$VERCEL_TOKEN"
+  rules:
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH && $VERCEL_TOKEN && $VERCEL_ORG_ID && $VERCEL_PROJECT_ID'

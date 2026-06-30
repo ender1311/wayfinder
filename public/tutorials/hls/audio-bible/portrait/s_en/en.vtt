@@ -1,0 +1,26 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:07.500
+The Audio Bible tool builds listening links for a passage across many languages at once.
+
+2
+00:00:08.000 --> 00:00:16.500
+Pick the book, chapter, and verses — here, John chapter 3 verse 16.
+
+3
+00:00:17.000 --> 00:00:25.000
+Choose your languages with the Top, Core, or All presets.
+
+4
+00:00:25.500 --> 00:00:32.500
+Add a campaign name to keep your tracking organized.
+
+5
+00:00:33.000 --> 00:00:40.500
+Open the Braze Liquid tab to get a template for every language.
+
+6
+00:00:41.000 --> 00:00:46.500
+Copy it, and it's ready to drop into your campaign.
+

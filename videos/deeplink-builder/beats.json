@@ -1,0 +1,15 @@
+[
+  { "scene": 1, "text": "This is the Deep Link Builder." },
+  { "scene": 1, "text": "It turns any YouVersion content into a link and a QR code you can share." },
+  { "scene": 2, "text": "Start by giving your link a campaign name." },
+  { "scene": 2, "text": "Type it in the Campaign box. That's how you'll recognize it in your reports later." },
+  { "scene": 3, "text": "Next, open the Template menu." },
+  { "scene": 3, "text": "Pick where the link should go: a Bible passage, a reading plan, a prayer, and more." },
+  { "scene": 4, "text": "If you chose a passage, build it here." },
+  { "scene": 4, "text": "Choose the version, the book, the chapter, and the verses." },
+  { "scene": 5, "text": "Want extra tracking? Tick Add additional U T M parameters.", "caption": "Want extra tracking? Tick “Add additional UTM parameters”." },
+  { "scene": 5, "text": "Then add a source and medium, like newsletter and email." },
+  { "scene": 6, "text": "And just like that, your link and QR code are ready." },
+  { "scene": 6, "text": "Copy the link, download the QR code, or create a short Branch link to track every tap." },
+  { "scene": 6, "text": "And that's it. Your shareable link is ready to go." }
+]

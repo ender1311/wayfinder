@@ -1,0 +1,1711 @@
+{
+  "localeNames": {
+    "en": "Inglês",
+    "es": "Espanhol",
+    "fr": "Francês",
+    "pt-BR": "Português (Brasil)",
+    "de": "Alemão",
+    "af": "Africâner",
+    "ar": "Árabe"
+  },
+  "login": {
+    "loadingKicker": "Ferramentas de crescimento YouVersion",
+    "welcomeHeading": "Bem-vindo ao Wayfinder.",
+    "welcomeLead": "Deeplinks prontos, descoberta de planos e fluxos de oração em um só lugar.",
+    "loadingHeading": "Carregando seu espaço de trabalho",
+    "loadingBody": "Verificando sua sessão do YouVersion.",
+    "kicker": "Wayfinder by YouVersion",
+    "heading": "Crie caminhos de campanha confiáveis com menos atrito.",
+    "lead": "O Wayfinder oferece às equipes internas um lugar consistente para gerar links Branch, empacotar experiências de oração e inspecionar coleções de planos em todos os idiomas.",
+    "pillBranch": "Criação de Branch",
+    "pillQr": "Exportações QR",
+    "pillPlans": "Navegação em planos",
+    "statDirectLabel": "Direto",
+    "statDirectValue": "Links",
+    "statDirectCopy": "Da ideia de campanha ao destino compartilhável.",
+    "statGlobalLabel": "Global",
+    "statGlobalValue": "Planos",
+    "statGlobalCopy": "Coleções e idiomas em um fluxo pesquisável.",
+    "statReadyLabel": "Pronto",
+    "statReadyValue": "Oração",
+    "statReadyCopy": "Crie uma vez, valide o comprimento e publique limpo.",
+    "eyebrow": "Acesso interno",
+    "signInHeading": "Entre no seu espaço de trabalho",
+    "accountHelp": "Use sua conta de trabalho YouVersion (<domains></domains>) para acessar o Wayfinder.",
+    "featureTruthTitle": "Uma fonte de verdade",
+    "featureTruthBody": "O espaço de trabalho redesenhado mantém a geração de links, a criação de orações e a descoberta de planos em um único sistema.",
+    "featureSpeedTitle": "Construído para a velocidade de campanha",
+    "featureSpeedBody": "Gere resultados que você pode copiar, visualizar ou enviar para ferramentas downstream imediatamente.",
+    "unauthorized": "Sua conta não está autorizada a usar esta aplicação.",
+    "signInButton": "Entrar com Google",
+    "signingIn": "Entrando...",
+    "secureAccess": "Acesso seguro apenas para membros da equipe YouVersion",
+    "proverbs": "Wayfinder é inspirado em Provérbios 3:6: um caminho mais claro para o conteúdo."
+  },
+  "common": {
+    "language": "Idioma",
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "cancel": "Cancelar",
+    "save": "Salvar",
+    "loading": "Carregando",
+    "moreInfo": "Mais informações"
+  },
+  "tutorials": {
+    "playVideo": "Reproduzir vídeo",
+    "title": "Tutoriais",
+    "heroTitle": "Aprenda o Wayfinder em um minuto",
+    "lead": "Tutoriais curtos e amigáveis para cada ferramenta. Assista um e experimente você mesmo — cada clipe dura menos de um minuto, com narração e legendas.",
+    "guideCount": "{count, plural, one {# guia · ative o som para narração} other {# guias · ative o som para narração}}",
+    "orientationLabel": "Orientação do vídeo",
+    "landscape": "Paisagem",
+    "portrait": "Retrato",
+    "items": {
+      "deeplink-builder": {
+        "title": "Construtor de DeepLink",
+        "blurb": "Transforme qualquer conteúdo do YouVersion em um link compartilhável e código QR.",
+        "steps": [
+          "Dê um nome de Campanha ao seu link.",
+          "Escolha um Modelo — uma passagem, plano, oração e mais.",
+          "Monte a passagem: versão, livro, capítulo, versículos.",
+          "Opcionalmente adicione parâmetros de rastreamento UTM.",
+          "Copie o link, baixe o QR ou crie um link Branch."
+        ]
+      },
+      "plan-collections": {
+        "title": "Coleções de Planos",
+        "blurb": "Explore planos de leitura do YouVersion em todos os idiomas e salve seus favoritos.",
+        "steps": [
+          "Escolha um conjunto de coleções, ou insira seu ID e pressione Obter coleções.",
+          "Filtre por idioma com pesquisa ou predefinições.",
+          "Alterne entre as visualizações de Coleções e Planos.",
+          "Adicione à Minha lista, ou Atualize este conjunto para os dados mais recentes."
+        ]
+      },
+      "prayer-builder": {
+        "title": "Construtor de Oração",
+        "blurb": "Escreva uma oração e compartilhe-a como um link que abre dentro do aplicativo da Bíblia.",
+        "steps": [
+          "Escolha seu idioma.",
+          "Adicione um título de oração curto e claro.",
+          "Escreva a oração usando a barra de formatação.",
+          "Opcionalmente adicione fonte UTM, meio e campanha.",
+          "Copie o link profundo ou crie um link Branch curto."
+        ]
+      },
+      "audio-bible": {
+        "title": "Bíblia em Áudio",
+        "blurb": "Crie links de Bíblia em áudio para uma campanha inteira, em vários idiomas de uma vez.",
+        "steps": [
+          "Escolha o livro, capítulo e versículos.",
+          "Certifique-se de que Incluir áudio está ativado.",
+          "Selecione idiomas com Top, Core ou Todos.",
+          "Abra a aba Braze Liquid e copie o modelo."
+        ]
+      },
+      "deeplink-inventory": {
+        "title": "Inventário de Deeplinks",
+        "blurb": "Um menu pesquisável de todos os lugares onde um link pode abrir dentro do YouVersion.",
+        "steps": [
+          "Pesquise ou navegue pelas categorias.",
+          "Escolha um destino, como Abrir uma passagem.",
+          "Preencha os detalhes solicitados.",
+          "Crie o link, depois copie a URL ou baixe o QR."
+        ]
+      },
+      "custom-qr": {
+        "title": "QR Personalizado",
+        "blurb": "Transforme qualquer link da web em um código QR rastreável, com roteamento inteligente de dispositivos.",
+        "steps": [
+          "Cole seu link na caixa URL principal.",
+          "Opcionalmente roteie usuários de iOS e Android separadamente.",
+          "Adicione um nome de campanha e um canal.",
+          "Gere o link Branch, depois copie, abra ou baixe o PNG."
+        ]
+      }
+    },
+    "captions": "Legendas"
+  },
+  "home": {
+    "heroEyebrow": "Estúdio de links Wayfinder",
+    "heroTitle": "Construtor de DeepLink",
+    "heroDescription": "Comece com um destino do YouVersion, adicione contexto de rastreamento e exporte um link limpo, código QR ou link curto Branch sem alternar entre ferramentas.",
+    "campaignSetupEyebrow": "Configuração de campanha",
+    "campaignSetupHeading": "Defina o caminho",
+    "campaignSetupDescription": "Escolha o destino do YouVersion, preencha os marcadores necessários e mantenha a nomenclatura de campanha disciplinada para relatórios limpos.",
+    "campaignNameLabel": "Campanha *",
+    "campaignNameTooltip": "Usado como nome de campanha do Branch e para filtragem analítica. Use um formato consistente como AAAA-MM-descrição (ex. 2026-04-pascoa) para que os relatórios fiquem limpos.",
+    "campaignNamePlaceholder": "ex., campanha-verao-2024",
+    "campaignNameHelper": "Nome da campanha usado para rastreamento, geração do Branch e filtragem analítica.",
+    "templateLabel": "Modelo",
+    "templateTooltip": "Escolha o tipo de conteúdo do YouVersion para o qual está criando um link. Cada modelo preenche previamente a estrutura de URL — você só fornece os IDs. Leitura bíblica e Bíblia em áudio desbloqueiam um seletor de passagem.",
+    "partnerGuideLabel": "Guia de parceiro",
+    "partnerGuideSelectDefault": "Selecione um guia de parceiro...",
+    "partnerLabel": "Parceiro",
+    "partnerSelectDefault": "Selecione um parceiro...",
+    "planIdOrUrl": "ID do plano ou URL",
+    "deliveryChannelLabel": "Canal de entrega",
+    "deliveryChannelPush": "Push",
+    "deliveryChannelInApp": "No aplicativo",
+    "deliveryChannelEmail": "E-mail",
+    "deliveryChannelEmailHelper": "O e-mail acrescenta <code>suppress_branch_meta=true</code> para contornar os metadados de redirecionamento do Branch.",
+    "attributionEyebrow": "Atribuição",
+    "attributionHeading": "Adicionar contexto de rastreamento",
+    "attributionDescription": "Mantenha o uso de UTM intencional. Adicione os parâmetros extras apenas quando a campanha realmente precisar de detalhes de fonte e meio.",
+    "addUtmLabel": "Adicionar parâmetros UTM adicionais?",
+    "addUtmOptional": "(opcional)",
+    "utmSourceLabel": "Fonte UTM",
+    "utmSourceTooltip": "Identifica de onde vem o tráfego (ex. facebook, newsletter). Mapeia para utm_source em análises e para o campo de canal do Branch.",
+    "utmSourcePlaceholder": "ex., facebook, newsletter",
+    "utmMediumLabel": "Meio UTM",
+    "utmMediumTooltip": "Identifica o meio de marketing (ex. social, email, cpc). Mapeia para utm_medium em análises e para o campo de recurso do Branch.",
+    "utmMediumPlaceholder": "ex., social, email, cpc",
+    "deliveryEyebrow": "Entrega",
+    "deliveryHeading": "Revisar e exportar",
+    "deliveryTooltip": "O Branch.io cria um link curto rastreável (ex. wayfinder.sc.link/abc) que abre o aplicativo YouVersion no celular. As análises aparecem no painel do Branch em minutos.",
+    "livePreviewChip": "Visualização ao vivo",
+    "primaryLinkLabel": "Link principal",
+    "primaryLinkTooltip": "A URL de destino completa construída a partir do seu modelo e valores. Use diretamente para códigos QR ou como URL de fallback ao criar um link curto Branch.",
+    "copyButton": "Copiar",
+    "openButton": "Abrir",
+    "primaryLinkEmptyState": "Escolha um destino e preencha os valores necessários para gerar um link.",
+    "qrCodeLabel": "Código QR",
+    "qrCodeTooltip": "Codifica a URL principal atual como código QR. Para obter um QR rastreável, clique em 'Criar link Branch' primeiro — o QR será atualizado para apontar para o link curto Branch.",
+    "qrCodeHelper": "Crie um código QR para o destino atual.",
+    "downloadPngButton": "Baixar PNG",
+    "createBranchButton": "Criar link Branch",
+    "creatingBranchButton": "Criando...",
+    "branchUrlLabel": "URL Branch",
+    "copiedToClipboard": "Copiado para a área de transferência.",
+    "viewAnalytics": "Ver análises",
+    "proverbsReference": "Provérbios 3:6",
+    "proverbsMission": "O Wayfinder existe para tornar o próximo passo óbvio: um caminho mais claro para o conteúdo. Queremos ajudá-lo a criar destinos prontos para campanhas que sejam fáceis de compartilhar e rastrear.",
+    "templates": {
+      "guided-scripture": {
+        "label": "Escritura guiada",
+        "description": "Histórias diárias de escritura guiada"
+      },
+      "bible-reading": {
+        "label": "Leitura bíblica",
+        "description": "Versículos ou passagens bíblicas específicas"
+      },
+      "audio-bible": {
+        "label": "Bíblia em áudio",
+        "description": "Capítulo bíblico com reprodução de áudio"
+      },
+      "reading-plans": {
+        "label": "Planos de leitura",
+        "description": "Planos de leitura bíblica"
+      },
+      "prayer": {
+        "label": "Oração",
+        "description": "Página de oração"
+      },
+      "verse-of-the-day": {
+        "label": "Versículo do dia",
+        "description": "Página do versículo diário"
+      },
+      "give": {
+        "label": "Dar",
+        "description": "Página de doações e ofertas"
+      },
+      "partner-page": {
+        "label": "Página do parceiro",
+        "description": "Página do parceiro da organização"
+      },
+      "partner-guides": {
+        "label": "Guias de parceiros",
+        "description": "Conteúdo específico do parceiro"
+      }
+    },
+    "partnerGuides": {
+      "kids-bible-experience": {
+        "label": "Experiência Bíblica para Crianças",
+        "description": "Guia do parceiro KBE"
+      },
+      "247-prayer": {
+        "label": "Oração 24/7",
+        "description": "Guia do parceiro"
+      },
+      "bible-project": {
+        "label": "Bible Project",
+        "description": "Guia do parceiro"
+      },
+      "reclaim-today": {
+        "label": "Reclaim Today",
+        "description": "Guia do parceiro"
+      },
+      "passion-movement": {
+        "label": "Movimento Passion",
+        "description": "Guia do parceiro"
+      },
+      "jesus-net": {
+        "label": "Jesus.net",
+        "description": "Guia do parceiro"
+      },
+      "global-catholic-voices": {
+        "label": "Vozes Católicas Globais",
+        "description": "Guia do parceiro"
+      }
+    },
+    "partnerPages": {
+      "8ca25bec-c99d-43cb-96a4-13dc82ab525e": {
+        "label": "Museu da Bíblia"
+      },
+      "5923a1f7-cf0a-4832-9bcc-b88aca5c514a": {
+        "label": "Church of the Highlands"
+      },
+      "b70c5af0-0b4c-41c5-82e2-defff55746d7": {
+        "label": "Gateway Church"
+      }
+    }
+  },
+  "prayer": {
+    "sampleTitle": "Uma oração de Sexta-feira Santa",
+    "sampleBody": "Jesus,\n\nLamento que a tortura e o sofrimento que suportaste na cruz tenham sido necessários para salvar a humanidade.\n\nComo não querias que eu fosse escravo do medo, da ansiedade ou do pecado, sacrificaste-te para que o Amor pudesse vencer.\n\nFoi o Amor que esteve pendurado na cruz e entregou tudo para me resgatar. «Está consumado» foi um grito de vitória, porque derrotaste tudo o que me mantinha cativo.\n\nGraças ao teu sacrifício, posso viver em intimidade contigo para sempre. Obrigado! Ajuda-me a conhecer-te mais e a alcançar as pessoas com a esperança encontrada em ti.\n\nEm nome de Jesus, amém.",
+    "heroEyebrow": "Construtor de oração",
+    "heroTitle": "Construtor de Oração",
+    "heroDescription": "Componha uma oração, defina o contexto de rastreamento e exporte um deeplink ou link curto Branch pronto para Beacon, e-mail ou entrega no aplicativo.",
+    "tabSinglePrayer": "Oração única",
+    "tabSinglePrayerTooltip": "Crie um deeplink de oração por vez. Preencha o título, o corpo e os campos UTM, depois copie o deeplink ou crie um link curto Branch.",
+    "tabMultiLanguageImport": "Importação multilíngue",
+    "contentEyebrow": "Conteúdo de oração",
+    "contentHeading": "Escreva a experiência",
+    "languageLabel": "Idioma",
+    "languageTooltip": "Define o contexto de idioma apenas para o seu fluxo de trabalho — a URL deeplink gerada é independente do idioma. Use a importação multilíngue para gerar links em lote para vários idiomas.",
+    "languageHelper": "Este campo é para o seu fluxo de trabalho. A URL gerada é para uma entrada de idioma por vez.",
+    "titleLabel": "Título da oração",
+    "titleTooltip": "Aparece com destaque no cartão de oração do aplicativo YouVersion. Limitado a 50 caracteres para caber no layout do cartão — mantenha-o curto e significativo.",
+    "titlePlaceholder": "Título da oração",
+    "bodyLabel": "Corpo da oração (Editor de texto rico)",
+    "bodyTooltip": "A formatação HTML é convertida em texto limpo em parágrafos antes de ser codificada no deeplink. Negrito, itálico e listas são removidos — apenas o conteúdo de texto é usado.",
+    "bodyAriaLabel": "Editor de texto rico do corpo da oração",
+    "bodyHelper": "O texto formatado é convertido em parágrafos limpos para o deeplink de oração.",
+    "toolbarBold": "Negrito",
+    "toolbarItalic": "Itálico",
+    "toolbarUnderline": "Sublinhado",
+    "toolbarBullets": "Marcadores",
+    "toolbarNumbers": "Números",
+    "toolbarClearFormat": "Limpar formatação",
+    "trackingEyebrow": "Parâmetros de rastreamento",
+    "trackingHeading": "Mantenha a atribuição limpa",
+    "utmMediumLabel": "UTM Medium",
+    "utmMediumTooltip": "Mapeia para o campo de recurso do Branch. Use push para notificações push, email para campanhas de e-mail, in-app para mensagens no aplicativo.",
+    "utmSourceLabel": "UTM Source",
+    "utmSourceTooltip": "Mapeia para o campo de canal do Branch. Use Push para notificações push, Email para e-mail. Esta é a plataforma ou ferramenta que entrega a oração.",
+    "utmCampaignLabel": "UTM Campaign",
+    "utmCampaignTooltip": "Mapeia para o campo de campanha do Branch. Use o formato AAAA-MM-descrição para filtragem analítica consistente.",
+    "deeplinkLengthLabel": "Comprimento do deeplink:",
+    "deeplinkLengthUnit": "caracteres",
+    "beaconLimitExceeded": "Isso excede o limite de 255 caracteres do deeplink do Beacon. Crie e use um link curto Branch abaixo.",
+    "beaconLimitOk": "Este deeplink está dentro do limite de armazenamento de 255 caracteres.",
+    "deeplinkLengthTooltip": "O Beacon (sistema de notificações push do YouVersion) tem um limite de 255 caracteres para o deeplink. Se o seu deeplink exceder isso, crie um link curto Branch abaixo — é muito mais curto e funciona em todos os lugares.",
+    "copyDeeplinkButton": "Copiar deeplink",
+    "copiedButton": "Copiado",
+    "openDeeplinkButton": "Abrir deeplink",
+    "createBranchButton": "Criar link curto Branch",
+    "creatingBranchButton": "Criando link Branch...",
+    "resetSampleButton": "Redefinir exemplo",
+    "encodedDeeplinkLabel": "Deeplink codificado",
+    "branchShortLinkLabel": "Link curto Branch",
+    "branchShortLinkTooltip": "Uma URL Branch curta (ex. wayfinder.sc.link/abc) que envolve seu deeplink. Recomendado quando o deeplink excede 255 caracteres — obrigatório para compatibilidade com Beacon.",
+    "branchRecommendedChip": "{length} chars · Recomendado para Beacon",
+    "branchShortLinkPlaceholder": "Crie um link curto Branch para caber nos limites de 255 caracteres do deeplink.",
+    "copyBranchLinkButton": "Copiar link Branch",
+    "openBranchLinkButton": "Abrir link Branch",
+    "viewBranchAnalytics": "Ver análises do Branch",
+    "previewEyebrow": "Visualização ao vivo",
+    "previewHeading": "Veja a apresentação final",
+    "previewAddPrayer": "Adicionar oração",
+    "previewSave": "Salvar",
+    "previewTitlePlaceholder": "Título da oração",
+    "previewBodyPlaceholder": "O texto da oração aparecerá aqui.",
+    "previewPrivacyNotice": "Sua oração é privada, até você escolher compartilhá-la.",
+    "referenceEyebrow": "Entrada gerada",
+    "referenceHeading": "Carga útil de referência",
+    "referenceLanguageLabel": "Idioma:",
+    "referenceTitleLabel": "Título:",
+    "referenceBodyLabel": "Corpo:",
+    "importDropZoneHeading": "Solte os arquivos YAML de oração aqui",
+    "importDropZoneBody": "Arquivos nomeados <enExample>*-en.yml</enExample>, <esExample>*-es.yml</esExample>, etc. O idioma é extraído do sufixo do nome do arquivo.",
+    "importBrowseFiles": "Procurar arquivos",
+    "importCopyAllLinks": "Copiar todos os links",
+    "importCopiedAll": "Copiado!",
+    "importDownloadTsv": "Baixar TSV",
+    "importGenerateLiquid": "Gerar Braze Liquid",
+    "importHideLiquid": "Ocultar Braze Liquid",
+    "importClearAll": "Limpar tudo",
+    "importLanguagesChip": "{count, plural, one {# idioma} other {# idiomas}}",
+    "importLiquidTemplateLabel": "Modelo Braze Liquid",
+    "importCopyLiquid": "Copiar",
+    "importCopiedLiquid": "Copiado!",
+    "importRemoveButton": "Remover",
+    "importRemoveAriaLabel": "Remover {languageName}",
+    "importTitleLabel": "Título",
+    "importBodyPreviewLabel": "Visualização do corpo",
+    "importShowMore": "Mostrar mais",
+    "importShowLess": "Mostrar menos",
+    "importDeeplinkLabel": "Deeplink",
+    "importDeeplinkChars": "{count} chars",
+    "importDeeplinkExceedsLimit": " — excede o limite de 255 chars do Beacon",
+    "importDeeplinkCopy": "Copiar",
+    "importDeeplinkCopied": "Copiado!",
+    "importBeaconWarning": "Encurte com Branch.io antes de usar nas notificações push do Beacon.",
+    "importEmptyState": "Nenhum arquivo importado ainda. Solte arquivos YAML acima para começar."
+  },
+  "audio": {
+    "eyebrow": "Bíblia em Áudio",
+    "heading": "Criar deeplinks de áudio",
+    "description": "Gera URLs de áudio do Bible.com e modelos Braze Liquid para campanhas em vários idiomas. Escolha uma passagem e idiomas, depois copie o Liquid diretamente no Braze.",
+    "passageSectionLabel": "Passagem",
+    "bookLabel": "Livro",
+    "oldTestamentGroup": "Antigo Testamento",
+    "newTestamentGroup": "Novo Testamento",
+    "chapterLabel": "Capítulo",
+    "chapterPlaceholder": "ex. 24",
+    "verseLabel": "Versículo / intervalo",
+    "versePlaceholder": "ex. 1 ou 1-5",
+    "audioToggleLabel": "Incluir",
+    "audioTooltip": "Adiciona ?audio=true à URL, abrindo a Bíblia no modo de reprodução de áudio. Desative isso para um link de leitura visual padrão.",
+    "utmSectionLabel": "Rastreamento UTM (opcional)",
+    "utmCampaignLabel": "Campanha",
+    "utmCampaignTooltip": "Identifica esta campanha nas análises. Use um formato consistente como AAAA-MM-descrição (ex. 2026-03-desafio-pascoa).",
+    "utmCampaignPlaceholder": "ex. 2026-03-desafio-pascoa",
+    "utmSourceLabel": "Fonte",
+    "utmSourceTooltip": "A fonte de tráfego. O padrão é ContentCard para cartões de conteúdo no aplicativo do Braze. Altere para corresponder ao seu canal de entrega.",
+    "utmSourcePlaceholder": "ContentCard",
+    "utmMediumLabel": "Meio",
+    "utmMediumTooltip": "O meio de marketing. O padrão é contentCard para entrega do Braze. Altere para email, push ou seu tipo de canal.",
+    "utmMediumPlaceholder": "contentCard",
+    "languagesLabel": "Idiomas",
+    "languagesSelectedCount": "({count} selecionados)",
+    "languagesTooltip": "Top: os idiomas mais usados do aplicativo YouVersion. Core: idiomas com mais de 1M de usuários ativos. Todos: todos os idiomas suportados com uma versão de Bíblia em áudio.",
+    "topLanguagesButton": "Top {count}",
+    "coreLanguagesButton": "Core ({count})",
+    "allLanguagesButton": "Todos ({count})",
+    "clearLanguagesButton": "Limpar",
+    "brazeLiquidTab": "Braze Liquid",
+    "brazeLiquidTooltip": "Cole este modelo diretamente no editor de mensagens do Braze. A variável Liquid direciona cada usuário para a URL de áudio do seu idioma automaticamente com base no atributo personalizado language_preference.",
+    "individualUrlsTab": "URLs individuais ({count})",
+    "generatedLiquidLabel": "Liquid gerado",
+    "copyButton": "Copiar",
+    "copiedButton": "Copiado!",
+    "liquidEmptyState": "— selecione um livro, capítulo e pelo menos um idioma para gerar —",
+    "urlsEmptyState": "Selecione um livro, capítulo e pelo menos um idioma para gerar URLs.",
+    "tableHeaderLanguage": "Idioma",
+    "tableHeaderVersionId": "ID da versão",
+    "tableHeaderUrl": "URL",
+    "languageVersionTooltip": "{languageName} — versão {versionId}"
+  },
+  "qr": {
+    "heroEyebrow": "Código QR personalizado",
+    "heroTitle": "Código QR personalizado",
+    "heroDescription": "Gere um link Branch rastreado e um código QR para qualquer URL. Opcionalmente, redirecione usuários de iOS e Android para destinos diferentes.",
+    "destinationEyebrow": "Destino",
+    "destinationHeading": "Insira suas URLs",
+    "destinationDescription": "A URL principal é onde todos os usuários chegam por padrão. Opcionalmente, substitua o roteamento para iOS e Android.",
+    "mainUrlLabel": "URL principal *",
+    "mainUrlTooltip": "Todos os usuários chegam aqui por padrão. Usuários de desktop sempre usam esta URL mesmo quando substituições de iOS ou Android estão definidas. Deve ser HTTPS.",
+    "mainUrlSubtle": "Usuários de desktop e qualquer plataforma sem substituição específica chegam aqui.",
+    "iosUrlLabel": "URL do iOS",
+    "optional": "(opcional)",
+    "iosUrlTooltip": "Usuários de iPhone e iPad são redirecionados aqui em vez da URL principal. Útil para links da App Store ou deeplinks de iOS.",
+    "iosUrlSubtle": "Usuários de iPhone e iPad chegam aqui em vez disso.",
+    "androidUrlLabel": "URL do Android",
+    "androidUrlTooltip": "Usuários de Android são redirecionados aqui em vez da URL principal. Útil para links da Play Store ou deeplinks de Android.",
+    "androidUrlSubtle": "Usuários de Android chegam aqui em vez disso.",
+    "attributionEyebrow": "Atribuição",
+    "attributionHeading": "Rastreamento Branch",
+    "attributionDescription": "A campanha é obrigatória para análises. O canal ajuda a filtrar por fonte de tráfego.",
+    "campaignLabel": "Campanha *",
+    "campaignTooltip": "Obrigatório para análises do Branch. Aparece como nome da campanha no painel do Branch. Use um formato consistente como AAAA-MM-descrição.",
+    "campaignPlaceholder": "ex.: 2026-pascoa-personalizado",
+    "channelLabel": "Canal",
+    "channelTooltip": "Identifica a fonte de tráfego nas análises do Branch (ex.: social, email, impresso). Ajuda a filtrar seus links por método de entrega.",
+    "channelPlaceholder": "ex.: social, email, impresso",
+    "outputEyebrow": "Resultado",
+    "outputHeading": "QR e link",
+    "outputTooltip": "O código QR pré-visualiza sua URL principal instantaneamente. Após gerar um link Branch, o QR é atualizado para codificar o link curto rastreado — essa é a versão para compartilhar ou imprimir.",
+    "chipBranchLink": "Link Branch",
+    "chipPreviewOnly": "Somente prévia",
+    "qrCodeLabel": "Código QR",
+    "qrDescriptionBranch": "Codifica seu link curto Branch. O roteamento por plataforma está ativo — usuários de iOS e Android chegam às suas respectivas URLs.",
+    "qrDescriptionPreview": "Codifica apenas sua <strong>URL principal</strong> — sem roteamento por plataforma. Gere um link Branch abaixo para obter o QR rastreado.",
+    "downloadPng": "Baixar PNG",
+    "generateBranchButton": "Gerar link Branch",
+    "creatingButton": "Criando...",
+    "validationBothMissing": "Insira uma URL principal (https://) e uma campanha para continuar.",
+    "validationMissingUrl": "Insira uma URL principal começando com https:// para continuar.",
+    "validationMissingCampaign": "Insira um nome de campanha para continuar.",
+    "copyButton": "Copiar",
+    "copiedButton": "Copiado!",
+    "openButton": "Abrir",
+    "branchUrlLabel": "URL do Branch",
+    "viewAnalytics": "Ver análises"
+  },
+  "plans": {
+    "heroEyebrow": "Coleções de planos",
+    "heroTitle": "Explorar um conjunto de coleções de planos",
+    "step1Title": "Escolher um conjunto de coleções",
+    "step1Hint": "Escolha um conjunto salvo, pesquise na lista principal ou insira um ID de conjunto.",
+    "step2Title": "Filtrar idiomas",
+    "step2Hint": "Restrinja os resultados às traduções que você deseja.",
+    "step3Title": "Resultados para \"{slug}\"",
+    "step3HintNoLanguage": "Selecione pelo menos um idioma para ver os planos.",
+    "savedCollectionsHeading": "Coleções salvas",
+    "savedCollectionsDescription": "Um clique carrega o conjunto. Gerencie para renomear ou remover entradas.",
+    "backgroundLoadingToast": "Carregando planos adicionais em segundo plano",
+    "addToMyList": "Adicionar à Minha lista",
+    "dismissNotification": "Fechar notificação",
+    "dismissError": "Fechar erro",
+    "errorPrefix": "Erro:",
+    "refreshButton": "Atualizar este conjunto",
+    "refreshingButton": "Atualizando...",
+    "refreshedButton": "Atualizado",
+    "refreshBypassHint": "Ignora o cache para obter os dados mais recentes",
+    "noPlansFound": "Nenhum plano encontrado",
+    "plansHeading": "Planos por idioma",
+    "plansShowing": "Exibindo {from}–{to} de {total} {total, plural, one {plano} other {planos}}",
+    "plansLanguagesTotal": "{count} {count, plural, one {idioma} other {idiomas}} no total",
+    "perPageLabel": "Por página:",
+    "copyPlanUrlAriaLabel": "Copiar URL do plano",
+    "copyUrlTitle": "Copiar URL",
+    "planDays": "{days} dias",
+    "planDaysUnknown": "? dias",
+    "planCountBadge": "({count} {count, plural, one {plano} other {planos}})",
+    "viewDetails": "Ver detalhes",
+    "paginationPage": "Página {current} de {total}",
+    "paginationPrevious": "Anterior",
+    "paginationNext": "Próximo",
+    "noCollectionsFound": "Nenhuma coleção encontrada",
+    "collectionsHeading": "Coleções para \"{slug}\"",
+    "viewInCassi": "Ver no Cassi",
+    "collectionIdLabel": "ID: {id}",
+    "collectionViewDetails": "Ver detalhes",
+    "collectionsTotalLanguages": "Total: {count} {count, plural, one {idioma} other {idiomas}}",
+    "sort": {
+      "label": "Ordenar por:",
+      "rating": "Avaliação",
+      "planLength": "Duração do plano",
+      "titleAz": "Título A-Z",
+      "toggleAriaLabel": "Alternar direção de ordenação",
+      "ascending": "Crescente",
+      "descending": "Decrescente",
+      "groupAriaLabel": "Opções de ordenação"
+    },
+    "resultsView": {
+      "ariaLabel": "Visualização de resultados",
+      "collections": "Coleções",
+      "plans": "Planos",
+      "languagesCount": "{count, plural, one {# idioma} other {# idiomas}}",
+      "plansCount": "{count, plural, one {# plano} other {# planos}}",
+      "loadingPlans": "carregando"
+    },
+    "filter": {
+      "toggleLabel": "Filtrar por idioma",
+      "allPreset": "Todos ({count})",
+      "searchPlaceholder": "Pesquisar idiomas...",
+      "changeViewTitle": "Alterar visualização: {mode}",
+      "changeViewHeading": "Alterar visualização",
+      "selectAll": "Selecionar todos",
+      "clear": "Limpar",
+      "selectedSummary": "{selected} de {total} {total, plural, one {idioma} other {idiomas}} selecionados"
+    },
+    "setInput": {
+      "eyebrow": "Seletor de conjunto",
+      "heading": "Selecione ou insira um ID de conjunto de coleções",
+      "tabChooseFromList": "Escolher da lista",
+      "tabEnterManually": "Inserir manualmente",
+      "placeholder": "ex., 17 para Natal",
+      "fetchingButton": "Buscando",
+      "getCollectionsButton": "Obter coleções",
+      "fetchingStatus": "Buscando coleções",
+      "masterListCount": "{count} na lista principal",
+      "masterListCountWithSaved": "{count} na lista principal + {saved} salvas",
+      "browseAllCassi": "Navegar por todos no Cassi",
+      "recentlyViewed": "Vistos recentemente",
+      "loadCollectionAriaLabel": "Carregar {title} (conjunto {id})"
+    },
+    "savedCollectionList": {
+      "emptyState": "Nenhuma coleção salva ainda.",
+      "addCollection": "+ Adicionar uma coleção",
+      "loadAriaLabel": "Carregar {title} (conjunto {id})",
+      "editAriaLabel": "Editar {title}",
+      "deleteAriaLabel": "Excluir {title}",
+      "editButton": "Editar",
+      "deleteButton": "Excluir",
+      "manageButton": "Gerenciar",
+      "doneButton": "Concluído",
+      "addCollectionLink": "+ Adicionar coleção"
+    },
+    "collectionModal": {
+      "addTitle": "Adicionar coleção",
+      "editTitle": "Editar coleção",
+      "setIdLabel": "ID do conjunto",
+      "displayNameLabel": "Nome de exibição",
+      "displayNamePlaceholder": "ex., Planos de Natal",
+      "chooseFromList": "Escolher da lista",
+      "enterManually": "Inserir manualmente",
+      "collectionLabel": "Coleção",
+      "selectPlaceholder": "-- Selecione uma coleção --",
+      "collectionsAvailable": "{count} {count, plural, one {coleção disponível} other {coleções disponíveis}}",
+      "setIdPlaceholder": "ex., 17",
+      "cassiHint": "O ID do conjunto de coleções (encontre os IDs no",
+      "cassiLinkText": "Cassi",
+      "cancel": "Cancelar",
+      "validating": "Validando...",
+      "saving": "Salvando...",
+      "adding": "Adicionando...",
+      "save": "Salvar",
+      "addCollection": "Adicionar coleção",
+      "validatingStatus": "Validando ID de coleção...",
+      "addingStatus": "Adicionando coleção...",
+      "errorDisplayNameRequired": "O nome de exibição é obrigatório",
+      "errorSelectCollection": "Por favor, selecione uma coleção",
+      "errorValidSetId": "ID de conjunto válido é obrigatório",
+      "errorInvalidId": "ID de coleção inválido",
+      "errorFailedSave": "Falha ao salvar a coleção",
+      "errorFailedAdd": "Falha ao adicionar a coleção"
+    },
+    "collectionDetailsModal": {
+      "idSetLabel": "ID: {collectionId} | Conjunto: {slug}",
+      "urlLabel": "URL da coleção"
+    },
+    "collectionPicker": {
+      "searchPlaceholder": "Pesquisar coleções...",
+      "listboxAriaLabel": "Coleções",
+      "recentHeading": "Recentes",
+      "enterCustomSetId": "Inserir ID de conjunto personalizado"
+    },
+    "deeplinkModal": {
+      "closeAriaLabel": "Fechar modal",
+      "copy": "Copiar",
+      "copied": "Copiado!",
+      "open": "Abrir",
+      "downloadPng": "Baixar PNG",
+      "createBranchLink": "Criar link Branch",
+      "creating": "Criando...",
+      "branchUrlHeading": "URL do Branch",
+      "viewAnalytics": "Ver análises"
+    },
+    "planDetailsModal": {
+      "loadingPublisher": "Carregando editor...",
+      "publisherUnavailable": "Editor indisponível",
+      "untitledPlan": "Plano sem título",
+      "daysSuffix": "{days} {days, plural, one {dia} other {dias}}",
+      "urlLabel": "URL do plano"
+    },
+    "collectionCategories": {
+      "topics": "Necessidades sentidas e emoções",
+      "seasons": "Temporadas e eventos",
+      "bible": "Livros da Bíblia",
+      "reading": "Programas de leitura",
+      "featured": "Em destaque e curados",
+      "demographics": "Demografia",
+      "other": "Outros"
+    },
+    "collections": {
+      "prayer": {
+        "title": "Oração"
+      },
+      "forgiveness": {
+        "title": "Perdão"
+      },
+      "lenteaster": {
+        "title": "Quaresma/Páscoa"
+      },
+      "christmas": {
+        "title": "Natal"
+      },
+      "love": {
+        "title": "Amor"
+      },
+      "healing": {
+        "title": "Cura"
+      },
+      "fear": {
+        "title": "Medo"
+      },
+      "stress": {
+        "title": "Estresse"
+      },
+      "hope": {
+        "title": "Esperança"
+      },
+      "temptation": {
+        "title": "Tentação"
+      },
+      "video": {
+        "title": "Vídeo"
+      },
+      "faith": {
+        "title": "Fé"
+      },
+      "encouragement": {
+        "title": "Encorajamento"
+      },
+      "peace": {
+        "title": "Paz"
+      },
+      "young-adults": {
+        "title": "Jovens adultos"
+      },
+      "biblical-study": {
+        "title": "Estudo bíblico"
+      },
+      "psalm": {
+        "title": "Salmo"
+      },
+      "james": {
+        "title": "Tiago"
+      },
+      "deuteronomy": {
+        "title": "Deuteronômio"
+      },
+      "featured-plans": {
+        "title": "Planos em destaque"
+      },
+      "whole-bible": {
+        "title": "Bíblia inteira"
+      },
+      "youversion-originals": {
+        "title": "YouVersion Originais"
+      },
+      "year-long-bible-plan": {
+        "title": "Plano bíblico anual"
+      },
+      "christmas-and-advent-plans": {
+        "title": "Planos de Natal e Advento"
+      },
+      "email-comm-holy-week-2021": {
+        "title": "Semana Santa"
+      },
+      "email-int-year-long-plans-2021": {
+        "title": "Planos anuais"
+      },
+      "year-long-bible-plans": {
+        "title": "Planos bíblicos anuais"
+      },
+      "read-through-the-bible": {
+        "title": "Ler a Bíblia inteira"
+      },
+      "through-the-new-testament": {
+        "title": "Pelo Novo Testamento"
+      },
+      "30-day-bible-challenge": {
+        "title": "Desafio bíblico de 30 dias"
+      },
+      "top-2025-plans": {
+        "title": "Melhores planos de 2025"
+      }
+    }
+  },
+  "inventory": {
+    "heading": "Inventário de deeplinks",
+    "eyebrow": "Inventário de deeplinks",
+    "description": "Navegue pelos {count} deeplinks do YouVersion. Selecione um para criar um link rastreado.",
+    "searchLabel": "Pesquisar",
+    "searchTooltip": "Pesquise por nome de destino, descrição ou padrão de URL. As categorias correspondentes se expandem automaticamente.",
+    "searchPlaceholder": "Pesquisar deeplinks...",
+    "searchAriaLabel": "Pesquisar deeplinks",
+    "emptySearch": "Nenhum deeplink corresponde à sua pesquisa.",
+    "emptySelectionLine1": "Selecione um deeplink à esquerda para criar um link rastreado.",
+    "emptySelectionTooltip": "Cada entrada de deeplink tem parâmetros de URL preenchidos. O construtor permite adicionar um nome de campanha, valores UTM e gerar um link curto do Branch ou baixar um código QR.",
+    "emptySelectionLine2": "O construtor lida com a atribuição de campanha automaticamente.",
+    "selectPlaceholder": "— selecionar —",
+    "urlPatternLabel": "Padrão de URL",
+    "copyPattern": "Copiar padrão",
+    "copiedPattern": "Copiado!",
+    "channelLabel": "Canal",
+    "optionalParams": "Parâmetros opcionais ({count})",
+    "resolvedUrlLabel": "URL resolvida",
+    "copyUrl": "Copiar URL",
+    "copiedUrl": "Copiado!",
+    "createBranchLink": "Criar link Branch",
+    "creatingBranchLink": "Criando...",
+    "branchLinkLabel": "Link Branch",
+    "downloadQr": "Baixar QR",
+    "warningAriaLabel": "Aviso",
+    "referenceBadge": "Referência",
+    "sourceLabels": {
+      "push": "Push",
+      "inApp": "In-App",
+      "email": "E-mail",
+      "social": "Social",
+      "blog": "Blog"
+    },
+    "categories": {
+      "scripture": "Escritura",
+      "readingPlans": "Planos de leitura",
+      "prayer": "Oração",
+      "storiesGuidedScripture": "Histórias e Escritura guiada",
+      "giving": "Doações",
+      "socialCommunity": "Social e comunidade",
+      "contentDiscovery": "Conteúdo e descoberta",
+      "organizationsChurches": "Organizações e Igrejas",
+      "settingsAccount": "Configurações e conta",
+      "bafk": "BAFK",
+      "bal": "BAL",
+      "transactionalAutomation": "Transacional / Automação"
+    },
+    "entries": {
+      "scripture-bible-reader": {
+        "label": "Leitor de Bíblia",
+        "description": "Abrir uma passagem bíblica específica no leitor.",
+        "notes": "O USFM pode ser um versículo único (JHN.1.1), um intervalo (JHN.1.1-5) ou um capítulo (JHN.1).",
+        "params": {
+          "version_id": {
+            "label": "ID da versão da Bíblia",
+            "placeholder": "ex. 1"
+          },
+          "USFM": {
+            "label": "Passagem das Escrituras"
+          }
+        }
+      },
+      "audio-bible": {
+        "label": "Bíblia em áudio",
+        "description": "Abrir o leitor de Bíblia com reprodução de áudio.",
+        "notes": "A variante de e-mail requer suppress_branch_meta=true para evitar que os metadados do Branch substituam a passagem.",
+        "params": {
+          "version_id": {
+            "label": "ID da versão da Bíblia",
+            "placeholder": "ex. 1"
+          },
+          "USFM": {
+            "label": "Passagem das Escrituras"
+          }
+        }
+      },
+      "bible-reader-no-position": {
+        "label": "Leitor de Bíblia (manter posição)",
+        "description": "Abrir o leitor de Bíblia na última posição lida do usuário sem alterar a versão.",
+        "notes": "suppress_branch_meta=true é sempre obrigatório. Atualmente com falha no Bible.com web."
+      },
+      "native-bible-reader": {
+        "label": "Leitor de Bíblia nativo (apenas Push/In-App)",
+        "description": "Abrir o leitor de Bíblia nativo na última posição do usuário usando o esquema youversion://.",
+        "warning": "Se a versão do usuário não contiver a passagem, o app exibe um erro sem um caminho de recuperação claro.",
+        "notes": "Arriscado com referência USFM — se a versão do usuário não tiver a passagem, o app falha.",
+        "params": {
+          "reference": {
+            "label": "Referência USFM",
+            "hint": "Abre o leitor nesta passagem sem alterar a versão do usuário",
+            "placeholder": "ex. JHN.3.16"
+          },
+          "sheet": {
+            "label": "Folha"
+          }
+        }
+      },
+      "bible-search": {
+        "label": "Pesquisa bíblica",
+        "description": "Abrir a pesquisa de Bíblia, opcionalmente pré-preenchida com uma consulta.",
+        "notes": "No Bible.com, omitir o parâmetro de consulta causa um erro 404.",
+        "params": {
+          "query": {
+            "label": "Consulta de pesquisa",
+            "placeholder": "ex. graça"
+          }
+        }
+      },
+      "bible-versions": {
+        "label": "Versões da Bíblia",
+        "description": "Abrir o navegador de versões da Bíblia, opcionalmente destacando uma versão específica.",
+        "notes": "download=true só funciona no app; ignorado na web.",
+        "params": {
+          "version_id": {
+            "label": "ID da versão",
+            "placeholder": "ex. 3523"
+          },
+          "download": {
+            "label": "Mostrar aviso de download"
+          }
+        }
+      },
+      "bible-languages": {
+        "label": "Idiomas da Bíblia",
+        "description": "Abrir o seletor de idioma da Bíblia."
+      },
+      "bible-language-tag": {
+        "label": "Versões da Bíblia por idioma",
+        "description": "Abrir as versões da Bíblia filtradas por um idioma específico.",
+        "notes": "Usa um código de idioma de 3 letras, ao contrário da maioria dos outros links que usam códigos de 2 letras.",
+        "params": {
+          "LANGUAGE_TAG": {
+            "label": "Etiqueta de idioma",
+            "hint": "Código de 3 letras (diferente dos códigos de 2 letras usados em outros lugares)",
+            "placeholder": "ex. por"
+          }
+        }
+      },
+      "find-plans": {
+        "label": "Encontrar planos",
+        "description": "Abrir a visualização de descoberta de planos de leitura."
+      },
+      "specific-plan": {
+        "label": "Plano de leitura específico",
+        "description": "Abrir um plano de leitura específico, opcionalmente iniciando ou salvando-o.",
+        "params": {
+          "PLAN_ID": {
+            "label": "ID do plano",
+            "placeholder": "ex. 60325"
+          },
+          "subscribe": {
+            "label": "Iniciar plano"
+          },
+          "add_to_queue": {
+            "label": "Salvar plano"
+          }
+        }
+      },
+      "plan-day": {
+        "label": "Dia específico do plano",
+        "description": "Abrir um dia específico de um plano de leitura.",
+        "params": {
+          "PLAN_ID": {
+            "label": "ID do plano",
+            "placeholder": "ex. 60325"
+          },
+          "DAY": {
+            "label": "Número do dia",
+            "placeholder": "ex. 1"
+          }
+        }
+      },
+      "plan-collection": {
+        "label": "Coleção de planos",
+        "description": "Abrir uma coleção específica de planos de leitura.",
+        "notes": "Cada ID de coleção é exclusivo por idioma.",
+        "params": {
+          "COLLECTION_ID": {
+            "label": "ID da coleção",
+            "hint": "Os IDs são exclusivos por idioma",
+            "placeholder": "ex. 123"
+          }
+        }
+      },
+      "saved-plans": {
+        "label": "Planos salvos",
+        "description": "Abrir os planos salvos do usuário.",
+        "notes": "Vai para Bible.com/app no computador ou sem o app instalado."
+      },
+      "my-plans": {
+        "label": "Meus planos",
+        "description": "Abrir os planos ativos do usuário.",
+        "notes": "Vai para Bible.com/app no computador ou sem o app instalado."
+      },
+      "prayer-view": {
+        "label": "Visualização de oração",
+        "description": "Abrir a seção de oração (Mais → Oração)."
+      },
+      "prayer-list": {
+        "label": "Lista de orações",
+        "description": "Abrir a lista de orações do usuário."
+      },
+      "prayer-add": {
+        "label": "Adicionar oração",
+        "description": "Abrir a tela de adição de oração, opcionalmente pré-preenchida.",
+        "params": {
+          "title": {
+            "label": "Título da oração",
+            "placeholder": "ex. Pela nossa comunidade"
+          },
+          "description": {
+            "label": "Descrição"
+          },
+          "usfm": {
+            "label": "Referência das Escrituras",
+            "placeholder": "ex. JHN.3.16"
+          }
+        }
+      },
+      "guided-prayer": {
+        "label": "Oração guiada",
+        "description": "Abrir a oração guiada de hoje (guide_id 1).",
+        "notes": "Apenas o guide_id 1 (Oração guiada) está em uso atualmente.",
+        "params": {
+          "GUIDE_ID": {
+            "label": "ID do guia",
+            "hint": "Use 1 para Oração guiada. Nenhum outro ID de guia está em uso atualmente.",
+            "placeholder": "1"
+          },
+          "day_of_year": {
+            "label": "Dia do ano",
+            "hint": "Mostrar a oração guiada de um dia específico em vez de hoje",
+            "placeholder": "ex. 180"
+          }
+        }
+      },
+      "guided-scripture": {
+        "label": "Escritura guiada (hoje)",
+        "description": "Abrir a história de escritura guiada de hoje.",
+        "params": {
+          "cohort": {
+            "label": "Coorte",
+            "hint": "Passe \"kids\" para mostrar a história da Experiência Bíblica para Crianças"
+          }
+        }
+      },
+      "guided-scripture-id": {
+        "label": "Escritura guiada específica",
+        "description": "Abrir uma história de escritura guiada específica por ID.",
+        "params": {
+          "STORY_ID": {
+            "label": "ID da história",
+            "placeholder": "ex. 12345"
+          }
+        }
+      },
+      "votd": {
+        "label": "Versículo do dia",
+        "description": "Abrir a visualização do Versículo do dia.",
+        "warning": "Não funciona no Android. Bug: BA-7285 (a notificação push do VOTD abre uma tela cinza)."
+      },
+      "votd-image-share": {
+        "label": "Compartilhar imagem do versículo",
+        "description": "Abrir a folha de compartilhamento/salvamento de imagem para uma imagem de versículo específica.",
+        "params": {
+          "LANGUAGE_TAG": {
+            "label": "Etiqueta de idioma",
+            "placeholder": "ex. pt"
+          },
+          "USFM": {
+            "label": "Referência das Escrituras",
+            "placeholder": "ex. JHN.3.16"
+          },
+          "IMAGE_ID": {
+            "label": "ID da imagem",
+            "placeholder": "ex. 42"
+          }
+        }
+      },
+      "giving": {
+        "label": "Doações",
+        "description": "Abrir a visualização de doações, opcionalmente pré-preenchendo fundo, frequência e valor.",
+        "params": {
+          "fund": {
+            "label": "Fundo"
+          },
+          "frequency": {
+            "label": "Frequência"
+          },
+          "amount": {
+            "label": "Valor",
+            "placeholder": "ex. 25"
+          }
+        }
+      },
+      "giving-history": {
+        "label": "Histórico de doações",
+        "description": "Abrir o histórico de doações, opcionalmente filtrado por ano.",
+        "notes": "?year= funciona no iOS, mas não no Android ou na web. A web exibe o histórico mesmo sem sessão iniciada sem nenhum aviso.",
+        "params": {
+          "year": {
+            "label": "Ano",
+            "hint": "O parâmetro year funciona apenas no iOS; ignorado no Android e na web",
+            "placeholder": "ex. 2025"
+          }
+        }
+      },
+      "giving-scheduled": {
+        "label": "Doações programadas",
+        "description": "Abrir a visualização de gerenciamento de doações recorrentes.",
+        "notes": "Não exibe nenhuma indicação do estado desconectado quando visitado sem autenticação."
+      },
+      "giving-impact": {
+        "label": "Impacto das doações",
+        "description": "Abrir a página de Impacto das doações."
+      },
+      "giving-donate": {
+        "label": "Doações — /donate (obsoleto)",
+        "description": "Caminho /donate legado usado em postagens antigas de blog.",
+        "notes": "Não é mais usado pelo Marketing. Pode ainda existir em postagens antigas de blog.",
+        "params": {
+          "fund": {
+            "label": "Fundo"
+          },
+          "frequency": {
+            "label": "Frequência"
+          },
+          "amount": {
+            "label": "Valor",
+            "placeholder": "ex. 25"
+          }
+        }
+      },
+      "connections": {
+        "label": "Adicionar amigos",
+        "description": "Abrir a visualização de adição de amigos / conexões."
+      },
+      "community": {
+        "label": "Comunidade",
+        "description": "Abrir a visualização da comunidade."
+      },
+      "friends": {
+        "label": "Amigos",
+        "description": "Abrir a visualização de amigos."
+      },
+      "badges": {
+        "label": "Insígnias",
+        "description": "Abrir a visualização de insígnias."
+      },
+      "share-app": {
+        "label": "Compartilhar app",
+        "description": "Abrir a visualização de compartilhamento do app YouVersion."
+      },
+      "today": {
+        "label": "Feed Hoje / Abrir app",
+        "description": "Abrir o feed Hoje (ou a página de download do app na web)."
+      },
+      "discover": {
+        "label": "Descobrir",
+        "description": "Abrir a visualização Descobrir."
+      },
+      "blog-en": {
+        "label": "Blog (inglês)",
+        "description": "Abrir o blog em inglês do YouVersion, opcionalmente em uma postagem específica.",
+        "params": {
+          "p": {
+            "label": "ID da postagem do blog",
+            "placeholder": "ex. 12345"
+          }
+        }
+      },
+      "blog-intl": {
+        "label": "Blog (internacional)",
+        "description": "Abrir o blog do YouVersion em um idioma específico, opcionalmente em uma postagem.",
+        "params": {
+          "LANGUAGE_TAG": {
+            "label": "Etiqueta de idioma",
+            "placeholder": "ex. pt"
+          },
+          "p": {
+            "label": "ID da postagem do blog",
+            "placeholder": "ex. 12345"
+          }
+        }
+      },
+      "explore-churches": {
+        "label": "Visualização de Igrejas",
+        "description": "Abrir a visualização de Igrejas em Descobrir."
+      },
+      "explore-churches-near-me": {
+        "label": "Igrejas perto de mim",
+        "description": "Abrir a visualização de Igrejas perto de mim."
+      },
+      "in-app-share-plan": {
+        "label": "Link de compartilhamento de plano com amigos",
+        "description": "Link gerado no app para convidar alguém para um plano de Planos com amigos.",
+        "notes": "Gerado pelo backend Firebase. Exibe o usuário convidante e o plano convidado.",
+        "params": {
+          "UUID": {
+            "label": "UUID do convite",
+            "placeholder": "UUID do backend Firebase"
+          },
+          "PLAN_ID": {
+            "label": "ID do plano",
+            "placeholder": "ex. 60325"
+          }
+        }
+      },
+      "organization-page": {
+        "label": "Página de organização",
+        "description": "Abrir uma página de parceiro de organização/igreja específica.",
+        "params": {
+          "ORGANIZATION_ID": {
+            "label": "ID da organização",
+            "placeholder": "ex. 5923a1f7-cf0a-4832-9bcc-b88aca5c514a"
+          }
+        }
+      },
+      "organizations-following": {
+        "label": "Organizações seguidas",
+        "description": "Abrir a visualização de organizações seguidas pelo usuário."
+      },
+      "share-plan-link": {
+        "label": "Link para compartilhar plano",
+        "description": "Link compartilhável para um plano de leitura específico.",
+        "params": {
+          "PLAN_ID": {
+            "label": "ID do plano",
+            "placeholder": "ex. 60325"
+          }
+        }
+      },
+      "notifications-inbox": {
+        "label": "Caixa de notificações",
+        "description": "Abrir a caixa de notificações no app.",
+        "notes": "Use https://bible.com/settings para links de e-mail."
+      },
+      "notifications-settings": {
+        "label": "Configurações de notificação",
+        "description": "Abrir as configurações de notificação.",
+        "notes": "Use https://bible.com/settings para links de e-mail."
+      },
+      "settings-language": {
+        "label": "Configurações de idioma",
+        "description": "Abrir as configurações de idioma (interface do app, texto bíblico e seletores de idioma dos planos).",
+        "notes": "Bible.com exibe erro 404 neste caminho."
+      },
+      "settings-main": {
+        "label": "Configurações",
+        "description": "Abrir a visualização de configurações principais."
+      },
+      "settings-kids": {
+        "label": "Configurações da Experiência Bíblica para Crianças",
+        "description": "Abrir a configuração da Experiência Bíblica para Crianças.",
+        "notes": "O comportamento varia entre iOS e Android. Pode ser descontinuado com futuras mudanças do Modo 1."
+      },
+      "help": {
+        "label": "Ajuda",
+        "description": "Abrir o site de ajuda do YouVersion."
+      },
+      "privacy": {
+        "label": "Política de privacidade",
+        "description": "Abrir a página de política de privacidade."
+      },
+      "terms": {
+        "label": "Termos de uso",
+        "description": "Abrir a página de termos de uso."
+      },
+      "votd-subscription": {
+        "label": "Assinatura do VOTD",
+        "description": "Abrir as configurações de notificação do VOTD, opcionalmente com um token de notificação.",
+        "notes": "O token não funciona no web de fallback; ainda requer reautenticação.",
+        "params": {
+          "token": {
+            "label": "Token de notificação",
+            "placeholder": "token de notificação"
+          }
+        }
+      },
+      "unsubscribe": {
+        "label": "Cancelar assinatura",
+        "description": "Cancelar a assinatura de comunicações por e-mail.",
+        "params": {
+          "product": {
+            "label": "Produto"
+          },
+          "type": {
+            "label": "Tipo de e-mail"
+          },
+          "token": {
+            "label": "Token de notificação",
+            "placeholder": "token de notificação"
+          }
+        }
+      },
+      "unsubscribe-manage": {
+        "label": "Gerenciar cancelamento",
+        "description": "Abrir a página completa de gerenciamento de cancelamento de assinatura.",
+        "params": {
+          "token": {
+            "label": "Token de notificação",
+            "hint": "Autentica automaticamente quando presente",
+            "placeholder": "token de notificação"
+          }
+        }
+      },
+      "share-app-link": {
+        "label": "Link para compartilhar o app",
+        "description": "Link gerado no app para compartilhá-lo ou adicionar um amigo (caminho URL exato desconhecido).",
+        "notes": "Os segmentos exatos do caminho URL são desconhecidos — gerados pelo app. Tratar apenas como referência."
+      },
+      "bafk-landing-ba": {
+        "label": "Página inicial do BAFK (via BA)",
+        "description": "Abrir a página inicial do BAFK dentro do app principal da Bíblia.",
+        "notes": "Abre dentro do BA principal, não no próprio BAFK."
+      },
+      "bafk-website": {
+        "label": "Site do BAFK",
+        "description": "Abrir o site do BAFK em um navegador integrado ao app.",
+        "notes": "Abre dentro do BA principal, não no próprio BAFK."
+      },
+      "bafk-open": {
+        "label": "Abrir BAFK",
+        "description": "Abrir o app BAFK."
+      },
+      "bafk-story": {
+        "label": "História específica do BAFK",
+        "description": "Abrir uma história específica no BAFK.",
+        "params": {
+          "STORY_ID": {
+            "label": "ID da história",
+            "placeholder": "ex. 123"
+          }
+        }
+      },
+      "bal-votd": {
+        "label": "BAL: Hoje / Compartilhar VOTD",
+        "description": "Visualização Hoje do BAL. Passe share=true para abrir a folha de compartilhamento do VOTD.",
+        "notes": "O BAL usa um par chave/valor: chave = \"route\", valor = este modelo de URL. Limite de 200 caracteres no valor.",
+        "params": {
+          "share": {
+            "label": "Abrir folha de compartilhamento"
+          }
+        }
+      },
+      "bal-reader": {
+        "label": "BAL: Leitor",
+        "description": "Visualização Leitor do BAL. Opcionalmente passe uma referência USFM.",
+        "notes": "O BAL usa um par chave/valor: chave = \"route\", valor = este modelo de URL. Limite de 200 caracteres. Intervalos USFM não são suportados — use a notação +.",
+        "params": {
+          "reference": {
+            "label": "Referência USFM",
+            "hint": "O BAL não suporta intervalos (JHN.1.1-5) — use o formato JHN.1.1+JHN.1.2",
+            "placeholder": "ex. JHN.3.16"
+          },
+          "version": {
+            "label": "Versão",
+            "hint": "Passe 0 para manter a versão atual do usuário",
+            "placeholder": "0"
+          }
+        }
+      },
+      "bal-guides": {
+        "label": "BAL: Guias",
+        "description": "Visualização Guias do BAL.",
+        "notes": "O BAL usa um par chave/valor: chave = \"route\", valor = este modelo de URL. Limite de 200 caracteres."
+      },
+      "bal-profile": {
+        "label": "BAL: Perfil",
+        "description": "Visualização Perfil do BAL.",
+        "notes": "O BAL usa um par chave/valor: chave = \"route\", valor = este modelo de URL. Limite de 200 caracteres."
+      },
+      "tx-badge-earned": {
+        "label": "Insígnia obtida / Subiu de nível",
+        "description": "Transacional: links para a página de prêmio de insígnia do usuário (eventos badge_earned, badge_leveled_up)."
+      },
+      "tx-contact-joined": {
+        "label": "Contato registrado",
+        "description": "Transacional: links para o perfil do novo contato (evento contact_joined)."
+      },
+      "tx-friendship-accept": {
+        "label": "Amizade aceita",
+        "description": "Transacional: links para o perfil do amigo (evento friendships_accept)."
+      },
+      "tx-friendship-offer": {
+        "label": "Pedido de amizade",
+        "description": "Transacional: links para o perfil do usuário que ofereceu amizade (evento friendships_offer)."
+      },
+      "tx-friendship-pending": {
+        "label": "Amizade pendente",
+        "description": "Transacional: links para os pedidos de amizade (evento friendships_pending).",
+        "notes": "O fallback atualmente vai para Bible.com/app."
+      },
+      "tx-org-post": {
+        "label": "Publicação de organização",
+        "description": "Transacional: links para uma publicação de organização (evento organizations_post)."
+      },
+      "tx-plans-friends-action": {
+        "label": "Ação de planos com amigos",
+        "description": "Transacional: URL dinâmica de dados do Braze (eventos plans_with_friends_accepted, _comment, _invitation)."
+      },
+      "tx-my-plans": {
+        "label": "Meus planos (transacional)",
+        "description": "Transacional: links para Meus planos (eventos plans_with_friends_start_date_changed, ver meus planos)."
+      },
+      "tx-prayer": {
+        "label": "Notificações de oração",
+        "description": "Transacional: links para uma oração específica (eventos prayers_answered, _archived, _commented, _prayed_for_you, _shared, _updated)."
+      },
+      "tx-today": {
+        "label": "Hoje (comentário de VOTD)",
+        "description": "Transacional: links para o feed Hoje (evento votd_comment_added)."
+      },
+      "tx-yv4c-plan": {
+        "label": "Plano em destaque YV4C",
+        "description": "Transacional: URL de plano dinâmica do Braze (evento yv4c_featured_plan)."
+      },
+      "tx-forgot-password": {
+        "label": "Esqueci a senha",
+        "description": "Transacional: link de redefinição de senha (e-mail AmbulanceForgotPassword)."
+      }
+    }
+  },
+  "nav": {
+    "deeplinks": "Deeplinks",
+    "planCollections": "Coleções de planos",
+    "tutorials": "Tutoriais",
+    "apiDocs": "Documentação da API",
+    "deeplinkBuilder": "Construtor de deeplinks",
+    "prayerBuilder": "Construtor de orações",
+    "audioBible": "Bíblia em áudio",
+    "deeplinkInventory": "Inventário de deeplinks",
+    "customQr": "QR personalizado",
+    "sectionDeeplinks": "Deeplinks",
+    "tagline": "Crescimento YouVersion",
+    "fallbackUser": "Membro da equipe YouVersion",
+    "logout": "Sair",
+    "openMenu": "Abrir menu de navegação",
+    "closeMenu": "Fechar menu de navegação",
+    "mainNav": "Navegação principal",
+    "account": "Menu da conta"
+  },
+  "admin": {
+    "token": {
+      "eyebrow": "Admin",
+      "title": "Informações da sessão",
+      "description": "O Wayfinder agora usa cookies de sessão do Auth.js em vez de tokens Firebase ID.",
+      "loading": "Carregando...",
+      "signInPrompt": "Você precisa fazer login primeiro para ver sua sessão atual.",
+      "goHome": "Ir para o início e fazer login",
+      "signedInAs": "Conectado como",
+      "emailLabel": "E-mail:",
+      "userIdLabel": "ID do usuário:",
+      "whatChangedHeading": "O que mudou",
+      "changeNote1": "As rotas de administrador e importação agora se autenticam pela sessão do navegador. Elas não aceitam mais tokens Firebase ID copiados.",
+      "changeNote2": "Se um script externo ainda precisar chamar uma rota protegida, ele deve usar um fluxo de chave de API ou ser atualizado para ser executado em um contexto de navegador autenticado."
+    },
+    "notifications": {
+      "eyebrow": "Admin",
+      "title": "Configurações de notificações do Teams",
+      "description": "Configure webhooks do Microsoft Teams para receber notificações sobre novos recursos.",
+      "accessDenied": "Você precisa ser administrador (e-mail @youversion.com) para acessar esta página.",
+      "addWebhook": "Adicionar webhook",
+      "sending": "Enviando...",
+      "sendNow": "Enviar notificações agora",
+      "loadingWebhooks": "Carregando webhooks...",
+      "emptyState": "Nenhum webhook configurado. Clique em \"Adicionar webhook\" para começar.",
+      "unnamedChannel": "Canal sem nome",
+      "active": "Ativo",
+      "inactive": "Inativo",
+      "createdBy": "Criado por {by} em {date}",
+      "testing": "Testando...",
+      "test": "Testar",
+      "delete": "Excluir",
+      "modalTitle": "Adicionar webhook do Teams",
+      "webhookUrlLabel": "URL do webhook *",
+      "webhookUrlHint": "Obtenha isso no canal do Teams → ... → Fluxos de trabalho → \"Postar em um canal quando uma solicitação de webhook for recebida\"",
+      "channelNameLabel": "Nome do canal (opcional)",
+      "channelNamePlaceholder": "Equipe de engenharia",
+      "add": "Adicionar",
+      "alertUrlRequired": "A URL do webhook é obrigatória",
+      "errorLoadWebhooks": "Falha ao carregar os webhooks",
+      "confirmDelete": "Tem certeza de que deseja excluir este webhook?",
+      "confirmSend": "Enviar notificações sobre novos recursos da última semana para todos os webhooks ativos?",
+      "alertTestSuccess": "Notificação de teste enviada com sucesso!",
+      "alertSendSuccess": "Notificações enviadas com sucesso!"
+    }
+  },
+  "books": {
+    "GEN": "Gênesis",
+    "EXO": "Êxodo",
+    "LEV": "Levítico",
+    "NUM": "Números",
+    "DEU": "Deuteronômio",
+    "JOS": "Josué",
+    "JDG": "Juízes",
+    "RUT": "Rute",
+    "1SA": "1 Samuel",
+    "2SA": "2 Samuel",
+    "1KI": "1 Reis",
+    "2KI": "2 Reis",
+    "1CH": "1 Crônicas",
+    "2CH": "2 Crônicas",
+    "EZR": "Esdras",
+    "NEH": "Neemias",
+    "EST": "Ester",
+    "JOB": "Jó",
+    "PSA": "Salmos",
+    "PRO": "Provérbios",
+    "ECC": "Eclesiastes",
+    "SNG": "Cântico dos Cânticos",
+    "ISA": "Isaías",
+    "JER": "Jeremias",
+    "LAM": "Lamentações",
+    "EZK": "Ezequiel",
+    "DAN": "Daniel",
+    "HOS": "Oseias",
+    "JOL": "Joel",
+    "AMO": "Amós",
+    "OBA": "Abdias",
+    "JON": "Jonas",
+    "MIC": "Miqueias",
+    "NAM": "Naum",
+    "HAB": "Habacuque",
+    "ZEP": "Sofonias",
+    "HAG": "Ageu",
+    "ZEC": "Zacarias",
+    "MAL": "Malaquias",
+    "MAT": "Mateus",
+    "MRK": "Marcos",
+    "LUK": "Lucas",
+    "JHN": "João",
+    "ACT": "Atos",
+    "ROM": "Romanos",
+    "1CO": "1 Coríntios",
+    "2CO": "2 Coríntios",
+    "GAL": "Gálatas",
+    "EPH": "Efésios",
+    "PHP": "Filipenses",
+    "COL": "Colossenses",
+    "1TH": "1 Tessalonicenses",
+    "2TH": "2 Tessalonicenses",
+    "1TI": "1 Timóteo",
+    "2TI": "2 Timóteo",
+    "TIT": "Tito",
+    "PHM": "Filemom",
+    "HEB": "Hebreus",
+    "JAS": "Tiago",
+    "1PE": "1 Pedro",
+    "2PE": "2 Pedro",
+    "1JN": "1 João",
+    "2JN": "2 João",
+    "3JN": "3 João",
+    "JUD": "Judas",
+    "REV": "Apocalipse"
+  },
+  "braze": {
+    "endpoints": {
+      "plan-collections": {
+        "label": "/api/braze/plans/{planId}/collections",
+        "description": "Listar conjuntos de coleções que contêm um plano",
+        "params": {
+          "planId": {
+            "label": "ID do plano",
+            "placeholder": "{{custom_attribute.${plan_day_last_plan_id}}}"
+          }
+        }
+      },
+      "plan-in-set": {
+        "label": "/api/braze/plans/{planId}/sets/{setId}",
+        "description": "Verificar se um plano pertence a um conjunto de coleções",
+        "params": {
+          "planId": {
+            "label": "ID do plano",
+            "placeholder": "{{custom_attribute.${plan_day_last_plan_id}}}"
+          },
+          "setId": {
+            "label": "ID do conjunto",
+            "placeholder": "2"
+          }
+        }
+      },
+      "plan-details": {
+        "label": "/api/braze/plans/details/{id}",
+        "description": "Buscar metadados do plano no YouVersion",
+        "params": {
+          "id": {
+            "label": "ID do plano",
+            "placeholder": "{{custom_attribute.${plan_day_last_plan_id}}}"
+          }
+        }
+      },
+      "validate-set": {
+        "label": "/api/braze/plans/collections/validate/{setId}",
+        "description": "Validar que um conjunto de coleções existe",
+        "params": {
+          "setId": {
+            "label": "ID do conjunto",
+            "placeholder": "2"
+          }
+        }
+      },
+      "collections-by-set": {
+        "label": "/api/braze/plans/collections/{setId}",
+        "description": "Obter coleções de um conjunto agrupadas por idioma",
+        "params": {
+          "setId": {
+            "label": "ID do conjunto",
+            "placeholder": "2"
+          }
+        }
+      },
+      "languages": {
+        "label": "/api/braze/plans/languages",
+        "description": "Listar tags de idioma disponíveis e conjuntos organizados",
+        "params": {}
+      },
+      "version": {
+        "label": "/api/version?id={id}",
+        "description": "Validar um ID de versão da Bíblia",
+        "params": {
+          "id": {
+            "label": "ID da versão",
+            "placeholder": "111"
+          }
+        }
+      }
+    }
+  },
+  "languages": {
+    "names": {
+      "en": "inglês",
+      "es": "espanhol",
+      "fr": "francês",
+      "pt": "português",
+      "de": "alemão",
+      "it": "italiano",
+      "nl": "holandês",
+      "ru": "russo",
+      "ja": "japonês",
+      "ko": "coreano",
+      "zh": "chinês",
+      "ar": "árabe",
+      "af": "africâner",
+      "sw": "suaíli",
+      "zu": "zulu",
+      "xh": "xhosa",
+      "yo": "iorubá",
+      "ig": "igbo",
+      "sn": "shona",
+      "mg": "malgaxe",
+      "am": "amárico",
+      "so": "somali",
+      "rw": "quiniaruanda",
+      "nd": "ndebele do norte",
+      "tn": "tswana",
+      "pl": "polonês",
+      "ro": "romeno",
+      "uk": "ucraniano",
+      "cs": "tcheco",
+      "sk": "eslovaco",
+      "hu": "húngaro",
+      "bg": "búlgaro",
+      "hr": "croata",
+      "sr": "sérvio",
+      "sl": "esloveno",
+      "mk": "macedônio",
+      "sq": "albanês",
+      "el": "grego",
+      "tr": "turco",
+      "da": "dinamarquês",
+      "sv": "sueco",
+      "no": "norueguês",
+      "fi": "finlandês",
+      "is": "islandês",
+      "lt": "lituano",
+      "lv": "letão",
+      "et": "estoniano",
+      "be": "bielorrusso",
+      "cy": "galês",
+      "ga": "irlandês",
+      "gl": "galego",
+      "ca": "catalão",
+      "eu": "basco",
+      "fo": "feroês",
+      "hi": "hindi",
+      "th": "tailandês",
+      "vi": "vietnamita",
+      "id": "indonésio",
+      "ms": "malaio",
+      "tl": "tagalo",
+      "ta": "tâmil",
+      "te": "telugu",
+      "ml": "malaiala",
+      "kn": "canarês",
+      "mr": "marata",
+      "bn": "bengali",
+      "pa": "punjabi",
+      "gu": "gujarati",
+      "ur": "urdu",
+      "fa": "persa",
+      "he": "hebraico",
+      "hy": "armênio",
+      "ka": "georgiano",
+      "az": "azerbaijano",
+      "km": "khmer",
+      "lo": "laociano",
+      "my": "birmanês",
+      "mn": "mongol",
+      "si": "cingalês",
+      "ne": "nepalês",
+      "ht": "crioulo haitiano",
+      "tw": "twi",
+      "ti": "tigrínia",
+      "kmr": "curdo kurmaji",
+      "ku": "curdo",
+      "gn": "guarani",
+      "zh_CN": "chinês (simplificado)",
+      "zh_TW": "chinês (tradicional)",
+      "zh_HK": "chinês (Hong Kong)",
+      "pt_PT": "português (Portugal)",
+      "pt_BR": "português (Brasil)",
+      "es_ES": "espanhol (Espanha)",
+      "es_LA": "espanhol (América Latina)",
+      "en_US": "inglês (EUA)",
+      "en_GB": "inglês (Reino Unido)",
+      "fr_CA": "francês (Canadá)",
+      "ku_IQ": "curdo (Iraque)",
+      "my_MM": "birmanês (Myanmar)"
+    },
+    "displayModes": {
+      "language_locale": "Idioma (região)",
+      "language_only": "Apenas idioma",
+      "locale_only": "Apenas região",
+      "locale_language": "Região (idioma)"
+    }
+  },
+  "theme": {
+    "label": "Tema",
+    "light": "Claro",
+    "dark": "Escuro",
+    "system": "Sistema"
+  },
+  "versions": {
+    "manageHeading": "Gerenciar minhas versões",
+    "emptyState": "Nenhuma versão salva ainda.",
+    "edit": "Editar",
+    "delete": "Excluir",
+    "deleting": "...",
+    "addVersion": "Adicionar versão",
+    "modal": {
+      "editHeading": "Editar versão",
+      "addHeading": "Adicionar versão",
+      "versionIdLabel": "ID da versão",
+      "displayNameLabel": "Nome de exibição",
+      "displayNamePlaceholder": "ex.: NIV",
+      "versionIdPlaceholder": "ex.: 111",
+      "versionIdHint": "O ID de versão do bible.com (encontrado na URL como bible.com/bible/<strong>111</strong>/JHN.3.16)",
+      "saving": "Salvando...",
+      "adding": "Adicionando...",
+      "errorNameRequired": "O nome de exibição é obrigatório",
+      "errorIdRequired": "O ID da versão é obrigatório",
+      "errorInvalidId": "ID de versão inválido",
+      "errorFailedSave": "Falha ao salvar a versão",
+      "errorFailedAdd": "Falha ao adicionar a versão"
+    }
+  },
+  "usfm": {
+    "versesLabel": "Versículo(s)",
+    "versesHelper": "Construa uma referência de passagem visualmente e insira-a no deeplink.",
+    "bibleVersionLabel": "Versão da Bíblia",
+    "bookLabel": "Livro",
+    "bookSelectDefault": "Selecionar livro",
+    "chapterLabel": "Capítulo",
+    "chapterPlaceholder": "ex.: 3",
+    "verseStartLabel": "Versículo inicial",
+    "verseStartPlaceholder": "ex.: 16",
+    "verseEndLabel": "Versículo final (opcional)",
+    "verseEndPlaceholder": "ex.: 18",
+    "resetButton": "Redefinir"
+  },
+  "error": {
+    "heading": "Algo deu errado",
+    "body": "Ocorreu um erro inesperado. Por favor, tente novamente.",
+    "errorIdPrefix": "ID do erro:",
+    "tryAgain": "Tentar novamente"
+  },
+  "brazeLiquid": {
+    "heading": "Construtor Braze Liquid",
+    "description": "Gere trechos de <code>connected_content</code> para campanhas Braze. Usa rotas de entrega com cache primeiro sob <code>/api/braze/plans/*</code>.",
+    "endpointLabel": "Endpoint",
+    "multiSetModeLabel": "Modo multi-conjunto",
+    "multiSetModeDesc": "Gera um bloco por ID de conjunto com um condicional if/elsif/else combinado.",
+    "setIdsLabel": "IDs de conjunto",
+    "addButton": "Adicionar",
+    "setIdSelectDefault": "— selecionar um conjunto —",
+    "postSetIdLabel": "set_id",
+    "postTargetLangsLabel": "target_langs",
+    "postTargetLangsPlaceholder": "en, es, fr",
+    "postTargetLangsSubtle": "Códigos de idioma separados por vírgulas",
+    "postPlanLimitLabel": "plan_limit",
+    "postPlanArrayLimitLabel": "plan_array_limit",
+    "saveVarLabel": "Nome da variável salva",
+    "saveVarSubtle": "Referencie como <code>{varName}</code> na sua mensagem.",
+    "generatedLiquidLabel": "Liquid gerado",
+    "liquidEmptyState": "— selecione um endpoint e preencha os campos acima —"
+  }
+}

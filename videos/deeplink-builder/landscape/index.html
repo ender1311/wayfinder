@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --ink: #121212; --fg: #fcfafa; --red: #ff3d4d; --red-deep: #f03b3b;
+        --red-soft: #ff6976; --peach: #f8cb94; --green: #57a16c; --muted: #9a9494;
+        --card: #1c1a1a; --line: #302726;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body {
+        width: 1920px; height: 1080px; overflow: hidden;
+        background: var(--ink); color: var(--fg);
+        font-family: "Inter", sans-serif; -webkit-font-smoothing: antialiased;
+      }
+      .mono { font-family: "JetBrains Mono", monospace; font-variant-numeric: tabular-nums; }
+
+      #stage { position: absolute; inset: 0; }
+      .scene {
+        position: absolute; inset: 0; width: 1920px; height: 1080px; overflow: hidden;
+        background: var(--ink); display: flex; align-items: center; justify-content: center;
+        padding: 150px 200px 250px;
+      }
+      .scene-content {
+        width: 100%; height: 100%; display: flex; flex-direction: column;
+        align-items: center; justify-content: center; gap: 34px; text-align: center;
+      }
+
+      /* Persistent progress + brand bar */
+      #topbar {
+        position: absolute; top: 64px; left: 0; right: 0; z-index: 80;
+        display: flex; align-items: center; justify-content: center; gap: 16px;
+      }
+      .pdot { width: 16px; height: 16px; border-radius: 50%; background: #423a3a; }
+      #brandtag {
+        position: absolute; top: 58px; left: 90px; z-index: 80;
+        font-size: 22px; font-weight: 800; letter-spacing: -0.02em; color: var(--fg);
+      }
+      #brandtag .x { color: var(--red); }
+
+      /* Title card */
+      .kicker {
+        font-size: 24px; letter-spacing: 0.34em; text-transform: uppercase;
+        color: var(--red); font-weight: 800;
+      }
+      .title-h1 { font-size: 118px; font-weight: 800; letter-spacing: -0.035em; line-height: 1.02; }
+      .title-sub { font-size: 40px; color: var(--muted); max-width: 1180px; line-height: 1.34; font-weight: 500; }
+      .title-ul { width: 220px; height: 8px; background: var(--red); border-radius: 4px; }
+
+      /* Step header */
+      .step-pill {
+        font-size: 24px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase;
+        color: var(--red); background: rgba(255,61,77,0.12); border: 1.5px solid rgba(255,61,77,0.4);
+        padding: 12px 28px; border-radius: 999px;
+      }
+      .step-title { font-size: 70px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; max-width: 1300px; }
+      .step-desc { font-size: 34px; color: var(--muted); max-width: 1150px; line-height: 1.36; font-weight: 500; }
+
+      /* Mock UI */
+      .ui-field, .ui-cell {
+        background: var(--card); border: 2px solid var(--line); border-radius: 16px;
+        text-align: left; padding: 22px 28px;
+      }
+      .ui-wrap { display: flex; flex-direction: column; gap: 12px; align-items: flex-start; width: 760px; }
+      .ui-label { font-size: 23px; font-weight: 700; letter-spacing: 0.04em; color: var(--muted); text-transform: uppercase; }
+      .ui-box {
+        width: 760px; background: var(--card); border: 2px solid var(--line); border-radius: 16px;
+        padding: 26px 30px; display: flex; align-items: center; justify-content: space-between; gap: 18px;
+      }
+      .ui-box.focus { border-color: var(--red); box-shadow: 0 0 0 6px rgba(255,61,77,0.16); }
+      .ui-val { font-size: 34px; color: var(--fg); }
+      .ui-val.ph { color: #6d6666; }
+      .ui-chev { color: var(--muted); font-size: 28px; }
+      .caret { width: 3px; height: 38px; background: var(--red); border-radius: 2px; }
+
+      .ui-grid { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; max-width: 1300px; }
+      .ui-cell { display: flex; flex-direction: column; gap: 10px; min-width: 230px; }
+      .ui-cell .ui-label { font-size: 20px; }
+      .ui-cell .ui-val { font-size: 30px; }
+
+      .ui-check { display: flex; align-items: center; gap: 22px; }
+      .ui-checkbox {
+        width: 50px; height: 50px; border-radius: 12px; background: var(--red);
+        display: grid; place-items: center; color: #fff; font-size: 30px; font-weight: 800; flex-shrink: 0;
+      }
+      .ui-checklabel { font-size: 34px; font-weight: 600; }
+
+      .ui-toggle { display: flex; align-items: center; gap: 22px; }
+      .toggle-track { width: 96px; height: 50px; border-radius: 999px; background: var(--red); position: relative; }
+      .toggle-knob { position: absolute; top: 6px; right: 6px; width: 38px; height: 38px; border-radius: 50%; background: #fff; }
+
+      .chips { display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; max-width: 1300px; }
+      .chip { padding: 16px 30px; border-radius: 999px; background: var(--card); border: 1.5px solid var(--line); font-size: 28px; font-weight: 600; color: var(--muted); }
+      .chip.on { background: rgba(255,61,77,0.14); border-color: var(--red); color: var(--fg); }
+
+      .editor { width: 980px; background: var(--card); border: 2px solid var(--line); border-radius: 18px; overflow: hidden; text-align: left; }
+      .editor-bar { display: flex; gap: 10px; padding: 16px 20px; border-bottom: 1.5px solid var(--line); }
+      .ebtn { width: 46px; height: 46px; border-radius: 10px; background: #2a2424; display: grid; place-items: center; font-size: 24px; font-weight: 800; color: var(--fg); }
+      .editor-body { padding: 26px 30px; }
+      .editor-title { font-size: 34px; font-weight: 700; }
+      .editor-line { height: 14px; border-radius: 7px; background: #36302f; margin-top: 18px; }
+
+      .snippet { width: 1080px; background: #0d0d0d; border: 2px solid var(--line); border-radius: 18px; padding: 30px 34px; text-align: left; }
+      .snippet .sl { font-size: 26px; line-height: 1.7; color: #cfc9c9; }
+      .snippet .sl .k { color: var(--red-soft); }
+      .snippet .sl .v { color: var(--peach); }
+
+      .ui-list { width: 860px; display: flex; flex-direction: column; gap: 14px; text-align: left; }
+      .li-row { display: flex; align-items: center; gap: 18px; padding: 22px 28px; background: var(--card); border: 1.5px solid var(--line); border-radius: 16px; font-size: 30px; }
+      .li-row.sel { border-color: var(--red); box-shadow: 0 0 0 5px rgba(255,61,77,0.14); }
+      .li-chev { color: var(--muted); margin-left: auto; }
+
+      /* Payoff */
+      .output { display: flex; align-items: center; gap: 70px; }
+      .out-left { display: flex; flex-direction: column; gap: 26px; align-items: flex-start; }
+      .link-pill {
+        font-size: 34px; color: var(--fg); background: var(--card); border: 2px solid var(--line);
+        border-radius: 16px; padding: 24px 32px; max-width: 760px;
+      }
+      .link-pill .lead { color: var(--muted); }
+      .btn-row { display: flex; gap: 18px; flex-wrap: wrap; }
+      .ui-btn { padding: 20px 34px; border-radius: 999px; font-size: 28px; font-weight: 700; background: var(--card); border: 1.5px solid var(--line); color: var(--fg); }
+      .ui-btn.primary { background: var(--red); border-color: var(--red); color: #fff; box-shadow: 0 0 40px rgba(255,61,77,0.35); }
+      .qr { width: 280px; height: 280px; background: #fff; border-radius: 22px; padding: 22px; display: grid; gap: 0; }
+      .qr-grid { display: grid; width: 100%; height: 100%; }
+      .qr-cell { background: transparent; }
+      .qr-cell.on { background: #121212; }
+      .done-badge {
+        display: inline-flex; align-items: center; gap: 16px; color: var(--green); font-size: 32px; font-weight: 700;
+      }
+      .done-badge .dot { width: 44px; height: 44px; border-radius: 50%; background: var(--green); display: grid; place-items: center; color: #0d0d0d; font-size: 26px; font-weight: 900; }
+
+      /* Captions */
+      #scrim { position: absolute; left: 0; right: 0; bottom: 0; height: 340px; z-index: 90;
+        background: linear-gradient(to top, rgba(10,10,10,0.94), transparent); pointer-events: none; }
+      #cap-layer { position: absolute; left: 0; right: 0; bottom: 96px; z-index: 100; height: 130px; }
+      .cap { position: absolute; left: 0; right: 0; text-align: center; font-size: 44px; font-weight: 600;
+        line-height: 1.25; opacity: 0; padding: 0 240px; text-shadow: 0 2px 18px rgba(0,0,0,0.8); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="46.699"
+         data-width="1920" data-height="1080">
+      <div id="brandtag">WAYFINDER</div>
+      <div id="topbar"></div>
+      <div id="stage"></div>
+      <div id="scrim"></div>
+      <div id="cap-layer"></div>
+      <audio id="vo" src="narration.wav" data-start="0" data-duration="46.179"
+             data-track-index="9" data-volume="1"></audio>
+    </div>
+
+    <script>
+      /* ---- Per-feature content (the only part that changes between features) ---- */
+      /* __CONTENT_START__ */
+      window.__CONTENT = {
+        title: "Deep Link Builder",
+        subtitle: "Turn any YouVersion content into a link and QR code you can share.",
+        steps: [
+          { title: "Name your campaign", desc: "This is how you'll recognize the link in your reports later.",
+            ui: { type: "field", label: "Campaign *", value: "summer-2026", focus: true } },
+          { title: "Choose a template", desc: "Pick where the link should send people.",
+            ui: { type: "select", label: "Template", value: "Bible Reading", focus: true } },
+          { title: "Build the passage", desc: "Set the version, book, chapter and verses.",
+            ui: { type: "grid", fields: [
+              { label: "Version", value: "NIV" }, { label: "Book", value: "John" },
+              { label: "Chapter", value: "3" }, { label: "Verses", value: "16–18" } ] } },
+          { title: "Add tracking (optional)", desc: "Tick the box, then add a source and medium.",
+            ui: { type: "check", label: "Add additional UTM parameters?", sub: [
+              { label: "UTM Source", value: "newsletter" }, { label: "UTM Medium", value: "email" } ] } },
+        ],
+        payoff: {
+          title: "Share your link", desc: "Your link and QR code are ready to share.",
+          ui: { type: "output", link: "go.bible.com/summer-2026",
+            buttons: [ { label: "Copy" }, { label: "Download PNG" }, { label: "Create Branch Link", primary: true } ] }
+        }
+      };
+      /* __CONTENT_END__ */
+    </script>
+    <script src="timings.js"></script>
+    <script>
+      /* ============================= TUTORIAL ENGINE ============================= */
+      window.__timelines = window.__timelines || {};
+      var tl = gsap.timeline({ paused: true });
+      var C = window.__CONTENT;
+      var T = window.__VIDEO_TIMINGS;
+      var B = T.beats;
+
+      function el(tag, cls, html) {
+        var n = document.createElement(tag);
+        if (cls) n.className = cls;
+        if (html != null) n.innerHTML = html;
+        return n;
+      }
+      function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
+      function mulberry32(a) { return function () { a |= 0; a = (a + 0x6D2B79F5) | 0; var t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+
+      var byScene = {};
+      B.forEach(function (b) { (byScene[b.scene] = byScene[b.scene] || []).push(b); });
+      function sStart(n) { return byScene[n] ? byScene[n][0].start : T.scenes[n].fadeStart; }
+
+      /* ---- mock-UI widgets: each returns an array of animatable (.r) nodes ---- */
+      function widget(ui) {
+        if (!ui) return [];
+        switch (ui.type) {
+          case "field": {
+            var w = el("div", "ui-wrap r");
+            w.append(el("div", "ui-label", esc(ui.label)));
+            var box = el("div", "ui-box" + (ui.focus ? " focus" : ""));
+            box.append(el("span", "ui-val mono", esc(ui.value)));
+            if (ui.focus) box.append(el("span", "caret"));
+            w.append(box);
+            return [w];
+          }
+          case "select": {
+            var w = el("div", "ui-wrap r");
+            w.append(el("div", "ui-label", esc(ui.label)));
+            var box = el("div", "ui-box" + (ui.focus ? " focus" : ""));
+            box.append(el("span", "ui-val", esc(ui.value)));
+            box.append(el("span", "ui-chev", "▾"));
+            w.append(box);
+            return [w];
+          }
+          case "grid": {
+            var g = el("div", "ui-grid r");
+            ui.fields.forEach(function (f) {
+              var c = el("div", "ui-cell");
+              c.append(el("div", "ui-label", esc(f.label)));
+              c.append(el("div", "ui-val mono", esc(f.value)));
+              g.append(c);
+            });
+            return [g];
+          }
+          case "check": {
+            var row = el("div", "ui-check r");
+            row.append(el("div", "ui-checkbox", "✓"));
+            row.append(el("div", "ui-checklabel", esc(ui.label)));
+            var out = [row];
+            if (ui.sub) {
+              var g = el("div", "ui-grid r");
+              ui.sub.forEach(function (f) {
+                var c = el("div", "ui-cell");
+                c.append(el("div", "ui-label", esc(f.label)));
+                c.append(el("div", "ui-val mono", esc(f.value)));
+                g.append(c);
+              });
+              out.push(g);
+            }
+            return out;
+          }
+          case "toggle": {
+            var row = el("div", "ui-toggle r");
+            var tr = el("div", "toggle-track"); tr.append(el("div", "toggle-knob"));
+            row.append(tr); row.append(el("div", "ui-checklabel", esc(ui.label)));
+            return [row];
+          }
+          case "chips": {
+            var box = el("div", "chips r");
+            ui.items.forEach(function (it) {
+              box.append(el("div", "chip" + (ui.active && ui.active.indexOf(it) > -1 ? " on" : ""), esc(it)));
+            });
+            return [box];
+          }
+          case "editor": {
+            var ed = el("div", "editor r");
+            var bar = el("div", "editor-bar");
+            (ui.toolbar || ["B", "I", "U", "•", "1.", "⌫"]).forEach(function (t) { bar.append(el("div", "ebtn", esc(t))); });
+            ed.append(bar);
+            var body = el("div", "editor-body");
+            body.append(el("div", "editor-title", esc(ui.title || "")));
+            (ui.lines || [82, 96, 70]).forEach(function (w) { var l = el("div", "editor-line"); l.style.width = w + "%"; body.append(l); });
+            ed.append(body);
+            return [ed];
+          }
+          case "snippet": {
+            var s = el("div", "snippet r");
+            (ui.lines || []).forEach(function (line) { s.append(el("div", "sl mono", line)); });
+            return [s];
+          }
+          case "list": {
+            var box = el("div", "ui-list r");
+            ui.items.forEach(function (it) {
+              var row = el("div", "li-row" + (it.sel ? " sel" : ""));
+              row.append(el("span", null, esc(it.label)));
+              row.append(el("span", "li-chev", it.sel ? "●" : "▸"));
+              box.append(row);
+            });
+            return [box];
+          }
+          case "output": {
+            var wrap = el("div", "output");
+            var left = el("div", "out-left r");
+            left.append(el("div", "link-pill mono", '<span class="lead">https://</span>' + esc(ui.link)));
+            var br = el("div", "btn-row");
+            (ui.buttons || []).forEach(function (b) { br.append(el("div", "ui-btn" + (b.primary ? " primary" : ""), esc(b.label))); });
+            left.append(br);
+            wrap.append(left);
+            var qr = el("div", "qr r"); var grid = el("div", "qr-grid");
+            var N = 15; grid.style.gridTemplateColumns = "repeat(" + N + ",1fr)";
+            var rnd = mulberry32(20260626);
+            for (var i = 0; i < N * N; i++) {
+              var r = (i / N) | 0, c = i % N;
+              var finder = (r < 4 && c < 4) || (r < 4 && c >= N - 4) || (r >= N - 4 && c < 4);
+              var on = finder ? !((r === 0 || r === 3 || c === 0 || c === 3) ? false : (r > 0 && r < 3 && c > 0 && c < 3) ? false : true) || (r >= 1 && r <= 2 && c >= 1 && c <= 2) : rnd() > 0.52;
+              grid.append(el("div", "qr-cell" + (on ? " on" : "")));
+            }
+            qr.append(grid); wrap.append(qr);
+            return [wrap];
+          }
+          default: return [];
+        }
+      }
+
+      /* ---- build scene specs in order: title, steps..., payoff ---- */
+      var specs = [{ kind: "title" }];
+      C.steps.forEach(function (s) { specs.push({ kind: "step", data: s }); });
+      specs.push({ kind: "payoff", data: C.payoff });
+
+      var stage = document.getElementById("stage");
+      var stepCount = C.steps.length;
+
+      // progress dots (one per step)
+      var topbar = document.getElementById("topbar");
+      for (var d = 0; d < stepCount; d++) {
+        var dot = el("div", "pdot", "");
+        dot.id = "pdot-" + d;
+        topbar.append(dot);
+      }
+
+      var stepIdx = 0;
+      specs.forEach(function (spec, i) {
+        var id = i + 1;
+        var scene = el("div", "scene"); scene.id = "scene" + id;
+        if (i > 0) scene.style.opacity = "0";
+        var content = el("div", "scene-content");
+        if (spec.kind === "title") {
+          content.append(el("div", "kicker r", "Walkthrough"));
+          content.append(el("div", "title-h1 r", esc(C.title)));
+          content.append(el("div", "title-sub r", esc(C.subtitle)));
+          content.append(el("div", "title-ul r", ""));
+        } else if (spec.kind === "step") {
+          stepIdx++;
+          content.append(el("div", "step-pill r", "Step " + stepIdx));
+          content.append(el("div", "step-title r", esc(spec.data.title)));
+          content.append(el("div", "step-desc r", esc(spec.data.desc)));
+          widget(spec.data.ui).forEach(function (n) { content.append(n); });
+          scene.dataset.step = stepIdx - 1;
+        } else {
+          content.append(el("div", "done-badge r", '<span class="dot">✓</span>' + esc(spec.data.title)));
+          content.append(el("div", "step-desc r", esc(spec.data.desc)));
+          widget(spec.data.ui).forEach(function (n) { content.append(n); });
+        }
+        scene.append(content);
+        stage.append(scene);
+      });
+
+      // captions
+      var capLayer = document.getElementById("cap-layer");
+      B.forEach(function (g, i) { var n = el("div", "cap", esc(g.text)); n.id = "cg-" + i; capLayer.append(n); });
+
+      /* ---- timeline ---- */
+      var EASES = ["power3.out", "expo.out", "back.out(1.5)", "power2.out"];
+      function animateScene(id, startT) {
+        var items = document.querySelectorAll("#scene" + id + " .r");
+        items.forEach(function (it, k) {
+          tl.from(it, { y: 46, opacity: 0, duration: 0.55, ease: EASES[k % EASES.length] }, startT + 0.12 + k * 0.14);
+        });
+      }
+
+      var sceneIds = Object.keys(T.scenes).map(Number).sort(function (a, b) { return a - b; });
+      sceneIds.forEach(function (n, idx) {
+        var fs = T.scenes[n].fadeStart;
+        if (idx > 0) tl.to("#scene" + n, { opacity: 1, duration: 0.55, ease: "power2.out" }, fs);
+        animateScene(n, Math.max(sStart(n), fs));
+        // light up progress dot for step scenes
+        var sceneEl = document.getElementById("scene" + n);
+        if (sceneEl && sceneEl.dataset.step != null) {
+          tl.to("#pdot-" + sceneEl.dataset.step, { backgroundColor: "#ff3d4d", scale: 1.25, duration: 0.4, ease: "back.out(2)" }, sStart(n));
+        }
+        var hideAt = T.scenes[n].hideAt;
+        if (hideAt != null) tl.set("#scene" + n, { opacity: 0, visibility: "hidden" }, hideAt);
+      });
+
+      // payoff flourish: stagger the QR cells + pulse the primary button
+      var lastId = sceneIds[sceneIds.length - 1];
+      var pStart = sStart(lastId) + 0.5;
+      tl.from("#scene" + lastId + " .qr-cell.on", { scale: 0, opacity: 0, duration: 0.5, ease: "power2.out", stagger: { each: 0.004, from: "edges" } }, pStart);
+      tl.to("#scene" + lastId + " .ui-btn.primary", { boxShadow: "0 0 64px rgba(255,61,77,0.7)", scale: 1.05, duration: 0.5, repeat: 2, yoyo: true, ease: "sine.inOut" }, pStart + 0.6);
+
+      // final fade out
+      tl.to("#scene" + lastId + " .scene-content", { opacity: 0, y: -24, duration: 0.6, ease: "power2.in" }, T.total - 0.55);
+
+      // captions in/out
+      B.forEach(function (g, i) {
+        var id = "#cg-" + i;
+        tl.fromTo(id, { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.28, ease: "power2.out", overwrite: "auto" }, g.start);
+        tl.to(id, { opacity: 0, y: -10, duration: 0.18, ease: "power2.in", overwrite: "auto" }, g.end - 0.12);
+        tl.set(id, { opacity: 0, y: 22 }, g.end);
+      });
+
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

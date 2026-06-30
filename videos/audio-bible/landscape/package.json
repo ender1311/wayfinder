@@ -1,0 +1,10 @@
+{
+  "name": "audio-bible-landscape",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes hyperframes@0.6.112 preview",
+    "check": "npx --yes hyperframes@0.6.112 lint && npx --yes hyperframes@0.6.112 validate",
+    "render": "npx --yes hyperframes@0.6.112 render"
+  }
+}

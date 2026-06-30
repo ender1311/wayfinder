@@ -1,0 +1,1 @@
+export const DEFAULT_PLAN_LIMIT = 10000;

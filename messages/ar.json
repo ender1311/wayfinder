@@ -1,0 +1,1711 @@
+{
+  "localeNames": {
+    "en": "الإنجليزية",
+    "es": "الإسبانية",
+    "fr": "الفرنسية",
+    "pt-BR": "البرتغالية (البرازيل)",
+    "de": "الألمانية",
+    "af": "الأفريكانية",
+    "ar": "العربية"
+  },
+  "login": {
+    "loadingKicker": "أدوات نمو YouVersion",
+    "welcomeHeading": "مرحباً بك في Wayfinder.",
+    "welcomeLead": "روابط عميقة جاهزة للإطلاق، واستكشاف الخطط، وسير عمل الصلاة في مكان واحد.",
+    "loadingHeading": "جارٍ تحميل مساحة العمل",
+    "loadingBody": "جارٍ التحقق من جلسة YouVersion الخاصة بك.",
+    "kicker": "Wayfinder by YouVersion",
+    "heading": "أنشئ مسارات حملات موثوقة بجهد أقل.",
+    "lead": "يمنح Wayfinder الفرق الداخلية مكاناً متسقاً لإنشاء روابط Branch، وتجميع تجارب الصلاة، وفحص مجموعات الخطط عبر اللغات.",
+    "pillBranch": "إنشاء Branch",
+    "pillQr": "تصدير QR",
+    "pillPlans": "تصفح الخطط",
+    "statDirectLabel": "مباشر",
+    "statDirectValue": "روابط",
+    "statDirectCopy": "من فكرة الحملة إلى الوجهة القابلة للمشاركة.",
+    "statGlobalLabel": "عالمي",
+    "statGlobalValue": "خطط",
+    "statGlobalCopy": "مجموعات ولغات في تدفق واحد قابل للبحث.",
+    "statReadyLabel": "جاهز",
+    "statReadyValue": "صلاة",
+    "statReadyCopy": "أنشئ مرة واحدة، وتحقق من الطول، ثم انشر بنظافة.",
+    "eyebrow": "وصول داخلي",
+    "signInHeading": "سجّل الدخول إلى مساحة عملك",
+    "accountHelp": "استخدم حساب عمل YouVersion الخاص بك (<domains></domains>) للوصول إلى Wayfinder.",
+    "featureTruthTitle": "مصدر واحد للحقيقة",
+    "featureTruthBody": "تبقي مساحة العمل المُعاد تصميمها توليد الروابط وتأليف الصلوات واستكشاف الخطط في نظام واحد.",
+    "featureSpeedTitle": "مبني لسرعة الحملات",
+    "featureSpeedBody": "أنشئ مخرجات يمكنك نسخها أو معاينتها أو إرسالها إلى الأدوات اللاحقة فوراً.",
+    "unauthorized": "حسابك غير مخوّل لاستخدام هذا التطبيق.",
+    "signInButton": "تسجيل الدخول باستخدام Google",
+    "signingIn": "جارٍ تسجيل الدخول...",
+    "secureAccess": "وصول آمن لأعضاء فريق YouVersion فقط",
+    "proverbs": "Wayfinder مستوحى من الأمثال 3:6: طريق أوضح إلى المحتوى."
+  },
+  "common": {
+    "language": "اللغة",
+    "copy": "نسخ",
+    "copied": "تم النسخ",
+    "cancel": "إلغاء",
+    "save": "حفظ",
+    "loading": "جارٍ التحميل",
+    "moreInfo": "مزيد من المعلومات"
+  },
+  "tutorials": {
+    "playVideo": "تشغيل الفيديو",
+    "title": "الدروس التعليمية",
+    "heroTitle": "تعلّم Wayfinder في دقيقة",
+    "lead": "شروحات قصيرة وودية لكل أداة. شاهد واحدة ثم جرّبها بنفسك — كل مقطع أقل من دقيقة، مع تعليق صوتي وترجمة.",
+    "guideCount": "{count, plural, zero {# دليل · شغّل الصوت للتعليق} one {دليل واحد · شغّل الصوت للتعليق} two {دليلان · شغّل الصوت للتعليق} few {# أدلة · شغّل الصوت للتعليق} many {# دليلًا · شغّل الصوت للتعليق} other {# دليل · شغّل الصوت للتعليق}}",
+    "orientationLabel": "اتجاه الفيديو",
+    "landscape": "أفقي",
+    "portrait": "عمودي",
+    "items": {
+      "deeplink-builder": {
+        "title": "منشئ الروابط العميقة",
+        "blurb": "حوّل أي محتوى من YouVersion إلى رابط قابل للمشاركة ورمز QR.",
+        "steps": [
+          "أعطِ رابطك اسم حملة.",
+          "اختر قالباً — مقطعاً أو خطة أو صلاة والمزيد.",
+          "ابنِ المقطع: الإصدار والكتاب والإصحاح والآيات.",
+          "أضف اختياريًا معاملات تتبع UTM.",
+          "انسخ الرابط أو نزّل رمز QR أو أنشئ رابط Branch."
+        ]
+      },
+      "plan-collections": {
+        "title": "مجموعات الخطط",
+        "blurb": "تصفّح خطط القراءة في YouVersion عبر جميع اللغات واحفظ المفضّلة.",
+        "steps": [
+          "اختر مجموعة، أو أدخل معرّفها واضغط الحصول على المجموعات.",
+          "فلتر حسب اللغة بالبحث أو الإعدادات المسبقة.",
+          "تبديل بين عرضَي المجموعات والخطط.",
+          "أضف إلى قائمتي، أو حدّث هذه المجموعة للحصول على أحدث البيانات."
+        ]
+      },
+      "prayer-builder": {
+        "title": "منشئ الصلوات",
+        "blurb": "اكتب صلاة وشاركها كرابط يفتح داخل تطبيق الكتاب المقدس.",
+        "steps": [
+          "اختر لغتك.",
+          "أضف عنوان صلاة قصير وواضح.",
+          "اكتب الصلاة باستخدام شريط التنسيق.",
+          "أضف اختياريًا مصدر UTM والوسيط والحملة.",
+          "انسخ الرابط العميق أو أنشئ رابط Branch قصير."
+        ]
+      },
+      "audio-bible": {
+        "title": "الكتاب المقدس الصوتي",
+        "blurb": "أنشئ روابط الكتاب المقدس الصوتي لحملة كاملة، بعدة لغات في آنٍ واحد.",
+        "steps": [
+          "اختر الكتاب والإصحاح والآيات.",
+          "تأكد من تشغيل تضمين الصوت.",
+          "اختر اللغات باستخدام الأعلى أو الأساسي أو الكل.",
+          "افتح تبويب Braze Liquid وانسخ القالب."
+        ]
+      },
+      "deeplink-inventory": {
+        "title": "مخزون الروابط العميقة",
+        "blurb": "قائمة قابلة للبحث لكل مكان يمكن أن يفتحه رابط داخل YouVersion.",
+        "steps": [
+          "ابحث أو تصفّح الفئات.",
+          "اختر وجهة كفتح مقطع.",
+          "أكمل التفاصيل المطلوبة.",
+          "أنشئ الرابط، ثم انسخ عنوان URL أو نزّل رمز QR."
+        ]
+      },
+      "custom-qr": {
+        "title": "رمز QR مخصص",
+        "blurb": "حوّل أي رابط ويب إلى رمز QR قابل للتتبع، مع توجيه ذكي للأجهزة.",
+        "steps": [
+          "الصق رابطك في مربع URL الرئيسي.",
+          "وجّه اختياريًا مستخدمي iOS وAndroid بشكل منفصل.",
+          "أضف اسم حملة وقناة.",
+          "أنشئ رابط Branch، ثم انسخه أو افتحه أو نزّل ملف PNG."
+        ]
+      }
+    },
+    "captions": "الترجمة"
+  },
+  "home": {
+    "heroEyebrow": "استوديو روابط Wayfinder",
+    "heroTitle": "منشئ الروابط العميقة",
+    "heroDescription": "ابدأ بوجهة YouVersion، وأضف سياق التتبع، ثم صدِّر رابطاً نظيفاً أو رمز QR أو رابطاً قصيراً من Branch دون التنقل بين الأدوات.",
+    "campaignSetupEyebrow": "إعداد الحملة",
+    "campaignSetupHeading": "حدّد المسار",
+    "campaignSetupDescription": "اختر وجهة YouVersion، وأكمل العناصر النائبة المطلوبة، وحافظ على تسمية الحملة منظمة لتقارير واضحة.",
+    "campaignNameLabel": "الحملة *",
+    "campaignNameTooltip": "يُستخدم كاسم حملة Branch وللتصفية التحليلية. استخدم تنسيقاً ثابتاً مثل YYYY-MM-وصف (مثلاً 2026-04-عيد-الفصح) لتبقى التقارير واضحة.",
+    "campaignNamePlaceholder": "مثلاً، حملة-الصيف-2024",
+    "campaignNameHelper": "اسم الحملة المستخدم للتتبع وتوليد Branch والتصفية التحليلية.",
+    "templateLabel": "القالب",
+    "templateTooltip": "اختر نوع محتوى YouVersion الذي تنشئ رابطاً إليه. كل قالب يملأ بنية URL مسبقاً — تقدم الأرقام التعريفية فحسب. قراءة الكتاب المقدس والكتاب المقدس الصوتي يفتحان منتقي المقاطع.",
+    "partnerGuideLabel": "دليل الشريك",
+    "partnerGuideSelectDefault": "اختر دليل شريك...",
+    "partnerLabel": "الشريك",
+    "partnerSelectDefault": "اختر شريكاً...",
+    "planIdOrUrl": "معرّف الخطة أو URL",
+    "deliveryChannelLabel": "قناة التسليم",
+    "deliveryChannelPush": "إشعار فوري",
+    "deliveryChannelInApp": "داخل التطبيق",
+    "deliveryChannelEmail": "بريد إلكتروني",
+    "deliveryChannelEmailHelper": "البريد الإلكتروني يضيف <code>suppress_branch_meta=true</code> لتجاوز بيانات إعادة توجيه Branch.",
+    "attributionEyebrow": "الإسناد",
+    "attributionHeading": "إضافة سياق التتبع",
+    "attributionDescription": "أبقِ استخدام UTM مقصوداً. أضف المعاملات الإضافية فقط عندما تحتاج الحملة فعلاً إلى تفاصيل المصدر والوسيط.",
+    "addUtmLabel": "إضافة معاملات UTM إضافية؟",
+    "addUtmOptional": "(اختياري)",
+    "utmSourceLabel": "مصدر UTM",
+    "utmSourceTooltip": "يحدد مصدر الزيارات (مثلاً facebook أو newsletter). يُعيَّن إلى utm_source في التحليلات وإلى حقل القناة في Branch.",
+    "utmSourcePlaceholder": "مثلاً، facebook، newsletter",
+    "utmMediumLabel": "وسيط UTM",
+    "utmMediumTooltip": "يحدد الوسيط التسويقي (مثلاً social أو email أو cpc). يُعيَّن إلى utm_medium في التحليلات وإلى حقل الميزة في Branch.",
+    "utmMediumPlaceholder": "مثلاً، social، email، cpc",
+    "deliveryEyebrow": "التسليم",
+    "deliveryHeading": "مراجعة وتصدير",
+    "deliveryTooltip": "يُنشئ Branch.io رابطاً قصيراً قابلاً للتتبع (مثلاً wayfinder.sc.link/abc) يفتح تطبيق YouVersion على الجوال. تظهر التحليلات في لوحة تحكم Branch خلال دقائق.",
+    "livePreviewChip": "معاينة مباشرة",
+    "primaryLinkLabel": "الرابط الأساسي",
+    "primaryLinkTooltip": "عنوان URL الكامل للوجهة المبني من قالبك وقيمك. استخدمه مباشرةً لرموز QR أو كعنوان URL احتياطي عند إنشاء رابط Branch قصير.",
+    "copyButton": "نسخ",
+    "openButton": "فتح",
+    "primaryLinkEmptyState": "اختر وجهة وأكمل القيم المطلوبة لإنشاء رابط.",
+    "qrCodeLabel": "رمز QR",
+    "qrCodeTooltip": "يُشفِّر عنوان URL الأساسي الحالي كرمز QR. للحصول على رمز QR قابل للتتبع، انقر أولاً على 'إنشاء رابط Branch' — سيتحدث رمز QR للإشارة إلى الرابط القصير.",
+    "qrCodeHelper": "أنشئ رمز QR للوجهة الحالية.",
+    "downloadPngButton": "تنزيل PNG",
+    "createBranchButton": "إنشاء رابط Branch",
+    "creatingBranchButton": "جارٍ الإنشاء...",
+    "branchUrlLabel": "رابط Branch",
+    "copiedToClipboard": "تم النسخ إلى الحافظة.",
+    "viewAnalytics": "عرض التحليلات",
+    "proverbsReference": "الأمثال 3:6",
+    "proverbsMission": "يوجد Wayfinder لجعل الخطوة التالية واضحة: طريق أوضح إلى المحتوى. نريد مساعدتك في إنشاء وجهات جاهزة للحملات يسهل مشاركتها وتتبعها.",
+    "templates": {
+      "guided-scripture": {
+        "label": "الكتاب المقدس الموجَّه",
+        "description": "قصص كتابية يومية موجَّهة"
+      },
+      "bible-reading": {
+        "label": "قراءة الكتاب المقدس",
+        "description": "آيات أو مقاطع كتابية محددة"
+      },
+      "audio-bible": {
+        "label": "الكتاب المقدس الصوتي",
+        "description": "فصل كتابي مع تشغيل صوتي"
+      },
+      "reading-plans": {
+        "label": "خطط القراءة",
+        "description": "خطط قراءة الكتاب المقدس"
+      },
+      "prayer": {
+        "label": "الصلاة",
+        "description": "صفحة الصلاة"
+      },
+      "verse-of-the-day": {
+        "label": "آية اليوم",
+        "description": "صفحة الآية اليومية"
+      },
+      "give": {
+        "label": "العطاء",
+        "description": "صفحة التبرعات والعطاء"
+      },
+      "partner-page": {
+        "label": "صفحة الشريك",
+        "description": "صفحة شريك المنظمة"
+      },
+      "partner-guides": {
+        "label": "أدلة الشركاء",
+        "description": "محتوى خاص بالشريك"
+      }
+    },
+    "partnerGuides": {
+      "kids-bible-experience": {
+        "label": "تجربة الكتاب المقدس للأطفال",
+        "description": "دليل شريك KBE"
+      },
+      "247-prayer": {
+        "label": "صلاة 24/7",
+        "description": "دليل الشريك"
+      },
+      "bible-project": {
+        "label": "Bible Project",
+        "description": "دليل الشريك"
+      },
+      "reclaim-today": {
+        "label": "Reclaim Today",
+        "description": "دليل الشريك"
+      },
+      "passion-movement": {
+        "label": "حركة Passion",
+        "description": "دليل الشريك"
+      },
+      "jesus-net": {
+        "label": "Jesus.net",
+        "description": "دليل الشريك"
+      },
+      "global-catholic-voices": {
+        "label": "الأصوات الكاثوليكية العالمية",
+        "description": "دليل الشريك"
+      }
+    },
+    "partnerPages": {
+      "8ca25bec-c99d-43cb-96a4-13dc82ab525e": {
+        "label": "متحف الكتاب المقدس"
+      },
+      "5923a1f7-cf0a-4832-9bcc-b88aca5c514a": {
+        "label": "Church of the Highlands"
+      },
+      "b70c5af0-0b4c-41c5-82e2-defff55746d7": {
+        "label": "Gateway Church"
+      }
+    }
+  },
+  "prayer": {
+    "sampleTitle": "A Good Friday Prayer",
+    "sampleBody": "Jesus,\n\nI grieve that the torture and sorrow You endured on the cross were necessary to save humanity.\n\nBecause You didn't want me enslaved to fear, anxiety, or sin-You sacrificed Yourself so that Love could win.\n\nIt's Love that hung upon the cross and gave up everything to rescue me. “It is finished” was a cry of victory, because You defeated everything that held me in captivity.\n\nBecause of Your sacrifice, I can experience intimacy with You forever. Thank You! Help me to know You more, and to reach people with the hope found in You.\n\nIn Jesus' Name, Amen.",
+    "heroEyebrow": "منشئ الصلوات",
+    "heroTitle": "منشئ الصلوات",
+    "heroDescription": "أنشئ صلاة، وحدّد سياق التتبع، ثم صدِّر رابطاً عميقاً أو رابط Branch قصير جاهزاً لـ Beacon أو البريد الإلكتروني أو التسليم داخل التطبيق.",
+    "tabSinglePrayer": "صلاة واحدة",
+    "tabSinglePrayerTooltip": "أنشئ رابطاً عميقاً لصلاة واحدة في كل مرة. أكمل الحقول: العنوان والمحتوى وحقول UTM، ثم انسخ الرابط العميق أو أنشئ رابط Branch قصير.",
+    "tabMultiLanguageImport": "استيراد متعدد اللغات",
+    "contentEyebrow": "محتوى الصلاة",
+    "contentHeading": "اكتب التجربة",
+    "languageLabel": "اللغة",
+    "languageTooltip": "يحدد سياق اللغة لسير عملك فقط — عنوان URL للرابط العميق المُنشأ مستقل عن اللغة. استخدم الاستيراد متعدد اللغات لإنشاء روابط دفعية لعدة لغات.",
+    "languageHelper": "هذا الحقل لسير عملك فقط. عنوان URL المُنشأ لإدخال لغة واحدة في كل مرة.",
+    "titleLabel": "عنوان الصلاة",
+    "titleTooltip": "يظهر بشكل بارز على بطاقة الصلاة في تطبيق YouVersion. محدود بـ 50 حرفاً ليناسب تخطيط البطاقة — اجعله قصيراً ومعبّراً.",
+    "titlePlaceholder": "عنوان الصلاة",
+    "bodyLabel": "نص الصلاة (محرر النص الغني)",
+    "bodyTooltip": "يتحول تنسيق HTML إلى نص فقرات نظيف قبل ترميزه في الرابط العميق. تُزال الخطوط العريضة والمائلة والقوائم — يُستخدم محتوى النص فقط.",
+    "bodyAriaLabel": "محرر النص الغني لنص الصلاة",
+    "bodyHelper": "يتحول النص المنسَّق إلى فقرات نظيفة للرابط العميق للصلاة.",
+    "toolbarBold": "عريض",
+    "toolbarItalic": "مائل",
+    "toolbarUnderline": "مسطّر",
+    "toolbarBullets": "نقاط",
+    "toolbarNumbers": "أرقام",
+    "toolbarClearFormat": "مسح التنسيق",
+    "trackingEyebrow": "معاملات التتبع",
+    "trackingHeading": "حافظ على نظافة الإسناد",
+    "utmMediumLabel": "UTM Medium",
+    "utmMediumTooltip": "يُعيَّن إلى حقل الميزة في Branch. استخدم push للإشعارات الفورية، وemail لحملات البريد الإلكتروني، وin-app للرسائل داخل التطبيق.",
+    "utmSourceLabel": "UTM Source",
+    "utmSourceTooltip": "يُعيَّن إلى حقل القناة في Branch. استخدم Push للإشعارات الفورية، وEmail للبريد الإلكتروني. هذه هي المنصة أو الأداة التي تُسلِّم الصلاة.",
+    "utmCampaignLabel": "UTM Campaign",
+    "utmCampaignTooltip": "يُعيَّن إلى حقل الحملة في Branch. استخدم تنسيق YYYY-MM-وصف لفلترة تحليلية متسقة.",
+    "deeplinkLengthLabel": "طول الرابط العميق:",
+    "deeplinkLengthUnit": "حرف",
+    "beaconLimitExceeded": "يتجاوز هذا حد 255 حرفاً للرابط العميق في Beacon. أنشئ واستخدم رابط Branch قصير أدناه.",
+    "beaconLimitOk": "هذا الرابط العميق ضمن حد التخزين البالغ 255 حرفاً.",
+    "deeplinkLengthTooltip": "يضع Beacon (نظام الإشعارات الفورية في YouVersion) حداً قدره 255 حرفاً للرابط العميق. إذا تجاوز رابطك هذا الحد، أنشئ رابط Branch قصير أدناه — فهو أقصر بكثير ويعمل في كل مكان.",
+    "copyDeeplinkButton": "نسخ الرابط العميق",
+    "copiedButton": "تم النسخ",
+    "openDeeplinkButton": "فتح الرابط العميق",
+    "createBranchButton": "إنشاء رابط Branch قصير",
+    "creatingBranchButton": "جارٍ إنشاء رابط Branch...",
+    "resetSampleButton": "إعادة تعيين النموذج",
+    "encodedDeeplinkLabel": "الرابط العميق المُشفَّر",
+    "branchShortLinkLabel": "رابط Branch القصير",
+    "branchShortLinkTooltip": "عنوان URL قصير من Branch (مثلاً wayfinder.sc.link/abc) يُغلِّف رابطك العميق. مُوصى به عندما يتجاوز الرابط العميق 255 حرفاً — مطلوب لتوافق Beacon.",
+    "branchRecommendedChip": "{length} حرف · مُوصى به لـ Beacon",
+    "branchShortLinkPlaceholder": "أنشئ رابط Branch قصير لتناسب حدود 255 حرفاً للرابط العميق.",
+    "copyBranchLinkButton": "نسخ رابط Branch",
+    "openBranchLinkButton": "فتح رابط Branch",
+    "viewBranchAnalytics": "عرض تحليلات Branch",
+    "previewEyebrow": "معاينة مباشرة",
+    "previewHeading": "شاهد العرض النهائي",
+    "previewAddPrayer": "إضافة صلاة",
+    "previewSave": "حفظ",
+    "previewTitlePlaceholder": "عنوان الصلاة",
+    "previewBodyPlaceholder": "سيظهر نص الصلاة هنا.",
+    "previewPrivacyNotice": "صلاتك خاصة، حتى تختار مشاركتها.",
+    "referenceEyebrow": "المدخلات المُنشأة",
+    "referenceHeading": "حمولة المرجع",
+    "referenceLanguageLabel": "اللغة:",
+    "referenceTitleLabel": "العنوان:",
+    "referenceBodyLabel": "النص:",
+    "importDropZoneHeading": "أفلِت ملفات YAML للصلاة هنا",
+    "importDropZoneBody": "ملفات باسم <enExample>*-en.yml</enExample> و<esExample>*-es.yml</esExample> وغيرها. يتم استخراج اللغة من لاحقة اسم الملف.",
+    "importBrowseFiles": "تصفّح الملفات",
+    "importCopyAllLinks": "نسخ جميع الروابط",
+    "importCopiedAll": "تم النسخ!",
+    "importDownloadTsv": "تنزيل TSV",
+    "importGenerateLiquid": "إنشاء Braze Liquid",
+    "importHideLiquid": "إخفاء Braze Liquid",
+    "importClearAll": "مسح الكل",
+    "importLanguagesChip": "{count, plural, zero {# لغة} one {لغة واحدة} two {لغتان} few {# لغات} many {# لغة} other {# لغة}}",
+    "importLiquidTemplateLabel": "قالب Braze Liquid",
+    "importCopyLiquid": "نسخ",
+    "importCopiedLiquid": "تم النسخ!",
+    "importRemoveButton": "إزالة",
+    "importRemoveAriaLabel": "إزالة {languageName}",
+    "importTitleLabel": "العنوان",
+    "importBodyPreviewLabel": "معاينة النص",
+    "importShowMore": "عرض المزيد",
+    "importShowLess": "عرض أقل",
+    "importDeeplinkLabel": "الرابط العميق",
+    "importDeeplinkChars": "{count} حرف",
+    "importDeeplinkExceedsLimit": " — يتجاوز حد 255 حرف في Beacon",
+    "importDeeplinkCopy": "نسخ",
+    "importDeeplinkCopied": "تم النسخ!",
+    "importBeaconWarning": "اختصره بـ Branch.io قبل استخدامه في إشعارات Beacon الفورية.",
+    "importEmptyState": "لم يتم استيراد أي ملفات بعد. أفلِت ملفات YAML أعلاه للبدء."
+  },
+  "audio": {
+    "eyebrow": "الكتاب المقدس المسموع",
+    "heading": "إنشاء روابط عميقة صوتية",
+    "description": "يُنشئ روابط صوتية من Bible.com وقوالب Braze Liquid لحملات متعددة اللغات. اختر مقطعاً ولغات، ثم انسخ Liquid مباشرةً إلى Braze.",
+    "passageSectionLabel": "المقطع",
+    "bookLabel": "الكتاب",
+    "oldTestamentGroup": "العهد القديم",
+    "newTestamentGroup": "العهد الجديد",
+    "chapterLabel": "الإصحاح",
+    "chapterPlaceholder": "مثال: 24",
+    "verseLabel": "الآية / النطاق",
+    "versePlaceholder": "مثال: 1 أو 1-5",
+    "audioToggleLabel": "تضمين",
+    "audioTooltip": "يُضيف ?audio=true إلى الرابط، ليفتح الكتاب المقدس في وضع التشغيل الصوتي. عطّل هذا الخيار للحصول على رابط قراءة مرئية عادي.",
+    "utmSectionLabel": "تتبع UTM (اختياري)",
+    "utmCampaignLabel": "الحملة",
+    "utmCampaignTooltip": "يُعرّف هذه الحملة في التحليلات. استخدم تنسيقاً ثابتاً مثل YYYY-MM-description (مثال: 2026-03-easter-challenge).",
+    "utmCampaignPlaceholder": "مثال: 2026-03-easter-challenge",
+    "utmSourceLabel": "المصدر",
+    "utmSourceTooltip": "مصدر حركة المرور. القيمة الافتراضية هي ContentCard لبطاقات المحتوى داخل التطبيق في Braze. غيّرها لتتناسب مع قناة التسليم.",
+    "utmSourcePlaceholder": "ContentCard",
+    "utmMediumLabel": "الوسيط",
+    "utmMediumTooltip": "الوسيط التسويقي. القيمة الافتراضية هي contentCard لتسليم Braze. غيّرها إلى email أو push أو نوع قناتك.",
+    "utmMediumPlaceholder": "contentCard",
+    "languagesLabel": "اللغات",
+    "languagesSelectedCount": "({count} مختارة)",
+    "languagesTooltip": "الأعلى: أكثر لغات تطبيق YouVersion استخداماً. الأساسية: اللغات التي لديها أكثر من مليون مستخدم نشط. الكل: كل لغة مدعومة بإصدار من الكتاب المقدس المسموع.",
+    "topLanguagesButton": "الأعلى {count}",
+    "coreLanguagesButton": "الأساسية ({count})",
+    "allLanguagesButton": "الكل ({count})",
+    "clearLanguagesButton": "مسح",
+    "brazeLiquidTab": "Braze Liquid",
+    "brazeLiquidTooltip": "الصق هذا القالب مباشرةً في محرر رسائل Braze. يُوجّه متغير Liquid كل مستخدم تلقائياً إلى رابط الصوت بلغته بناءً على السمة المخصصة language_preference.",
+    "individualUrlsTab": "روابط فردية ({count})",
+    "generatedLiquidLabel": "Liquid المُنشأ",
+    "copyButton": "نسخ",
+    "copiedButton": "تم النسخ!",
+    "liquidEmptyState": "— اختر كتاباً وإصحاحاً ولغة واحدة على الأقل للتوليد —",
+    "urlsEmptyState": "اختر كتاباً وإصحاحاً ولغة واحدة على الأقل لتوليد الروابط.",
+    "tableHeaderLanguage": "اللغة",
+    "tableHeaderVersionId": "رقم الإصدار",
+    "tableHeaderUrl": "الرابط",
+    "languageVersionTooltip": "{languageName} — الإصدار {versionId}"
+  },
+  "qr": {
+    "heroEyebrow": "رمز QR مخصص",
+    "heroTitle": "رمز QR مخصص",
+    "heroDescription": "أنشئ رابط Branch مُتتبَّعاً ورمز QR لأي رابط. وجِّه اختياريًّا مستخدمي iOS وAndroid إلى وجهات مختلفة.",
+    "destinationEyebrow": "الوجهة",
+    "destinationHeading": "أدخل روابطك",
+    "destinationDescription": "الرابط الرئيسي هو ما يصل إليه جميع المستخدمين افتراضيًّا. تجاوز اختياريًّا التوجيه لأجهزة iOS وAndroid.",
+    "mainUrlLabel": "الرابط الرئيسي *",
+    "mainUrlTooltip": "يصل جميع المستخدمين هنا بشكل افتراضي. يستخدم مستخدمو سطح المكتب دائمًا هذا الرابط حتى عند تعيين تجاوزات iOS أو Android. يجب أن يكون HTTPS.",
+    "mainUrlSubtle": "يصل مستخدمو سطح المكتب وأي منصة بدون تجاوز محدد هنا.",
+    "iosUrlLabel": "رابط iOS",
+    "optional": "(اختياري)",
+    "iosUrlTooltip": "يُوجَّه مستخدمو iPhone وiPad هنا بدلًا من الرابط الرئيسي. مفيد لروابط App Store أو الروابط العميقة لـ iOS.",
+    "iosUrlSubtle": "يصل مستخدمو iPhone وiPad هنا بدلًا من ذلك.",
+    "androidUrlLabel": "رابط Android",
+    "androidUrlTooltip": "يُوجَّه مستخدمو Android هنا بدلًا من الرابط الرئيسي. مفيد لروابط Play Store أو الروابط العميقة لـ Android.",
+    "androidUrlSubtle": "يصل مستخدمو Android هنا بدلًا من ذلك.",
+    "attributionEyebrow": "الإحالة",
+    "attributionHeading": "تتبع Branch",
+    "attributionDescription": "الحملة مطلوبة للتحليلات. يساعد القناة في التصفية حسب مصدر الزيارات.",
+    "campaignLabel": "الحملة *",
+    "campaignTooltip": "مطلوب لتحليلات Branch. يظهر كاسم الحملة في لوحة Branch. استخدم تنسيقًا متسقًا مثل YYYY-MM-وصف.",
+    "campaignPlaceholder": "مثل: 2026-easter-custom",
+    "channelLabel": "القناة",
+    "channelTooltip": "يُعرِّف مصدر الزيارات في تحليلات Branch (مثل: social، email، print). يساعد في تصفية روابطك حسب طريقة التسليم.",
+    "channelPlaceholder": "مثل: social, email, print",
+    "outputEyebrow": "المخرجات",
+    "outputHeading": "QR والرابط",
+    "outputTooltip": "يعرض رمز QR معاينة للرابط الرئيسي فورًا. بعد إنشاء رابط Branch، يتحدث رمز QR لترميز الرابط القصير المُتتبَّع — هذه هي النسخة للمشاركة أو الطباعة.",
+    "chipBranchLink": "رابط Branch",
+    "chipPreviewOnly": "معاينة فقط",
+    "qrCodeLabel": "رمز QR",
+    "qrDescriptionBranch": "يرمّز رابط Branch القصير الخاص بك. توجيه المنصة نشط — يصل مستخدمو iOS وAndroid إلى روابطهم الخاصة.",
+    "qrDescriptionPreview": "يرمّز <strong>الرابط الرئيسي فقط</strong> — بدون توجيه المنصة. أنشئ رابط Branch أدناه للحصول على رمز QR المُتتبَّع.",
+    "downloadPng": "تنزيل PNG",
+    "generateBranchButton": "إنشاء رابط Branch",
+    "creatingButton": "جارٍ الإنشاء...",
+    "validationBothMissing": "أدخل رابطًا رئيسيًّا (https://) وحملة للمتابعة.",
+    "validationMissingUrl": "أدخل رابطًا رئيسيًّا يبدأ بـ https:// للمتابعة.",
+    "validationMissingCampaign": "أدخل اسم حملة للمتابعة.",
+    "copyButton": "نسخ",
+    "copiedButton": "تم النسخ!",
+    "openButton": "فتح",
+    "branchUrlLabel": "رابط Branch",
+    "viewAnalytics": "عرض التحليلات"
+  },
+  "plans": {
+    "heroEyebrow": "مجموعات الخطط",
+    "heroTitle": "استكشاف مجموعة خطط",
+    "step1Title": "اختر مجموعة خطط",
+    "step1Hint": "اختر مجموعة محفوظة أو ابحث في القائمة الرئيسية أو أدخل معرّف المجموعة.",
+    "step2Title": "تصفية اللغات",
+    "step2Hint": "تضييق النتائج إلى الترجمات التي تهمك.",
+    "step3Title": "نتائج للمجموعة \"{slug}\"",
+    "step3HintNoLanguage": "اختر لغة واحدة على الأقل لعرض الخطط.",
+    "savedCollectionsHeading": "المجموعات المحفوظة",
+    "savedCollectionsDescription": "نقرة واحدة تحمّل المجموعة. استخدم الإدارة لإعادة التسمية أو الحذف.",
+    "backgroundLoadingToast": "جارٍ تحميل خطط إضافية في الخلفية",
+    "addToMyList": "أضف إلى قائمتي",
+    "dismissNotification": "إغلاق الإشعار",
+    "dismissError": "إغلاق الخطأ",
+    "errorPrefix": "خطأ:",
+    "refreshButton": "تحديث هذه المجموعة",
+    "refreshingButton": "جارٍ التحديث...",
+    "refreshedButton": "تم التحديث",
+    "refreshBypassHint": "يتجاوز الذاكرة المؤقتة للحصول على أحدث البيانات",
+    "noPlansFound": "لم يُعثر على خطط",
+    "plansHeading": "الخطط حسب اللغة",
+    "plansShowing": "عرض {from}–{to} من أصل {total} {total, plural, one {خطة} other {خطط}}",
+    "plansLanguagesTotal": "{count} {count, plural, one {لغة} other {لغات}} إجمالاً",
+    "perPageLabel": "لكل صفحة:",
+    "copyPlanUrlAriaLabel": "نسخ رابط الخطة",
+    "copyUrlTitle": "نسخ الرابط",
+    "planDays": "{days} أيام",
+    "planDaysUnknown": "؟ أيام",
+    "planCountBadge": "({count} {count, plural, one {خطة} other {خطط}})",
+    "viewDetails": "عرض التفاصيل",
+    "paginationPage": "الصفحة {current} من {total}",
+    "paginationPrevious": "السابق",
+    "paginationNext": "التالي",
+    "noCollectionsFound": "لم يُعثر على مجموعات",
+    "collectionsHeading": "مجموعات للمجموعة \"{slug}\"",
+    "viewInCassi": "عرض في Cassi",
+    "collectionIdLabel": "المعرّف: {id}",
+    "collectionViewDetails": "عرض التفاصيل",
+    "collectionsTotalLanguages": "الإجمالي: {count} {count, plural, one {لغة} other {لغات}}",
+    "sort": {
+      "label": "ترتيب حسب:",
+      "rating": "التقييم",
+      "planLength": "مدة الخطة",
+      "titleAz": "العنوان أ-ي",
+      "toggleAriaLabel": "تبديل اتجاه الترتيب",
+      "ascending": "تصاعدي",
+      "descending": "تنازلي",
+      "groupAriaLabel": "خيارات الترتيب"
+    },
+    "resultsView": {
+      "ariaLabel": "عرض النتائج",
+      "collections": "المجموعات",
+      "plans": "الخطط",
+      "languagesCount": "{count, plural, one {# لغة} other {# لغات}}",
+      "plansCount": "{count, plural, one {# خطة} other {# خطط}}",
+      "loadingPlans": "جارٍ التحميل"
+    },
+    "filter": {
+      "toggleLabel": "تصفية حسب اللغة",
+      "allPreset": "الكل ({count})",
+      "searchPlaceholder": "ابحث عن اللغات...",
+      "changeViewTitle": "تغيير العرض: {mode}",
+      "changeViewHeading": "تغيير العرض",
+      "selectAll": "تحديد الكل",
+      "clear": "مسح",
+      "selectedSummary": "{selected} من {total} {total, plural, one {لغة} other {لغات}} محدد"
+    },
+    "setInput": {
+      "eyebrow": "محدد المجموعة",
+      "heading": "حدد أو أدخل معرّف مجموعة الخطط",
+      "tabChooseFromList": "اختر من القائمة",
+      "tabEnterManually": "أدخل يدوياً",
+      "placeholder": "مثال: 17 لعيد الميلاد",
+      "fetchingButton": "جارٍ الجلب",
+      "getCollectionsButton": "الحصول على المجموعات",
+      "fetchingStatus": "جارٍ جلب المجموعات",
+      "masterListCount": "{count} في القائمة الرئيسية",
+      "masterListCountWithSaved": "{count} في القائمة الرئيسية + {saved} محفوظة",
+      "browseAllCassi": "تصفح الكل في Cassi",
+      "recentlyViewed": "المشاهدة مؤخراً",
+      "loadCollectionAriaLabel": "تحميل {title} (المجموعة {id})"
+    },
+    "savedCollectionList": {
+      "emptyState": "لا توجد مجموعات محفوظة بعد.",
+      "addCollection": "+ إضافة مجموعة",
+      "loadAriaLabel": "تحميل {title} (المجموعة {id})",
+      "editAriaLabel": "تعديل {title}",
+      "deleteAriaLabel": "حذف {title}",
+      "editButton": "تعديل",
+      "deleteButton": "حذف",
+      "manageButton": "إدارة",
+      "doneButton": "تم",
+      "addCollectionLink": "+ إضافة مجموعة"
+    },
+    "collectionModal": {
+      "addTitle": "إضافة مجموعة",
+      "editTitle": "تعديل المجموعة",
+      "setIdLabel": "معرّف المجموعة",
+      "displayNameLabel": "الاسم المعروض",
+      "displayNamePlaceholder": "مثال: خطط عيد الميلاد",
+      "chooseFromList": "اختر من القائمة",
+      "enterManually": "أدخل يدوياً",
+      "collectionLabel": "المجموعة",
+      "selectPlaceholder": "-- اختر مجموعة --",
+      "collectionsAvailable": "{count} {count, plural, one {مجموعة متاحة} other {مجموعات متاحة}}",
+      "setIdPlaceholder": "مثال: 17",
+      "cassiHint": "معرّف مجموعة الخطط (ابحث عن المعرّفات في",
+      "cassiLinkText": "Cassi",
+      "cancel": "إلغاء",
+      "validating": "جارٍ التحقق...",
+      "saving": "جارٍ الحفظ...",
+      "adding": "جارٍ الإضافة...",
+      "save": "حفظ",
+      "addCollection": "إضافة مجموعة",
+      "validatingStatus": "جارٍ التحقق من معرّف المجموعة...",
+      "addingStatus": "جارٍ إضافة المجموعة...",
+      "errorDisplayNameRequired": "الاسم المعروض مطلوب",
+      "errorSelectCollection": "يرجى اختيار مجموعة",
+      "errorValidSetId": "معرّف مجموعة صالح مطلوب",
+      "errorInvalidId": "معرّف مجموعة غير صالح",
+      "errorFailedSave": "فشل حفظ المجموعة",
+      "errorFailedAdd": "فشل إضافة المجموعة"
+    },
+    "collectionDetailsModal": {
+      "idSetLabel": "المعرّف: {collectionId} | المجموعة: {slug}",
+      "urlLabel": "رابط المجموعة"
+    },
+    "collectionPicker": {
+      "searchPlaceholder": "ابحث عن مجموعات...",
+      "listboxAriaLabel": "المجموعات",
+      "recentHeading": "الأخيرة",
+      "enterCustomSetId": "أدخل معرّف مجموعة مخصصاً"
+    },
+    "deeplinkModal": {
+      "closeAriaLabel": "إغلاق النافذة",
+      "copy": "نسخ",
+      "copied": "تم النسخ!",
+      "open": "فتح",
+      "downloadPng": "تنزيل PNG",
+      "createBranchLink": "إنشاء رابط Branch",
+      "creating": "جارٍ الإنشاء...",
+      "branchUrlHeading": "رابط Branch",
+      "viewAnalytics": "عرض الإحصاءات"
+    },
+    "planDetailsModal": {
+      "loadingPublisher": "جارٍ تحميل الناشر...",
+      "publisherUnavailable": "الناشر غير متاح",
+      "untitledPlan": "خطة بلا عنوان",
+      "daysSuffix": "{days} {days, plural, one {يوم} other {أيام}}",
+      "urlLabel": "رابط الخطة"
+    },
+    "collectionCategories": {
+      "topics": "الاحتياجات والمشاعر",
+      "seasons": "المواسم والأحداث",
+      "bible": "أسفار الكتاب المقدس",
+      "reading": "برامج القراءة",
+      "featured": "مميز ومنسّق",
+      "demographics": "الفئات الديموغرافية",
+      "other": "أخرى"
+    },
+    "collections": {
+      "prayer": {
+        "title": "الصلاة"
+      },
+      "forgiveness": {
+        "title": "المغفرة"
+      },
+      "lenteaster": {
+        "title": "الصوم الكبير/الفصح"
+      },
+      "christmas": {
+        "title": "عيد الميلاد"
+      },
+      "love": {
+        "title": "الحب"
+      },
+      "healing": {
+        "title": "الشفاء"
+      },
+      "fear": {
+        "title": "الخوف"
+      },
+      "stress": {
+        "title": "الضغط النفسي"
+      },
+      "hope": {
+        "title": "الرجاء"
+      },
+      "temptation": {
+        "title": "الإغراء"
+      },
+      "video": {
+        "title": "فيديو"
+      },
+      "faith": {
+        "title": "الإيمان"
+      },
+      "encouragement": {
+        "title": "التشجيع"
+      },
+      "peace": {
+        "title": "السلام"
+      },
+      "young-adults": {
+        "title": "الشباب"
+      },
+      "biblical-study": {
+        "title": "الدراسة الكتابية"
+      },
+      "psalm": {
+        "title": "المزامير"
+      },
+      "james": {
+        "title": "يعقوب"
+      },
+      "deuteronomy": {
+        "title": "التثنية"
+      },
+      "featured-plans": {
+        "title": "الخطط المميزة"
+      },
+      "whole-bible": {
+        "title": "الكتاب المقدس كاملاً"
+      },
+      "youversion-originals": {
+        "title": "أعمال YouVersion الأصلية"
+      },
+      "year-long-bible-plan": {
+        "title": "خطة قراءة الكتاب المقدس لعام كامل"
+      },
+      "christmas-and-advent-plans": {
+        "title": "خطط عيد الميلاد والمجيء"
+      },
+      "email-comm-holy-week-2021": {
+        "title": "الأسبوع المقدس"
+      },
+      "email-int-year-long-plans-2021": {
+        "title": "الخطط السنوية"
+      },
+      "year-long-bible-plans": {
+        "title": "خطط الكتاب المقدس السنوية"
+      },
+      "read-through-the-bible": {
+        "title": "القراءة عبر الكتاب المقدس"
+      },
+      "through-the-new-testament": {
+        "title": "عبر العهد الجديد"
+      },
+      "30-day-bible-challenge": {
+        "title": "تحدي الكتاب المقدس لـ 30 يوماً"
+      },
+      "top-2025-plans": {
+        "title": "أفضل خطط 2025"
+      }
+    }
+  },
+  "inventory": {
+    "heading": "مخزون الروابط العميقة",
+    "eyebrow": "مخزون الروابط العميقة",
+    "description": "تصفح جميع {count} روابط YouVersion العميقة. اختر واحدة لإنشاء رابط مُتتبَّع.",
+    "searchLabel": "بحث",
+    "searchTooltip": "ابحث بواسطة اسم الوجهة أو الوصف أو نمط URL. يتم توسيع الفئات المطابقة تلقائياً.",
+    "searchPlaceholder": "البحث في الروابط العميقة...",
+    "searchAriaLabel": "البحث في الروابط العميقة",
+    "emptySearch": "لا توجد روابط عميقة تطابق بحثك.",
+    "emptySelectionLine1": "اختر رابطاً عميقاً من اليسار لإنشاء رابط مُتتبَّع.",
+    "emptySelectionTooltip": "كل إدخال رابط عميق يحتوي على معاملات URL مسبقة الملء. يتيح لك المنشئ إضافة اسم الحملة وقيم UTM وإنشاء رابط Branch قصير أو تنزيل رمز QR.",
+    "emptySelectionLine2": "يتولى المنشئ إسناد الحملة تلقائياً.",
+    "selectPlaceholder": "— اختر —",
+    "urlPatternLabel": "نمط URL",
+    "copyPattern": "نسخ النمط",
+    "copiedPattern": "تم النسخ!",
+    "channelLabel": "القناة",
+    "optionalParams": "المعاملات الاختيارية ({count})",
+    "resolvedUrlLabel": "URL المحلول",
+    "copyUrl": "نسخ URL",
+    "copiedUrl": "تم النسخ!",
+    "createBranchLink": "إنشاء رابط Branch",
+    "creatingBranchLink": "جارٍ الإنشاء...",
+    "branchLinkLabel": "رابط Branch",
+    "downloadQr": "تنزيل QR",
+    "warningAriaLabel": "تحذير",
+    "referenceBadge": "مرجع",
+    "sourceLabels": {
+      "push": "Push",
+      "inApp": "In-App",
+      "email": "بريد إلكتروني",
+      "social": "اجتماعي",
+      "blog": "Blog"
+    },
+    "categories": {
+      "scripture": "الكتاب المقدس",
+      "readingPlans": "خطط القراءة",
+      "prayer": "الصلاة",
+      "storiesGuidedScripture": "القصص والكتاب المقدس الموجَّه",
+      "giving": "التبرع",
+      "socialCommunity": "الاجتماعي والمجتمع",
+      "contentDiscovery": "المحتوى والاكتشاف",
+      "organizationsChurches": "المنظمات والكنائس",
+      "settingsAccount": "الإعدادات والحساب",
+      "bafk": "BAFK",
+      "bal": "BAL",
+      "transactionalAutomation": "المعاملاتي / الأتمتة"
+    },
+    "entries": {
+      "scripture-bible-reader": {
+        "label": "قارئ الكتاب المقدس",
+        "description": "فتح مقطع كتابي محدد في القارئ.",
+        "notes": "يمكن أن يكون USFM آيةً واحدة (JHN.1.1) أو نطاقاً (JHN.1.1-5) أو إصحاحاً (JHN.1).",
+        "params": {
+          "version_id": {
+            "label": "معرّف إصدار الكتاب المقدس",
+            "placeholder": "مثلاً: 1"
+          },
+          "USFM": {
+            "label": "المقطع الكتابي"
+          }
+        }
+      },
+      "audio-bible": {
+        "label": "الكتاب المقدس الصوتي",
+        "description": "فتح قارئ الكتاب المقدس مع تشغيل الصوت.",
+        "notes": "يتطلب متغير البريد الإلكتروني suppress_branch_meta=true لمنع بيانات Branch التعريفية من تجاوز المقطع.",
+        "params": {
+          "version_id": {
+            "label": "معرّف إصدار الكتاب المقدس",
+            "placeholder": "مثلاً: 1"
+          },
+          "USFM": {
+            "label": "المقطع الكتابي"
+          }
+        }
+      },
+      "bible-reader-no-position": {
+        "label": "قارئ الكتاب المقدس (الاحتفاظ بالموضع)",
+        "description": "فتح قارئ الكتاب المقدس عند آخر موضع قرأه المستخدم دون تغيير الإصدار.",
+        "notes": "suppress_branch_meta=true مطلوب دائماً. معطل حالياً على Bible.com على الويب."
+      },
+      "native-bible-reader": {
+        "label": "قارئ الكتاب المقدس الأصلي (Push/In-App فقط)",
+        "description": "فتح قارئ الكتاب المقدس الأصلي عند آخر موضع للمستخدم باستخدام مخطط youversion://.",
+        "warning": "إذا كان إصدار المستخدم لا يحتوي على المقطع، تعرض التطبيق خطأً دون مسار استرداد واضح.",
+        "notes": "محفوف بالمخاطر مع مرجع USFM — إذا لم يحتوِ إصدار المستخدم على المقطع، فشل التطبيق.",
+        "params": {
+          "reference": {
+            "label": "مرجع USFM",
+            "hint": "يفتح القارئ على هذا المقطع دون تغيير إصدار المستخدم",
+            "placeholder": "مثلاً: JHN.3.16"
+          },
+          "sheet": {
+            "label": "ورقة"
+          }
+        }
+      },
+      "bible-search": {
+        "label": "بحث الكتاب المقدس",
+        "description": "فتح بحث الكتاب المقدس، مع ملء مسبق اختياري لاستعلام.",
+        "notes": "على Bible.com، يؤدي حذف معامل الاستعلام إلى خطأ 404.",
+        "params": {
+          "query": {
+            "label": "استعلام البحث",
+            "placeholder": "مثلاً: نعمة"
+          }
+        }
+      },
+      "bible-versions": {
+        "label": "إصدارات الكتاب المقدس",
+        "description": "فتح متصفح إصدارات الكتاب المقدس، مع إبراز إصدار محدد اختياريًا.",
+        "notes": "يعمل download=true فقط في التطبيق؛ يُتجاهل على الويب.",
+        "params": {
+          "version_id": {
+            "label": "معرّف الإصدار",
+            "placeholder": "مثلاً: 3523"
+          },
+          "download": {
+            "label": "إظهار مطالبة التنزيل"
+          }
+        }
+      },
+      "bible-languages": {
+        "label": "لغات الكتاب المقدس",
+        "description": "فتح محدد لغة الكتاب المقدس."
+      },
+      "bible-language-tag": {
+        "label": "إصدارات الكتاب المقدس حسب اللغة",
+        "description": "فتح إصدارات الكتاب المقدس مصفّاة حسب لغة محددة.",
+        "notes": "يستخدم رمز لغة مكوّناً من 3 أحرف، على خلاف معظم الروابط الأخرى التي تستخدم رموز من حرفين.",
+        "params": {
+          "LANGUAGE_TAG": {
+            "label": "علامة اللغة",
+            "hint": "رمز من 3 أحرف (مختلف عن رموز الحرفين المستخدمة في أماكن أخرى)",
+            "placeholder": "مثلاً: ara"
+          }
+        }
+      },
+      "find-plans": {
+        "label": "البحث عن خطط",
+        "description": "فتح عرض اكتشاف خطط القراءة."
+      },
+      "specific-plan": {
+        "label": "خطة قراءة محددة",
+        "description": "فتح خطة قراءة محددة، مع البدء بها أو حفظها اختياريًا.",
+        "params": {
+          "PLAN_ID": {
+            "label": "معرّف الخطة",
+            "placeholder": "مثلاً: 60325"
+          },
+          "subscribe": {
+            "label": "بدء الخطة"
+          },
+          "add_to_queue": {
+            "label": "حفظ الخطة"
+          }
+        }
+      },
+      "plan-day": {
+        "label": "يوم محدد من الخطة",
+        "description": "فتح يوم محدد من خطة قراءة.",
+        "params": {
+          "PLAN_ID": {
+            "label": "معرّف الخطة",
+            "placeholder": "مثلاً: 60325"
+          },
+          "DAY": {
+            "label": "رقم اليوم",
+            "placeholder": "مثلاً: 1"
+          }
+        }
+      },
+      "plan-collection": {
+        "label": "مجموعة خطط",
+        "description": "فتح مجموعة خطط قراءة محددة.",
+        "notes": "كل معرّف مجموعة فريد لكل لغة.",
+        "params": {
+          "COLLECTION_ID": {
+            "label": "معرّف المجموعة",
+            "hint": "المعرّفات فريدة لكل لغة",
+            "placeholder": "مثلاً: 123"
+          }
+        }
+      },
+      "saved-plans": {
+        "label": "الخطط المحفوظة",
+        "description": "فتح الخطط المحفوظة للمستخدم.",
+        "notes": "يتوجه إلى Bible.com/app على سطح المكتب أو بدون التطبيق المثبت."
+      },
+      "my-plans": {
+        "label": "خططي",
+        "description": "فتح الخطط النشطة للمستخدم.",
+        "notes": "يتوجه إلى Bible.com/app على سطح المكتب أو بدون التطبيق المثبت."
+      },
+      "prayer-view": {
+        "label": "عرض الصلاة",
+        "description": "فتح قسم الصلاة (المزيد → الصلاة)."
+      },
+      "prayer-list": {
+        "label": "قائمة الصلاة",
+        "description": "فتح قائمة صلاة المستخدم."
+      },
+      "prayer-add": {
+        "label": "إضافة صلاة",
+        "description": "فتح شاشة إضافة صلاة، مع ملء مسبق اختياري.",
+        "params": {
+          "title": {
+            "label": "عنوان الصلاة",
+            "placeholder": "مثلاً: لمجتمعنا"
+          },
+          "description": {
+            "label": "الوصف"
+          },
+          "usfm": {
+            "label": "مرجع كتابي",
+            "placeholder": "مثلاً: JHN.3.16"
+          }
+        }
+      },
+      "guided-prayer": {
+        "label": "صلاة موجَّهة",
+        "description": "فتح صلاة اليوم الموجَّهة (guide_id 1).",
+        "notes": "يُستخدم guide_id 1 (الصلاة الموجَّهة) فقط حالياً.",
+        "params": {
+          "GUIDE_ID": {
+            "label": "معرّف الدليل",
+            "hint": "استخدم 1 للصلاة الموجَّهة. لا توجد معرّفات دليل أخرى مستخدمة حالياً.",
+            "placeholder": "1"
+          },
+          "day_of_year": {
+            "label": "يوم السنة",
+            "hint": "عرض صلاة يوم محدد موجَّهة بدلاً من صلاة اليوم",
+            "placeholder": "مثلاً: 180"
+          }
+        }
+      },
+      "guided-scripture": {
+        "label": "الكتاب المقدس الموجَّه (اليوم)",
+        "description": "فتح قصة الكتاب المقدس الموجَّهة لهذا اليوم.",
+        "params": {
+          "cohort": {
+            "label": "المجموعة",
+            "hint": "مرّر \"kids\" لإظهار قصة تجربة الكتاب المقدس للأطفال"
+          }
+        }
+      },
+      "guided-scripture-id": {
+        "label": "كتاب مقدس موجَّه محدد",
+        "description": "فتح قصة كتاب مقدس موجَّهة محددة بالمعرّف.",
+        "params": {
+          "STORY_ID": {
+            "label": "معرّف القصة",
+            "placeholder": "مثلاً: 12345"
+          }
+        }
+      },
+      "votd": {
+        "label": "آية اليوم",
+        "description": "فتح عرض آية اليوم.",
+        "warning": "لا يعمل على Android. خطأ: BA-7285 (إشعار Push الخاص بـ VOTD يفتح شاشة رمادية)."
+      },
+      "votd-image-share": {
+        "label": "مشاركة صورة الآية",
+        "description": "فتح صفحة مشاركة/حفظ صورة لصورة آية محددة.",
+        "params": {
+          "LANGUAGE_TAG": {
+            "label": "علامة اللغة",
+            "placeholder": "مثلاً: ar"
+          },
+          "USFM": {
+            "label": "مرجع كتابي",
+            "placeholder": "مثلاً: JHN.3.16"
+          },
+          "IMAGE_ID": {
+            "label": "معرّف الصورة",
+            "placeholder": "مثلاً: 42"
+          }
+        }
+      },
+      "giving": {
+        "label": "التبرع",
+        "description": "فتح عرض التبرع، مع ملء الصندوق والتكرار والمبلغ مسبقاً اختياريًا.",
+        "params": {
+          "fund": {
+            "label": "الصندوق"
+          },
+          "frequency": {
+            "label": "التكرار"
+          },
+          "amount": {
+            "label": "المبلغ",
+            "placeholder": "مثلاً: 25"
+          }
+        }
+      },
+      "giving-history": {
+        "label": "سجل التبرعات",
+        "description": "فتح سجل التبرعات، مع تصفية اختيارية حسب السنة.",
+        "notes": "يعمل ?year= على iOS فقط وليس على Android أو الويب. يعرض الويب السجل حتى بدون تسجيل دخول دون أي تعليق.",
+        "params": {
+          "year": {
+            "label": "السنة",
+            "hint": "معامل year يعمل على iOS فقط؛ يُتجاهل على Android والويب",
+            "placeholder": "مثلاً: 2025"
+          }
+        }
+      },
+      "giving-scheduled": {
+        "label": "التبرع المجدوَل",
+        "description": "فتح عرض إدارة التبرعات المتكررة.",
+        "notes": "لا يُظهر أي إشارة إلى حالة تسجيل الخروج عند زيارته بدون مصادقة."
+      },
+      "giving-impact": {
+        "label": "أثر التبرع",
+        "description": "فتح صفحة أثر التبرع."
+      },
+      "giving-donate": {
+        "label": "التبرع — /donate (مهجور)",
+        "description": "مسار /donate القديم المستخدم في مقالات المدونة القديمة.",
+        "notes": "لم يعد التسويق يستخدمه. قد لا يزال موجوداً في مقالات المدونة القديمة.",
+        "params": {
+          "fund": {
+            "label": "الصندوق"
+          },
+          "frequency": {
+            "label": "التكرار"
+          },
+          "amount": {
+            "label": "المبلغ",
+            "placeholder": "مثلاً: 25"
+          }
+        }
+      },
+      "connections": {
+        "label": "إضافة أصدقاء",
+        "description": "فتح عرض إضافة الأصدقاء / الاتصالات."
+      },
+      "community": {
+        "label": "المجتمع",
+        "description": "فتح عرض المجتمع."
+      },
+      "friends": {
+        "label": "الأصدقاء",
+        "description": "فتح عرض الأصدقاء."
+      },
+      "badges": {
+        "label": "الشارات",
+        "description": "فتح عرض الشارات."
+      },
+      "share-app": {
+        "label": "مشاركة التطبيق",
+        "description": "فتح عرض مشاركة تطبيق YouVersion."
+      },
+      "today": {
+        "label": "خلاصة اليوم / فتح التطبيق",
+        "description": "فتح خلاصة اليوم (أو صفحة تنزيل التطبيق على الويب)."
+      },
+      "discover": {
+        "label": "اكتشاف",
+        "description": "فتح عرض الاكتشاف."
+      },
+      "blog-en": {
+        "label": "المدونة (بالإنجليزية)",
+        "description": "فتح مدونة YouVersion الإنجليزية، اختياريًا إلى مقالة محددة.",
+        "params": {
+          "p": {
+            "label": "معرّف مقالة المدونة",
+            "placeholder": "مثلاً: 12345"
+          }
+        }
+      },
+      "blog-intl": {
+        "label": "المدونة (دولية)",
+        "description": "فتح مدونة YouVersion بلغة محددة، اختياريًا إلى مقالة.",
+        "params": {
+          "LANGUAGE_TAG": {
+            "label": "علامة اللغة",
+            "placeholder": "مثلاً: ar"
+          },
+          "p": {
+            "label": "معرّف مقالة المدونة",
+            "placeholder": "مثلاً: 12345"
+          }
+        }
+      },
+      "explore-churches": {
+        "label": "عرض الكنائس",
+        "description": "فتح عرض الكنائس في الاكتشاف."
+      },
+      "explore-churches-near-me": {
+        "label": "الكنائس القريبة مني",
+        "description": "فتح عرض الكنائس القريبة مني."
+      },
+      "in-app-share-plan": {
+        "label": "رابط مشاركة الخطة مع الأصدقاء",
+        "description": "رابط مُولَّد داخل التطبيق لدعوة شخص إلى خطة الخطط مع الأصدقاء.",
+        "notes": "مُولَّد من واجهة Firebase الخلفية. يعرض المستخدم المدعو والخطة المدعوة.",
+        "params": {
+          "UUID": {
+            "label": "UUID الدعوة",
+            "placeholder": "UUID من واجهة Firebase الخلفية"
+          },
+          "PLAN_ID": {
+            "label": "معرّف الخطة",
+            "placeholder": "مثلاً: 60325"
+          }
+        }
+      },
+      "organization-page": {
+        "label": "صفحة المنظمة",
+        "description": "فتح صفحة شريك منظمة/كنيسة محددة.",
+        "params": {
+          "ORGANIZATION_ID": {
+            "label": "معرّف المنظمة",
+            "placeholder": "مثلاً: 5923a1f7-cf0a-4832-9bcc-b88aca5c514a"
+          }
+        }
+      },
+      "organizations-following": {
+        "label": "المنظمات المتابَعة",
+        "description": "فتح عرض المنظمات التي يتابعها المستخدم."
+      },
+      "share-plan-link": {
+        "label": "رابط مشاركة الخطة",
+        "description": "رابط قابل للمشاركة لخطة قراءة محددة.",
+        "params": {
+          "PLAN_ID": {
+            "label": "معرّف الخطة",
+            "placeholder": "مثلاً: 60325"
+          }
+        }
+      },
+      "notifications-inbox": {
+        "label": "صندوق الإشعارات",
+        "description": "فتح صندوق الإشعارات داخل التطبيق.",
+        "notes": "استخدم https://bible.com/settings لروابط البريد الإلكتروني بدلاً من ذلك."
+      },
+      "notifications-settings": {
+        "label": "إعدادات الإشعارات",
+        "description": "فتح إعدادات الإشعارات.",
+        "notes": "استخدم https://bible.com/settings لروابط البريد الإلكتروني بدلاً من ذلك."
+      },
+      "settings-language": {
+        "label": "إعدادات اللغة",
+        "description": "فتح إعدادات اللغة (واجهة التطبيق ونص الكتاب المقدس ومحددات لغة الخطط).",
+        "notes": "يُظهر Bible.com خطأ 404 على هذا المسار."
+      },
+      "settings-main": {
+        "label": "الإعدادات",
+        "description": "فتح عرض الإعدادات الرئيسية."
+      },
+      "settings-kids": {
+        "label": "إعدادات تجربة الكتاب المقدس للأطفال",
+        "description": "فتح إعداد تجربة الكتاب المقدس للأطفال.",
+        "notes": "يختلف السلوك بين iOS وAndroid. قد يُهجَر مع تغييرات الوضع 1 المستقبلية."
+      },
+      "help": {
+        "label": "المساعدة",
+        "description": "فتح موقع مساعدة YouVersion."
+      },
+      "privacy": {
+        "label": "سياسة الخصوصية",
+        "description": "فتح صفحة سياسة الخصوصية."
+      },
+      "terms": {
+        "label": "شروط الاستخدام",
+        "description": "فتح صفحة شروط الاستخدام."
+      },
+      "votd-subscription": {
+        "label": "الاشتراك في آية اليوم",
+        "description": "فتح إعدادات إشعارات آية اليوم، اختياريًا مع رمز إشعار.",
+        "notes": "لا يعمل الرمز على الويب الاحتياطي؛ لا يزال يتطلب إعادة المصادقة.",
+        "params": {
+          "token": {
+            "label": "رمز الإشعار",
+            "placeholder": "رمز الإشعار"
+          }
+        }
+      },
+      "unsubscribe": {
+        "label": "إلغاء الاشتراك",
+        "description": "إلغاء الاشتراك في اتصالات البريد الإلكتروني.",
+        "params": {
+          "product": {
+            "label": "المنتج"
+          },
+          "type": {
+            "label": "نوع البريد الإلكتروني"
+          },
+          "token": {
+            "label": "رمز الإشعار",
+            "placeholder": "رمز الإشعار"
+          }
+        }
+      },
+      "unsubscribe-manage": {
+        "label": "إدارة إلغاء الاشتراك",
+        "description": "فتح صفحة إدارة إلغاء الاشتراك الكاملة.",
+        "params": {
+          "token": {
+            "label": "رمز الإشعار",
+            "hint": "يصادق تلقائياً عند وجوده",
+            "placeholder": "رمز الإشعار"
+          }
+        }
+      },
+      "share-app-link": {
+        "label": "رابط مشاركة التطبيق",
+        "description": "رابط مُولَّد داخل التطبيق لمشاركته أو إضافة صديق (مسار URL الدقيق غير معروف).",
+        "notes": "مقاطع مسار URL الدقيقة غير معروفة — مُولَّدة من التطبيق. يُعامَل كمرجع فقط."
+      },
+      "bafk-landing-ba": {
+        "label": "صفحة هبوط BAFK (عبر BA)",
+        "description": "فتح صفحة هبوط BAFK داخل تطبيق الكتاب المقدس الرئيسي.",
+        "notes": "يُفتح داخل BA الرئيسي، وليس في BAFK نفسه."
+      },
+      "bafk-website": {
+        "label": "موقع BAFK",
+        "description": "فتح موقع BAFK في متصفح مضمَّن.",
+        "notes": "يُفتح داخل BA الرئيسي، وليس في BAFK نفسه."
+      },
+      "bafk-open": {
+        "label": "فتح BAFK",
+        "description": "فتح تطبيق BAFK."
+      },
+      "bafk-story": {
+        "label": "قصة BAFK محددة",
+        "description": "فتح قصة محددة في BAFK.",
+        "params": {
+          "STORY_ID": {
+            "label": "معرّف القصة",
+            "placeholder": "مثلاً: 123"
+          }
+        }
+      },
+      "bal-votd": {
+        "label": "BAL: اليوم / مشاركة آية اليوم",
+        "description": "عرض اليوم في BAL. مرّر share=true لفتح صفحة مشاركة آية اليوم.",
+        "notes": "يستخدم BAL زوجاً مفتاح/قيمة: المفتاح = \"route\"، القيمة = قالب URL هذا. حد 200 حرف للقيمة.",
+        "params": {
+          "share": {
+            "label": "فتح صفحة المشاركة"
+          }
+        }
+      },
+      "bal-reader": {
+        "label": "BAL: القارئ",
+        "description": "عرض القارئ في BAL. مرّر مرجع USFM اختياريًا.",
+        "notes": "يستخدم BAL زوجاً مفتاح/قيمة: المفتاح = \"route\"، القيمة = قالب URL هذا. حد 200 حرف. نطاقات USFM غير مدعومة — استخدم ترميز +.",
+        "params": {
+          "reference": {
+            "label": "مرجع USFM",
+            "hint": "لا يدعم BAL النطاقات (JHN.1.1-5) — استخدم تنسيق JHN.1.1+JHN.1.2",
+            "placeholder": "مثلاً: JHN.3.16"
+          },
+          "version": {
+            "label": "الإصدار",
+            "hint": "مرّر 0 للاحتفاظ بإصدار المستخدم الحالي",
+            "placeholder": "0"
+          }
+        }
+      },
+      "bal-guides": {
+        "label": "BAL: الأدلة",
+        "description": "عرض الأدلة في BAL.",
+        "notes": "يستخدم BAL زوجاً مفتاح/قيمة: المفتاح = \"route\"، القيمة = قالب URL هذا. حد 200 حرف."
+      },
+      "bal-profile": {
+        "label": "BAL: الملف الشخصي",
+        "description": "عرض الملف الشخصي في BAL.",
+        "notes": "يستخدم BAL زوجاً مفتاح/قيمة: المفتاح = \"route\"، القيمة = قالب URL هذا. حد 200 حرف."
+      },
+      "tx-badge-earned": {
+        "label": "شارة مكتسبة / ترقية مستوى",
+        "description": "معاملاتي: روابط إلى صفحة جائزة شارة المستخدم (أحداث badge_earned، badge_leveled_up)."
+      },
+      "tx-contact-joined": {
+        "label": "انضمام جهة اتصال",
+        "description": "معاملاتي: روابط إلى ملف جهة الاتصال الجديدة (حدث contact_joined)."
+      },
+      "tx-friendship-accept": {
+        "label": "قبول الصداقة",
+        "description": "معاملاتي: روابط إلى ملف الصديق (حدث friendships_accept)."
+      },
+      "tx-friendship-offer": {
+        "label": "عرض صداقة",
+        "description": "معاملاتي: روابط إلى ملف المستخدم المُقدِّم للصداقة (حدث friendships_offer)."
+      },
+      "tx-friendship-pending": {
+        "label": "صداقة معلّقة",
+        "description": "معاملاتي: روابط إلى طلبات الصداقة (حدث friendships_pending).",
+        "notes": "يتوجه الاحتياطي حالياً إلى Bible.com/app."
+      },
+      "tx-org-post": {
+        "label": "منشور منظمة",
+        "description": "معاملاتي: روابط إلى منشور منظمة (حدث organizations_post)."
+      },
+      "tx-plans-friends-action": {
+        "label": "إجراء الخطط مع الأصدقاء",
+        "description": "معاملاتي: URL ديناميكي من بيانات Braze (أحداث plans_with_friends_accepted، _comment، _invitation)."
+      },
+      "tx-my-plans": {
+        "label": "خططي (معاملاتي)",
+        "description": "معاملاتي: روابط إلى خططي (أحداث plans_with_friends_start_date_changed، عرض خططي)."
+      },
+      "tx-prayer": {
+        "label": "إشعارات الصلاة",
+        "description": "معاملاتي: روابط إلى صلاة محددة (أحداث prayers_answered، _archived، _commented، _prayed_for_you، _shared، _updated)."
+      },
+      "tx-today": {
+        "label": "اليوم (تعليق آية اليوم)",
+        "description": "معاملاتي: روابط إلى خلاصة اليوم (حدث votd_comment_added)."
+      },
+      "tx-yv4c-plan": {
+        "label": "خطة YV4C المميزة",
+        "description": "معاملاتي: URL خطة ديناميكي من Braze (حدث yv4c_featured_plan)."
+      },
+      "tx-forgot-password": {
+        "label": "نسيت كلمة المرور",
+        "description": "معاملاتي: رابط إعادة تعيين كلمة المرور (بريد AmbulanceForgotPassword الإلكتروني)."
+      }
+    }
+  },
+  "nav": {
+    "deeplinks": "الروابط العميقة",
+    "planCollections": "مجموعات الخطط",
+    "tutorials": "الدروس التعليمية",
+    "apiDocs": "توثيق API",
+    "deeplinkBuilder": "منشئ الروابط العميقة",
+    "prayerBuilder": "منشئ الصلوات",
+    "audioBible": "الكتاب المقدس الصوتي",
+    "deeplinkInventory": "مخزون الروابط العميقة",
+    "customQr": "رمز QR مخصص",
+    "sectionDeeplinks": "الروابط العميقة",
+    "tagline": "نمو YouVersion",
+    "fallbackUser": "عضو فريق YouVersion",
+    "logout": "تسجيل الخروج",
+    "openMenu": "فتح قائمة التنقل",
+    "closeMenu": "إغلاق قائمة التنقل",
+    "mainNav": "التنقل الرئيسي",
+    "account": "قائمة الحساب"
+  },
+  "admin": {
+    "token": {
+      "eyebrow": "المشرف",
+      "title": "معلومات الجلسة",
+      "description": "يستخدم Wayfinder الآن ملفات تعريف الارتباط للجلسة من Auth.js بدلاً من رموز Firebase ID.",
+      "loading": "جارٍ التحميل...",
+      "signInPrompt": "يجب تسجيل الدخول أولاً لعرض جلستك الحالية.",
+      "goHome": "الذهاب إلى الصفحة الرئيسية وتسجيل الدخول",
+      "signedInAs": "مسجل الدخول بوصفك",
+      "emailLabel": "البريد الإلكتروني:",
+      "userIdLabel": "معرف المستخدم:",
+      "whatChangedHeading": "ما الذي تغيّر",
+      "changeNote1": "تُجري مسارات المشرف والاستيراد الآن المصادقة عبر جلسة متصفحك. لم تعد تقبل رموز Firebase ID المنسوخة.",
+      "changeNote2": "إذا كان نص برمجي خارجي لا يزال بحاجة إلى استدعاء مسار محمي، يجب أن يستخدم تدفق مفتاح API أو تحديثه ليعمل من سياق متصفح مصادَق عليه."
+    },
+    "notifications": {
+      "eyebrow": "المشرف",
+      "title": "إعدادات إشعارات Teams",
+      "description": "قم بتهيئة webhooks لـ Microsoft Teams لتلقي إشعارات حول الميزات الجديدة.",
+      "accessDenied": "يجب أن تكون مشرفاً (بريد إلكتروني @youversion.com) للوصول إلى هذه الصفحة.",
+      "addWebhook": "إضافة webhook",
+      "sending": "جارٍ الإرسال...",
+      "sendNow": "إرسال الإشعارات الآن",
+      "loadingWebhooks": "جارٍ تحميل webhooks...",
+      "emptyState": "لا توجد webhooks مُهيَّأة. انقر على \"إضافة webhook\" للبدء.",
+      "unnamedChannel": "قناة بدون اسم",
+      "active": "نشط",
+      "inactive": "غير نشط",
+      "createdBy": "أنشأه {by} في {date}",
+      "testing": "جارٍ الاختبار...",
+      "test": "اختبار",
+      "delete": "حذف",
+      "modalTitle": "إضافة webhook لـ Teams",
+      "webhookUrlLabel": "رابط webhook *",
+      "webhookUrlHint": "احصل عليه من قناة Teams → ... → سير العمل → \"النشر في قناة عند استلام طلب webhook\"",
+      "channelNameLabel": "اسم القناة (اختياري)",
+      "channelNamePlaceholder": "فريق الهندسة",
+      "add": "إضافة",
+      "alertUrlRequired": "رابط webhook مطلوب",
+      "errorLoadWebhooks": "فشل تحميل webhooks",
+      "confirmDelete": "هل أنت متأكد من أنك تريد حذف هذا webhook؟",
+      "confirmSend": "إرسال إشعارات حول الميزات الجديدة من الأسبوع الماضي إلى جميع webhooks النشطة؟",
+      "alertTestSuccess": "تم إرسال إشعار الاختبار بنجاح!",
+      "alertSendSuccess": "تم إرسال الإشعارات بنجاح!"
+    }
+  },
+  "books": {
+    "GEN": "التكوين",
+    "EXO": "الخروج",
+    "LEV": "اللاويين",
+    "NUM": "العدد",
+    "DEU": "التثنية",
+    "JOS": "يشوع",
+    "JDG": "القضاة",
+    "RUT": "راعوث",
+    "1SA": "صموئيل الأول",
+    "2SA": "صموئيل الثاني",
+    "1KI": "الملوك الأول",
+    "2KI": "الملوك الثاني",
+    "1CH": "أخبار الأيام الأول",
+    "2CH": "أخبار الأيام الثاني",
+    "EZR": "عزرا",
+    "NEH": "نحميا",
+    "EST": "إستير",
+    "JOB": "أيوب",
+    "PSA": "المزامير",
+    "PRO": "الأمثال",
+    "ECC": "الجامعة",
+    "SNG": "نشيد الأناشيد",
+    "ISA": "إشعياء",
+    "JER": "إرميا",
+    "LAM": "مراثي",
+    "EZK": "حزقيال",
+    "DAN": "دانيال",
+    "HOS": "هوشع",
+    "JOL": "يوئيل",
+    "AMO": "عاموس",
+    "OBA": "عوبديا",
+    "JON": "يونان",
+    "MIC": "ميخا",
+    "NAM": "ناحوم",
+    "HAB": "حبقوق",
+    "ZEP": "صفنيا",
+    "HAG": "حجي",
+    "ZEC": "زكريا",
+    "MAL": "ملاخي",
+    "MAT": "متّى",
+    "MRK": "مرقس",
+    "LUK": "لوقا",
+    "JHN": "يوحنّا",
+    "ACT": "أعمال الرسل",
+    "ROM": "رومية",
+    "1CO": "كورنثوس الأولى",
+    "2CO": "كورنثوس الثانية",
+    "GAL": "غلاطية",
+    "EPH": "أفسس",
+    "PHP": "فيلبي",
+    "COL": "كولوسي",
+    "1TH": "تسالونيكي الأولى",
+    "2TH": "تسالونيكي الثانية",
+    "1TI": "تيموثاوس الأولى",
+    "2TI": "تيموثاوس الثانية",
+    "TIT": "تيطس",
+    "PHM": "فليمون",
+    "HEB": "العبرانيين",
+    "JAS": "يعقوب",
+    "1PE": "بطرس الأولى",
+    "2PE": "بطرس الثانية",
+    "1JN": "يوحنّا الأولى",
+    "2JN": "يوحنّا الثانية",
+    "3JN": "يوحنّا الثالثة",
+    "JUD": "يهوذا",
+    "REV": "رؤيا يوحنّا"
+  },
+  "braze": {
+    "endpoints": {
+      "plan-collections": {
+        "label": "/api/braze/plans/{planId}/collections",
+        "description": "سرد مجموعات المجموعات التي تحتوي على خطة",
+        "params": {
+          "planId": {
+            "label": "معرّف الخطة",
+            "placeholder": "{{custom_attribute.${plan_day_last_plan_id}}}"
+          }
+        }
+      },
+      "plan-in-set": {
+        "label": "/api/braze/plans/{planId}/sets/{setId}",
+        "description": "التحقق مما إذا كانت الخطة تنتمي إلى مجموعة مجموعات",
+        "params": {
+          "planId": {
+            "label": "معرّف الخطة",
+            "placeholder": "{{custom_attribute.${plan_day_last_plan_id}}}"
+          },
+          "setId": {
+            "label": "معرّف المجموعة",
+            "placeholder": "2"
+          }
+        }
+      },
+      "plan-details": {
+        "label": "/api/braze/plans/details/{id}",
+        "description": "جلب بيانات الخطة الوصفية من YouVersion",
+        "params": {
+          "id": {
+            "label": "معرّف الخطة",
+            "placeholder": "{{custom_attribute.${plan_day_last_plan_id}}}"
+          }
+        }
+      },
+      "validate-set": {
+        "label": "/api/braze/plans/collections/validate/{setId}",
+        "description": "التحقق من وجود مجموعة مجموعات",
+        "params": {
+          "setId": {
+            "label": "معرّف المجموعة",
+            "placeholder": "2"
+          }
+        }
+      },
+      "collections-by-set": {
+        "label": "/api/braze/plans/collections/{setId}",
+        "description": "الحصول على مجموعات مجموعة مرتبة حسب اللغة",
+        "params": {
+          "setId": {
+            "label": "معرّف المجموعة",
+            "placeholder": "2"
+          }
+        }
+      },
+      "languages": {
+        "label": "/api/braze/plans/languages",
+        "description": "سرد علامات اللغة المتاحة والمجموعات المنتقاة",
+        "params": {}
+      },
+      "version": {
+        "label": "/api/version?id={id}",
+        "description": "التحقق من صحة معرّف إصدار الكتاب المقدس",
+        "params": {
+          "id": {
+            "label": "معرّف الإصدار",
+            "placeholder": "111"
+          }
+        }
+      }
+    }
+  },
+  "languages": {
+    "names": {
+      "en": "الإنجليزية",
+      "es": "الإسبانية",
+      "fr": "الفرنسية",
+      "pt": "البرتغالية",
+      "de": "الألمانية",
+      "it": "الإيطالية",
+      "nl": "الهولندية",
+      "ru": "الروسية",
+      "ja": "اليابانية",
+      "ko": "الكورية",
+      "zh": "الصينية",
+      "ar": "العربية",
+      "af": "الأفريقانية",
+      "sw": "السواحيلية",
+      "zu": "الزولو",
+      "xh": "الخوسا",
+      "yo": "اليوروبا",
+      "ig": "الإيغبو",
+      "sn": "الشونا",
+      "mg": "المالاغاسية",
+      "am": "الأمهرية",
+      "so": "الصومالية",
+      "rw": "الكينيارواندا",
+      "nd": "النديبيلي الشمالية",
+      "tn": "التسوانية",
+      "pl": "البولندية",
+      "ro": "الرومانية",
+      "uk": "الأوكرانية",
+      "cs": "التشيكية",
+      "sk": "السلوفاكية",
+      "hu": "الهنغارية",
+      "bg": "البلغارية",
+      "hr": "الكرواتية",
+      "sr": "الصربية",
+      "sl": "السلوفينية",
+      "mk": "المقدونية",
+      "sq": "الألبانية",
+      "el": "اليونانية",
+      "tr": "التركية",
+      "da": "الدنماركية",
+      "sv": "السويدية",
+      "no": "النرويجية",
+      "fi": "الفنلندية",
+      "is": "الأيسلندية",
+      "lt": "الليتوانية",
+      "lv": "اللاتفية",
+      "et": "الإستونية",
+      "be": "البيلاروسية",
+      "cy": "الويلزية",
+      "ga": "الأيرلندية",
+      "gl": "الغاليسية",
+      "ca": "الكتالانية",
+      "eu": "الباسكية",
+      "fo": "الفاروية",
+      "hi": "الهندية",
+      "th": "التايلاندية",
+      "vi": "الفيتنامية",
+      "id": "الإندونيسية",
+      "ms": "الملايوية",
+      "tl": "التاغالوغية",
+      "ta": "التاميلية",
+      "te": "التيلوغو",
+      "ml": "المالايالامية",
+      "kn": "الكانادية",
+      "mr": "الماراثية",
+      "bn": "البنغالية",
+      "pa": "البنجابية",
+      "gu": "الغوجاراتية",
+      "ur": "الأردية",
+      "fa": "الفارسية",
+      "he": "العبرية",
+      "hy": "الأرمينية",
+      "ka": "الجورجية",
+      "az": "الأذربيجانية",
+      "km": "الخميرية",
+      "lo": "اللاوية",
+      "my": "البورمية",
+      "mn": "المنغولية",
+      "si": "السنهالية",
+      "ne": "النيبالية",
+      "ht": "الكريولية الهايتية",
+      "tw": "التوي",
+      "ti": "التيغرينية",
+      "kmr": "الكردية الكرمانجية",
+      "ku": "الكردية",
+      "gn": "الغواراني",
+      "zh_CN": "الصينية (المبسطة)",
+      "zh_TW": "الصينية (التقليدية)",
+      "zh_HK": "الصينية (هونغ كونغ)",
+      "pt_PT": "البرتغالية (البرتغال)",
+      "pt_BR": "البرتغالية (البرازيل)",
+      "es_ES": "الإسبانية (إسبانيا)",
+      "es_LA": "الإسبانية (أمريكا اللاتينية)",
+      "en_US": "الإنجليزية (الولايات المتحدة)",
+      "en_GB": "الإنجليزية (المملكة المتحدة)",
+      "fr_CA": "الفرنسية (كندا)",
+      "ku_IQ": "الكردية (العراق)",
+      "my_MM": "البورمية (ميانمار)"
+    },
+    "displayModes": {
+      "language_locale": "اللغة (المنطقة)",
+      "language_only": "اللغة فقط",
+      "locale_only": "المنطقة فقط",
+      "locale_language": "المنطقة (اللغة)"
+    }
+  },
+  "theme": {
+    "label": "المظهر",
+    "light": "فاتح",
+    "dark": "داكن",
+    "system": "النظام"
+  },
+  "versions": {
+    "manageHeading": "إدارة إصداراتي",
+    "emptyState": "لا توجد إصدارات محفوظة بعد.",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "deleting": "...",
+    "addVersion": "إضافة إصدار",
+    "modal": {
+      "editHeading": "تعديل الإصدار",
+      "addHeading": "إضافة إصدار",
+      "versionIdLabel": "معرّف الإصدار",
+      "displayNameLabel": "الاسم المعروض",
+      "displayNamePlaceholder": "مثلاً، NIV",
+      "versionIdPlaceholder": "مثلاً، 111",
+      "versionIdHint": "معرّف إصدار bible.com (يوجد في الرابط مثل bible.com/bible/<strong>111</strong>/JHN.3.16)",
+      "saving": "جارٍ الحفظ...",
+      "adding": "جارٍ الإضافة...",
+      "errorNameRequired": "الاسم المعروض مطلوب",
+      "errorIdRequired": "معرّف الإصدار مطلوب",
+      "errorInvalidId": "معرّف الإصدار غير صالح",
+      "errorFailedSave": "فشل في حفظ الإصدار",
+      "errorFailedAdd": "فشل في إضافة الإصدار"
+    }
+  },
+  "usfm": {
+    "versesLabel": "الآية(الآيات)",
+    "versesHelper": "أنشئ مرجع مقطع بصريًا وأدرجه في الرابط العميق.",
+    "bibleVersionLabel": "إصدار الكتاب المقدس",
+    "bookLabel": "السِّفر",
+    "bookSelectDefault": "اختر سِفرًا",
+    "chapterLabel": "الإصحاح",
+    "chapterPlaceholder": "مثلاً 3",
+    "verseStartLabel": "الآية الأولى",
+    "verseStartPlaceholder": "مثلاً 16",
+    "verseEndLabel": "الآية الأخيرة (اختياري)",
+    "verseEndPlaceholder": "مثلاً 18",
+    "resetButton": "إعادة ضبط"
+  },
+  "error": {
+    "heading": "حدث خطأ ما",
+    "body": "حدث خطأ غير متوقع. يرجى المحاولة مرة أخرى.",
+    "errorIdPrefix": "معرّف الخطأ:",
+    "tryAgain": "حاول مرة أخرى"
+  },
+  "brazeLiquid": {
+    "heading": "منشئ Braze Liquid",
+    "description": "أنشئ مقتطفات <code>connected_content</code> لحملات Braze. يستخدم مسارات التسليم ذات الأولوية للتخزين المؤقت تحت <code>/api/braze/plans/*</code>.",
+    "endpointLabel": "نقطة النهاية",
+    "multiSetModeLabel": "وضع المجموعات المتعددة",
+    "multiSetModeDesc": "يُنشئ كتلة لكل معرّف مجموعة مع شرط if/elsif/else مدمج.",
+    "setIdsLabel": "معرّفات المجموعات",
+    "addButton": "إضافة",
+    "setIdSelectDefault": "— اختر مجموعة —",
+    "postSetIdLabel": "set_id",
+    "postTargetLangsLabel": "target_langs",
+    "postTargetLangsPlaceholder": "en, es, fr",
+    "postTargetLangsSubtle": "رموز اللغات مفصولة بفواصل",
+    "postPlanLimitLabel": "plan_limit",
+    "postPlanArrayLimitLabel": "plan_array_limit",
+    "saveVarLabel": "اسم المتغير المحفوظ",
+    "saveVarSubtle": "يُشار إليه كـ <code>{varName}</code> في رسالتك.",
+    "generatedLiquidLabel": "Liquid المُنشأ",
+    "liquidEmptyState": "— اختر نقطة نهاية واملأ الحقول أعلاه —"
+  }
+}

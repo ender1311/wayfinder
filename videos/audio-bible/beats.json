@@ -1,0 +1,13 @@
+[
+  { "scene": 1, "text": "This is the Audio Bible tool." },
+  { "scene": 1, "text": "It builds audio Bible links for a whole campaign, in many languages at once." },
+  { "scene": 2, "text": "Choose your passage:" },
+  { "scene": 2, "text": "the book, the chapter, and the verses." },
+  { "scene": 3, "text": "Make sure Include audio is switched on," },
+  { "scene": 3, "text": "so the link opens in listening mode." },
+  { "scene": 4, "text": "Pick your languages with one tap:" },
+  { "scene": 4, "text": "Top, Core, or All." },
+  { "scene": 5, "text": "Then open the Braze Liquid tab," },
+  { "scene": 5, "text": "and copy a template that picks the right language for every reader." },
+  { "scene": 5, "text": "One link, every language, no manual work." }
+]

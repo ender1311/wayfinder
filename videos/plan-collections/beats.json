@@ -1,0 +1,14 @@
+[
+  { "scene": 1, "text": "This is Plan Collections." },
+  { "scene": 1, "text": "It's where you browse YouVersion reading plans across every language." },
+  { "scene": 2, "text": "Start by choosing a collection set." },
+  { "scene": 2, "text": "Pick one from the list, or type its ID and press Get Collections." },
+  { "scene": 3, "text": "Then filter by language." },
+  { "scene": 3, "text": "Search for one, or tap a preset like All or English." },
+  { "scene": 4, "text": "Switch between Collections and Plans" },
+  { "scene": 4, "text": "to see the groupings, or the actual reading plans inside them." },
+  { "scene": 5, "text": "Found a set you love?" },
+  { "scene": 5, "text": "Tap Add to My List to save it, or Refresh this set for the very latest." },
+  { "scene": 6, "text": "Now your plan library is organized and ready," },
+  { "scene": 6, "text": "in any language you need." }
+]

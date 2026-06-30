@@ -1,0 +1,12 @@
+[
+  { "scene": 1, "text": "This is Custom QR." },
+  { "scene": 1, "text": "Turn any web link into a trackable QR code." },
+  { "scene": 2, "text": "Paste your main link into the Main URL box." },
+  { "scene": 2, "text": "This is where everyone lands by default." },
+  { "scene": 3, "text": "Want to send iPhone and Android users to different places?" },
+  { "scene": 3, "text": "Add an iOS and Android link. Otherwise, leave them blank." },
+  { "scene": 4, "text": "Give it a campaign name, and a channel like print or email." },
+  { "scene": 4, "text": "That's how every scan gets tracked." },
+  { "scene": 5, "text": "Tap Generate Branch Link," },
+  { "scene": 5, "text": "then copy it, test it, or download the QR code as a P N G.", "caption": "then copy it, test it, or download the QR code as a PNG." }
+]

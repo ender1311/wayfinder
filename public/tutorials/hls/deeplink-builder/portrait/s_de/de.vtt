@@ -1,0 +1,26 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:07.000
+Das ist der Deep Link Builder – er verwandelt jeden YouVersion-Inhalt in einen teilbaren Link und QR-Code.
+
+2
+00:00:07.500 --> 00:00:13.300
+Geben Sie Ihrem Link zuerst einen Kampagnennamen, damit jeder Klick sauber erfasst wird.
+
+3
+00:00:13.800 --> 00:00:19.300
+Wählen Sie eine Vorlage. Wir nehmen Bibellesen, um direkt auf eine Bibelstelle zu verlinken.
+
+4
+00:00:19.800 --> 00:00:30.800
+Wählen Sie Übersetzung, Buch, Kapitel und Vers — hier Johannes 3,16 in der NIV.
+
+5
+00:00:31.500 --> 00:00:40.500
+Fügen Sie UTM-Parameter hinzu, wenn Sie zusätzliche Quelle- und Medium-Details möchten.
+
+6
+00:00:41.000 --> 00:00:52.000
+Erstellen Sie dann einen Branch-Link und kopieren Sie ihn oder laden Sie den QR-Code herunter – fertig zum Teilen.
+

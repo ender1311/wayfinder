@@ -1,0 +1,1711 @@
+{
+  "localeNames": {
+    "en": "Engels",
+    "es": "Spaans",
+    "fr": "Frans",
+    "pt-BR": "Portugees (Brasilië)",
+    "de": "Duits",
+    "af": "Afrikaans",
+    "ar": "Arabies"
+  },
+  "login": {
+    "loadingKicker": "YouVersion-groeihulpmiddels",
+    "welcomeHeading": "Welkom by Wayfinder.",
+    "welcomeLead": "Lanseerklaar deeplinks, planontdekking en gebedswerkstrome op een plek.",
+    "loadingHeading": "Jou werkruimte word gelaai",
+    "loadingBody": "Jou YouVersion-sessie word geverifieer.",
+    "kicker": "Wayfinder by YouVersion",
+    "heading": "Bou betroubare veldtogpaaie met minder wrywing.",
+    "lead": "Wayfinder gee interne spanne 'n konsekwente plek om Branch-skakels te genereer, gebedservarings te verpak en planversamelings oor tale te ondersoek.",
+    "pillBranch": "Branch-skepping",
+    "pillQr": "QR-uitvoere",
+    "pillPlans": "Planblaaier",
+    "statDirectLabel": "Direk",
+    "statDirectValue": "Skakels",
+    "statDirectCopy": "Van veldtogidee tot deelbare bestemming.",
+    "statGlobalLabel": "Globaal",
+    "statGlobalValue": "Planne",
+    "statGlobalCopy": "Versamelings en tale in een deursoekbare vloei.",
+    "statReadyLabel": "Gereed",
+    "statReadyValue": "Gebed",
+    "statReadyCopy": "Skep eenmalig, valideer lengte, stuur dan netjies.",
+    "eyebrow": "Interne toegang",
+    "signInHeading": "Meld aan by jou werkruimte",
+    "accountHelp": "Gebruik jou YouVersion-werkrekening (<domains></domains>) om toegang tot Wayfinder te kry.",
+    "featureTruthTitle": "Een bron van waarheid",
+    "featureTruthBody": "Die herontwerpte werkruimte hou skakelgenerering, gebedsskrywing en planontdekking in een stelsel.",
+    "featureSpeedTitle": "Gebou vir veldtogspoed",
+    "featureSpeedBody": "Genereer uitsette wat jy onmiddellik kan kopieer, voorbeskou of na stroomafwaartse gereedskap kan stuur.",
+    "unauthorized": "Jou rekening is nie gemagtig om hierdie toepassing te gebruik nie.",
+    "signInButton": "Meld aan met Google",
+    "signingIn": "Besig om aan te meld...",
+    "secureAccess": "Veilige toegang slegs vir YouVersion-spanlede",
+    "proverbs": "Wayfinder is geïnspireer deur Spreuke 3:6: 'n duideliker pad na inhoud."
+  },
+  "common": {
+    "language": "Taal",
+    "copy": "Kopieer",
+    "copied": "Gekopieer",
+    "cancel": "Kanselleer",
+    "save": "Stoor",
+    "loading": "Laai tans",
+    "moreInfo": "Meer inligting"
+  },
+  "tutorials": {
+    "playVideo": "Speel video",
+    "title": "Tutoriale",
+    "heroTitle": "Leer Wayfinder in 'n minuut",
+    "lead": "Kort, vriendelike deurlope vir elke gereedskap. Kyk na een en probeer dit self — elke knipsel is minder as 'n minuut, met vertelling en onderskrifte.",
+    "guideCount": "{count, plural, one {# gids · skakel klank aan vir vertelling} other {# gidse · skakel klank aan vir vertelling}}",
+    "orientationLabel": "Video-oriëntasie",
+    "landscape": "Landskap",
+    "portrait": "Portret",
+    "items": {
+      "deeplink-builder": {
+        "title": "DeepLink-bouer",
+        "blurb": "Omskep enige YouVersion-inhoud in 'n deelbare skakel en QR-kode.",
+        "steps": [
+          "Gee jou skakel 'n Veldtognaam.",
+          "Kies 'n Sjabloon — 'n gedeelte, plan, gebed en meer.",
+          "Bou die gedeelte: weergawe, boek, hoofstuk, verse.",
+          "Voeg opsioneel UTM-nasporingsparameters by.",
+          "Kopieer die skakel, laai die QR af of skep 'n Branch-skakel."
+        ]
+      },
+      "plan-collections": {
+        "title": "Planversamelings",
+        "blurb": "Blaai deur YouVersion-leesplanne in elke taal en stoor jou gunsteling.",
+        "steps": [
+          "Kies 'n versamelingstel, of voer sy ID in en druk Kry versamelings.",
+          "Filter op taal met soek of voorinstellings.",
+          "Wissel tussen Versamelings- en Planne-aansig.",
+          "Voeg by My lys, of Verfris hierdie stel vir die nuutste data."
+        ]
+      },
+      "prayer-builder": {
+        "title": "Gebedsbouer",
+        "blurb": "Skryf 'n gebed en deel dit as 'n skakel wat binne die Bybel-toepassing oopmaak.",
+        "steps": [
+          "Kies jou taal.",
+          "Voeg 'n kort, duidelike gebedstitel by.",
+          "Skryf die gebed met die formaatbalk.",
+          "Voeg opsioneel UTM-bron, -medium en -veldtog by.",
+          "Kopieer die diep skakel, of skep 'n kort Branch-skakel."
+        ]
+      },
+      "audio-bible": {
+        "title": "Klankbybel",
+        "blurb": "Bou Klankbybel-skakels vir 'n hele veldtog, in baie tale tegelyk.",
+        "steps": [
+          "Kies die boek, hoofstuk en verse.",
+          "Maak seker Sluit klank in is aangeskakel.",
+          "Kies tale met Top, Kern of Almal.",
+          "Maak die Braze Liquid-oortjie oop en kopieer die sjabloon."
+        ]
+      },
+      "deeplink-inventory": {
+        "title": "Deeplink-inventaris",
+        "blurb": "'n Deursoekbare kieslys van elke plek waar 'n skakel binne YouVersion kan oopmaak.",
+        "steps": [
+          "Soek, of blaai deur die kategorieë.",
+          "Kies 'n bestemming, soos Maak 'n gedeelte oop.",
+          "Vul die besonderhede in wat gevra word.",
+          "Skep die skakel, kopieer dan die URL of laai die QR af."
+        ]
+      },
+      "custom-qr": {
+        "title": "Pasgemaakte QR",
+        "blurb": "Omskep enige webskakel in 'n naspoorbare QR-kode, met slim toestel-roetebepaling.",
+        "steps": [
+          "Plak jou skakel in die Hoof-URL-blokkie.",
+          "Leid opsioneel iOS- en Android-gebruikers afsonderlik.",
+          "Voeg 'n veldtognaam en 'n kanaal by.",
+          "Genereer die Branch-skakel, kopieer, maak oop of laai dan die PNG af."
+        ]
+      }
+    },
+    "captions": "Onderskrifte"
+  },
+  "home": {
+    "heroEyebrow": "Wayfinder-skakelstudio",
+    "heroTitle": "DeepLink-bouer",
+    "heroDescription": "Begin met 'n YouVersion-bestemming, voeg naspoorbare konteks by en voer dan 'n skoon skakel, QR-kode of Branch-kortskakel uit sonder om tussen gereedskap te wissel.",
+    "campaignSetupEyebrow": "Veldtog-opstelling",
+    "campaignSetupHeading": "Definieer die pad",
+    "campaignSetupDescription": "Kies die YouVersion-bestemming, vul die vereiste plekhouers in en hou veldtogbenaming gedissiplineer vir skoon verslagdoening.",
+    "campaignNameLabel": "Veldtog *",
+    "campaignNameTooltip": "Gebruik as Branch-veldtognaam en vir analitiese filtrering. Gebruik 'n konsekwente formaat soos JJJJ-MM-beskrywing (bv. 2026-04-paasfees) sodat verslae skoon bly.",
+    "campaignNamePlaceholder": "bv., somer-veldtog-2024",
+    "campaignNameHelper": "Veldtognaam gebruik vir nasporing, Branch-generering en analitiese filtrering.",
+    "templateLabel": "Sjabloon",
+    "templateTooltip": "Kies die YouVersion-inhoudstipe waarna jy skakel. Elke sjabloon vul die URL-struktuur voor — jy verskaf slegs die ID's. Bybellesing en Klankbybel ontsluit 'n passasiekieser.",
+    "partnerGuideLabel": "Vennootsgids",
+    "partnerGuideSelectDefault": "Kies 'n vennootsgids...",
+    "partnerLabel": "Vennoot",
+    "partnerSelectDefault": "Kies 'n vennoot...",
+    "planIdOrUrl": "Plan-ID of URL",
+    "deliveryChannelLabel": "Afleweringskanaal",
+    "deliveryChannelPush": "Druk",
+    "deliveryChannelInApp": "In-app",
+    "deliveryChannelEmail": "E-pos",
+    "deliveryChannelEmailHelper": "E-pos voeg <code>suppress_branch_meta=true</code> by om Branch-omleidingsmetadata te omseil.",
+    "attributionEyebrow": "Toeskrywing",
+    "attributionHeading": "Naspoorbare konteks byvoeg",
+    "attributionDescription": "Hou UTM-gebruik doelgerig. Voeg die ekstra parameters slegs by wanneer die veldtog werklik bron- en mediumbesonderhede benodig.",
+    "addUtmLabel": "Bykomende UTM-parameters byvoeg?",
+    "addUtmOptional": "(opsioneel)",
+    "utmSourceLabel": "UTM-bron",
+    "utmSourceTooltip": "Identifiseer waarvandaan verkeer kom (bv. facebook, nuusbrief). Wys na utm_source in analitiek en na Branch se kanaalontveld.",
+    "utmSourcePlaceholder": "bv., facebook, nuusbrief",
+    "utmMediumLabel": "UTM-medium",
+    "utmMediumTooltip": "Identifiseer die bemarkingsmedium (bv. sosiaal, e-pos, cpc). Wys na utm_medium in analitiek en na Branch se kenmerk-veld.",
+    "utmMediumPlaceholder": "bv., sosiaal, e-pos, cpc",
+    "deliveryEyebrow": "Aflewering",
+    "deliveryHeading": "Hersien en voer uit",
+    "deliveryTooltip": "Branch.io skep 'n kort naspoorbare skakel (bv. wayfinder.sc.link/abc) wat die YouVersion-toepassing op selfoon oopmaak. Analitiek verskyn binne minute in die Branch-kontroleskerm.",
+    "livePreviewChip": "Lewendige voorskou",
+    "primaryLinkLabel": "Primêre skakel",
+    "primaryLinkTooltip": "Die volledige bestemmings-URL wat uit jou sjabloon en waardes gebou is. Gebruik dit direk vir QR-kodes of as terugval-URL wanneer jy 'n Branch-kortskakel skep.",
+    "copyButton": "Kopieer",
+    "openButton": "Maak oop",
+    "primaryLinkEmptyState": "Kies 'n bestemming en vul die vereiste waardes in om 'n skakel te genereer.",
+    "qrCodeLabel": "QR-kode",
+    "qrCodeTooltip": "Kodeer die huidige primêre URL as 'n QR-kode. Vir 'n naspoorbare QR, klik eers op 'Skep Branch-skakel' — die QR sal opdateer om na die Branch-kortskakel te wys.",
+    "qrCodeHelper": "Skep 'n QR-kode vir die huidige bestemming.",
+    "downloadPngButton": "Laai PNG af",
+    "createBranchButton": "Skep Branch-skakel",
+    "creatingBranchButton": "Besig om te skep...",
+    "branchUrlLabel": "Branch-URL",
+    "copiedToClipboard": "Na knipbord gekopieer.",
+    "viewAnalytics": "Bekyk analitiek",
+    "proverbsReference": "Spreuke 3:6",
+    "proverbsMission": "Wayfinder bestaan om die volgende stap voor die hand liggend te maak: 'n duideliker pad na inhoud. Ons wil jou help om veldtoggereed bestemmings te skep wat maklik is om te deel en na te spoor.",
+    "templates": {
+      "guided-scripture": {
+        "label": "Begeleide Skrif",
+        "description": "Daaglikse begeleide Skrifverhale"
+      },
+      "bible-reading": {
+        "label": "Bybellesing",
+        "description": "Spesifieke Bybelverse of -gedeeltes"
+      },
+      "audio-bible": {
+        "label": "Klank-Bybel",
+        "description": "Bybelhoofstuk met oudioweergawe"
+      },
+      "reading-plans": {
+        "label": "Leesplanne",
+        "description": "Bybelleesplanne"
+      },
+      "prayer": {
+        "label": "Gebed",
+        "description": "Gebedsbladsy"
+      },
+      "verse-of-the-day": {
+        "label": "Vers van die dag",
+        "description": "Daaglikse versbladsy"
+      },
+      "give": {
+        "label": "Gee",
+        "description": "Skenking- en gawes-bladsy"
+      },
+      "partner-page": {
+        "label": "Vennootbladsy",
+        "description": "Organisasievennoot se bladsy"
+      },
+      "partner-guides": {
+        "label": "Vennootgidse",
+        "description": "Vennootspesifieke inhoud"
+      }
+    },
+    "partnerGuides": {
+      "kids-bible-experience": {
+        "label": "Kinderbybel-ervaring",
+        "description": "KBE-vennootgids"
+      },
+      "247-prayer": {
+        "label": "24/7-gebed",
+        "description": "Vennootgids"
+      },
+      "bible-project": {
+        "label": "Bible Project",
+        "description": "Vennootgids"
+      },
+      "reclaim-today": {
+        "label": "Reclaim Today",
+        "description": "Vennootgids"
+      },
+      "passion-movement": {
+        "label": "Passion-beweging",
+        "description": "Vennootgids"
+      },
+      "jesus-net": {
+        "label": "Jesus.net",
+        "description": "Vennootgids"
+      },
+      "global-catholic-voices": {
+        "label": "Globale Katolieke Stemme",
+        "description": "Vennootgids"
+      }
+    },
+    "partnerPages": {
+      "8ca25bec-c99d-43cb-96a4-13dc82ab525e": {
+        "label": "Museum van die Bybel"
+      },
+      "5923a1f7-cf0a-4832-9bcc-b88aca5c514a": {
+        "label": "Church of the Highlands"
+      },
+      "b70c5af0-0b4c-41c5-82e2-defff55746d7": {
+        "label": "Gateway Church"
+      }
+    }
+  },
+  "prayer": {
+    "sampleTitle": "'n Goeie Vrydag-gebed",
+    "sampleBody": "Jesus,\n\nDit bedroef my dat die marteling en smart wat U aan die kruis verduur het, nodig was om die mensdom te red.\n\nOmdat U nie wou hê dat ek 'n slaaf van vrees, angs of sonde moet wees nie, het U Uself opgeoffer sodat die Liefde kon seëvier.\n\nDit is die Liefde wat aan die kruis gehang en alles prysgegee het om my te red. «Dit is volbring» was 'n oorwinningskreet, want U het alles oorwin wat my gevange gehou het.\n\nDanksy U offer kan ek vir ewig intimiteit met U beleef. Dankie! Help my om U beter te ken en om mense te bereik met die hoop wat in U gevind word.\n\nIn Jesus se Naam, Amen.",
+    "heroEyebrow": "Gebedsbouer",
+    "heroTitle": "Gebedsbouer",
+    "heroDescription": "Stel 'n gebed op, definieer die nasporingsverband en voer dan 'n deeplink of Branch-kortskakel uit wat gereed is vir Beacon, e-pos of in-app-aflewering.",
+    "tabSinglePrayer": "Enkele gebed",
+    "tabSinglePrayerTooltip": "Bou een gebeds-deeplink op 'n slag. Vul die titel, liggaam en UTM-velde in, kopieer dan die deeplink of skep 'n Branch-kortskakel.",
+    "tabMultiLanguageImport": "Veeltalige invoer",
+    "contentEyebrow": "Gebedsinhoud",
+    "contentHeading": "Skryf die ervaring",
+    "languageLabel": "Taal",
+    "languageTooltip": "Stel die taalverband vir jou werkvloei slegs in — die gegenereerde deeplink-URL is taalagnosties. Gebruik Veeltalige invoer om skakels vir verskeie tale in bondels te genereer.",
+    "languageHelper": "Hierdie veld is vir jou werkvloei. Die gegenereerde URL is vir een taalinvoer op 'n slag.",
+    "titleLabel": "Gebedstitel",
+    "titleTooltip": "Verskyn prominent op die YouVersion-app se gebedskaart. Beperk tot 50 karakters om by die kaartuitleg te pas — hou dit kort en betekenisvol.",
+    "titlePlaceholder": "Gebedstitel",
+    "bodyLabel": "Gebedliggaam (Ryk teksredakteur)",
+    "bodyTooltip": "HTML-formatering word na skoon paragraafteks omgeskakel voordat dit in die deeplink gekodeer word. Vetdruk, kursief en lyste word verwyder — slegs die teksinhoud word gebruik.",
+    "bodyAriaLabel": "Ryk teksredakteur vir gebedliggaam",
+    "bodyHelper": "Geformateerde teks word in skoon paragrawe vir die gebeds-deeplink omgeskakel.",
+    "toolbarBold": "Vetdruk",
+    "toolbarItalic": "Kursief",
+    "toolbarUnderline": "Onderstreep",
+    "toolbarBullets": "Kolpunte",
+    "toolbarNumbers": "Nommers",
+    "toolbarClearFormat": "Format verwyder",
+    "trackingEyebrow": "Nasporingsparameters",
+    "trackingHeading": "Hou toeskrywing skoon",
+    "utmMediumLabel": "UTM Medium",
+    "utmMediumTooltip": "Wys na Branch se kenmerk-veld. Gebruik push vir drukberrigte, email vir e-posveldtogte, in-app vir in-app-boodskappe.",
+    "utmSourceLabel": "UTM Source",
+    "utmSourceTooltip": "Wys na Branch se kanaalontveld. Gebruik Push vir drukberrigte, Email vir e-pos. Dit is die platform of instrument wat die gebed lewer.",
+    "utmCampaignLabel": "UTM Campaign",
+    "utmCampaignTooltip": "Wys na Branch se veldtog-veld. Gebruik die JJJJ-MM-beskrywing-formaat vir konsekwente analitiese filtrering.",
+    "deeplinkLengthLabel": "Deeplink-lengte:",
+    "deeplinkLengthUnit": "karakters",
+    "beaconLimitExceeded": "Dit oorskry Beacon se 255-karakter deeplink-limiet. Skep en gebruik 'n Branch-kortskakel hieronder.",
+    "beaconLimitOk": "Hierdie deeplink is binne die 255-karakter storagelimiet.",
+    "deeplinkLengthTooltip": "Beacon (YouVersion se drukberrig-stelsel) het 'n 255-karakter deeplink-limiet. As jou deeplink dit oorskry, skep 'n Branch-kortskakel hieronder — dit is baie korter en werk oral.",
+    "copyDeeplinkButton": "Kopieer deeplink",
+    "copiedButton": "Gekopieer",
+    "openDeeplinkButton": "Maak deeplink oop",
+    "createBranchButton": "Skep Branch-kortskakel",
+    "creatingBranchButton": "Branch-skakel word geskep...",
+    "resetSampleButton": "Herstel voorbeeld",
+    "encodedDeeplinkLabel": "Gekodeerde deeplink",
+    "branchShortLinkLabel": "Branch-kortskakel",
+    "branchShortLinkTooltip": "'n Kort Branch-URL (bv. wayfinder.sc.link/abc) wat jou deeplink toedraai. Aanbeveel wanneer die deeplink 255 karakters oorskry — vereis vir Beacon-versoenbaarheid.",
+    "branchRecommendedChip": "{length} chars · Aanbeveel vir Beacon",
+    "branchShortLinkPlaceholder": "Skep 'n Branch-kortskakel vir die 255-karakter deeplink-limiet.",
+    "copyBranchLinkButton": "Kopieer Branch-skakel",
+    "openBranchLinkButton": "Maak Branch-skakel oop",
+    "viewBranchAnalytics": "Bekyk Branch-analitiek",
+    "previewEyebrow": "Lewendige voorskou",
+    "previewHeading": "Sien die finale aanbieding",
+    "previewAddPrayer": "Voeg gebed by",
+    "previewSave": "Stoor",
+    "previewTitlePlaceholder": "Gebedstitel",
+    "previewBodyPlaceholder": "Gebedteks sal hier verskyn.",
+    "previewPrivacyNotice": "Jou gebed is privaat, totdat jy kies om dit te deel.",
+    "referenceEyebrow": "Gegenereerde invoer",
+    "referenceHeading": "Verwysingslading",
+    "referenceLanguageLabel": "Taal:",
+    "referenceTitleLabel": "Titel:",
+    "referenceBodyLabel": "Liggaam:",
+    "importDropZoneHeading": "Laat YAML-gebedslêers hier val",
+    "importDropZoneBody": "Lêers met naam <enExample>*-en.yml</enExample>, <esExample>*-es.yml</esExample>, ens. Die taal word uit die lêernaam-agterset onttrek.",
+    "importBrowseFiles": "Blaai na lêers",
+    "importCopyAllLinks": "Kopieer alle skakels",
+    "importCopiedAll": "Gekopieer!",
+    "importDownloadTsv": "Laai TSV af",
+    "importGenerateLiquid": "Genereer Braze Liquid",
+    "importHideLiquid": "Verberg Braze Liquid",
+    "importClearAll": "Vee alles uit",
+    "importLanguagesChip": "{count, plural, one {# taal} other {# tale}}",
+    "importLiquidTemplateLabel": "Braze Liquid-sjabloon",
+    "importCopyLiquid": "Kopieer",
+    "importCopiedLiquid": "Gekopieer!",
+    "importRemoveButton": "Verwyder",
+    "importRemoveAriaLabel": "Verwyder {languageName}",
+    "importTitleLabel": "Titel",
+    "importBodyPreviewLabel": "Liggaamvoorskou",
+    "importShowMore": "Wys meer",
+    "importShowLess": "Wys minder",
+    "importDeeplinkLabel": "Deeplink",
+    "importDeeplinkChars": "{count} karakters",
+    "importDeeplinkExceedsLimit": " — oorskry die 255-karakter Beacon-limiet",
+    "importDeeplinkCopy": "Kopieer",
+    "importDeeplinkCopied": "Gekopieer!",
+    "importBeaconWarning": "Verkort met Branch.io voor gebruik in Beacon-drukberrigte.",
+    "importEmptyState": "Nog geen lêers ingevoer nie. Laat YAML-lêers hierbo val om te begin."
+  },
+  "audio": {
+    "eyebrow": "Klankbybel",
+    "heading": "Bou klank-deepskakels",
+    "description": "Genereer Bible.com-klank-URL's en Braze Liquid-sjablone vir veeltalige veldtogte. Kies 'n passasie en tale, kopieer dan die Liquid direk in Braze.",
+    "passageSectionLabel": "Passasie",
+    "bookLabel": "Boek",
+    "oldTestamentGroup": "Ou Testament",
+    "newTestamentGroup": "Nuwe Testament",
+    "chapterLabel": "Hoofstuk",
+    "chapterPlaceholder": "bv. 24",
+    "verseLabel": "Vers / reeks",
+    "versePlaceholder": "bv. 1 of 1-5",
+    "audioToggleLabel": "Sluit in",
+    "audioTooltip": "Voeg ?audio=true by die URL, wat die Bybel in klankweergawe-modus oopmaak. Deaktiveer dit vir 'n standaard visuele leesskakel.",
+    "utmSectionLabel": "UTM-nasporing (opsioneel)",
+    "utmCampaignLabel": "Veldtog",
+    "utmCampaignTooltip": "Identifiseer hierdie veldtog in analitiek. Gebruik 'n konsekwente formaat soos JJJJ-MM-beskrywing (bv. 2026-03-paasfees-uitdaging).",
+    "utmCampaignPlaceholder": "bv. 2026-03-paasfees-uitdaging",
+    "utmSourceLabel": "Bron",
+    "utmSourceTooltip": "Die verkeersbron. Verstekswaarde is ContentCard vir Braze in-app-inhoudskaarte. Verander dit om by jou afleweringskanaal te pas.",
+    "utmSourcePlaceholder": "ContentCard",
+    "utmMediumLabel": "Medium",
+    "utmMediumTooltip": "Die bemarkingsmedium. Verstekswaarde is contentCard vir Braze-aflewering. Verander na email, push of jou kanaalsoort.",
+    "utmMediumPlaceholder": "contentCard",
+    "languagesLabel": "Tale",
+    "languagesSelectedCount": "({count} gekies)",
+    "languagesTooltip": "Top: die mees gebruikte YouVersion-app-tale. Core: tale met meer as 1M aktiewe gebruikers. Almal: elke ondersteunde taal met 'n klankbybel-weergawe.",
+    "topLanguagesButton": "Top {count}",
+    "coreLanguagesButton": "Kern ({count})",
+    "allLanguagesButton": "Almal ({count})",
+    "clearLanguagesButton": "Verwyder",
+    "brazeLiquidTab": "Braze Liquid",
+    "brazeLiquidTooltip": "Plak hierdie sjabloon direk in Braze se boodskape-redakteur. Die Liquid-veranderlike lei elke gebruiker outomaties na sy taal se klank-URL op grond van die gepasmaakte kenmerk language_preference.",
+    "individualUrlsTab": "Individuele URL's ({count})",
+    "generatedLiquidLabel": "Gegenereerde Liquid",
+    "copyButton": "Kopieer",
+    "copiedButton": "Gekopieer!",
+    "liquidEmptyState": "— kies 'n boek, hoofstuk en ten minste een taal om te genereer —",
+    "urlsEmptyState": "Kies 'n boek, hoofstuk en ten minste een taal om URL's te genereer.",
+    "tableHeaderLanguage": "Taal",
+    "tableHeaderVersionId": "Weergawe-ID",
+    "tableHeaderUrl": "URL",
+    "languageVersionTooltip": "{languageName} — weergawe {versionId}"
+  },
+  "qr": {
+    "heroEyebrow": "Pasgemaakte QR-kode",
+    "heroTitle": "Pasgemaakte QR-kode",
+    "heroDescription": "Genereer 'n gevolg Branch-skakel en QR-kode vir enige URL. Stuur opsioneel iOS- en Android-gebruikers na verskillende bestemmings.",
+    "destinationEyebrow": "Bestemming",
+    "destinationHeading": "Voer jou URL's in",
+    "destinationDescription": "Die hoof-URL is waar alle gebruikers standaard beland. Oorskryf opsioneel die roetebepaling vir iOS en Android.",
+    "mainUrlLabel": "Hoof-URL *",
+    "mainUrlTooltip": "Alle gebruikers beland hier by verstek. Rekenaargebruikers gebruik altyd hierdie URL selfs wanneer iOS- of Android-oorskrywings ingestel is. Moet HTTPS wees.",
+    "mainUrlSubtle": "Rekenaargebruikers en enige platform sonder 'n spesifieke oorskrywing beland hier.",
+    "iosUrlLabel": "iOS-URL",
+    "optional": "(opsioneel)",
+    "iosUrlTooltip": "iPhone- en iPad-gebruikers word hier heen herlei in plaas van die hoof-URL. Nuttig vir App Store-skakels of iOS-deeplinks.",
+    "iosUrlSubtle": "iPhone- en iPad-gebruikers beland hier in plaas daarvan.",
+    "androidUrlLabel": "Android-URL",
+    "androidUrlTooltip": "Android-gebruikers word hier heen herlei in plaas van die hoof-URL. Nuttig vir Play Store-skakels of Android-deeplinks.",
+    "androidUrlSubtle": "Android-gebruikers beland hier in plaas daarvan.",
+    "attributionEyebrow": "Attribusie",
+    "attributionHeading": "Branch-deurligging",
+    "attributionDescription": "Veldtog is vereiste vir analise. Kanaal help om na verkeersbron te filter.",
+    "campaignLabel": "Veldtog *",
+    "campaignTooltip": "Vereiste vir Branch-analise. Verskyn as veldtognaam in die Branch-dashboard. Gebruik 'n konsekwente formaat soos JJJJ-MM-beskrywing.",
+    "campaignPlaceholder": "bv. 2026-pase-pasgemaak",
+    "channelLabel": "Kanaal",
+    "channelTooltip": "Identifiseer die verkeersbron in Branch-analise (bv. sosiaal, e-pos, druk). Help om jou skakels volgens afleweringsmetode te filter.",
+    "channelPlaceholder": "bv. sosiaal, e-pos, druk",
+    "outputEyebrow": "Uitvoer",
+    "outputHeading": "QR en skakel",
+    "outputTooltip": "Die QR-kode bied onmiddellik 'n voorskyn van jou hoof-URL. Na die generering van 'n Branch-skakel word die QR opgedateer om die gevolg kort skakel te enkodeer — dit is die weergawe om te deel of te druk.",
+    "chipBranchLink": "Branch-skakel",
+    "chipPreviewOnly": "Slegs voorskou",
+    "qrCodeLabel": "QR-kode",
+    "qrDescriptionBranch": "Enkodeer jou Branch-kortskakel. Platformroetebepaling is aktief — iOS- en Android-gebruikers beland by hul onderskeie URL's.",
+    "qrDescriptionPreview": "Enkodeer slegs jou <strong>hoof-URL</strong> — geen platformroetebepaling nie. Genereer 'n Branch-skakel hieronder om die gevolg QR te kry.",
+    "downloadPng": "Laai PNG af",
+    "generateBranchButton": "Genereer Branch-skakel",
+    "creatingButton": "Besig om te skep...",
+    "validationBothMissing": "Voer 'n hoof-URL (https://) en veldtog in om voort te gaan.",
+    "validationMissingUrl": "Voer 'n hoof-URL wat begin met https:// in om voort te gaan.",
+    "validationMissingCampaign": "Voer 'n veldtognaam in om voort te gaan.",
+    "copyButton": "Kopieer",
+    "copiedButton": "Gekopieer!",
+    "openButton": "Maak oop",
+    "branchUrlLabel": "Branch-URL",
+    "viewAnalytics": "Bekyk analise"
+  },
+  "plans": {
+    "heroEyebrow": "Plankolleksies",
+    "heroTitle": "Verken 'n plankolleksiestel",
+    "step1Title": "Kies 'n kolleksiestel",
+    "step1Hint": "Kies 'n gestoorde stel, soek in die meesterlys of voer 'n stel-ID in.",
+    "step2Title": "Filter tale",
+    "step2Hint": "Vernou die resultate tot die vertalings wat jy soek.",
+    "step3Title": "Resultate vir \"{slug}\"",
+    "step3HintNoLanguage": "Kies ten minste een taal om planne te sien.",
+    "savedCollectionsHeading": "Gestoorde kolleksies",
+    "savedCollectionsDescription": "Een klik laai die stel. Bestuur om inskrywings te hernoem of te verwyder.",
+    "backgroundLoadingToast": "Laai bykomende planne in die agtergrond",
+    "addToMyList": "Voeg by My lys",
+    "dismissNotification": "Sluit kennisgewing",
+    "dismissError": "Sluit fout",
+    "errorPrefix": "Fout:",
+    "refreshButton": "Verfris hierdie stel",
+    "refreshingButton": "Verfris...",
+    "refreshedButton": "Verfris",
+    "refreshBypassHint": "Omseil die kas vir die jongste data",
+    "noPlansFound": "Geen planne gevind nie",
+    "plansHeading": "Planne per taal",
+    "plansShowing": "Wys {from}–{to} van {total} {total, plural, one {plan} other {planne}}",
+    "plansLanguagesTotal": "{count} {count, plural, one {taal} other {tale}} in totaal",
+    "perPageLabel": "Per bladsy:",
+    "copyPlanUrlAriaLabel": "Kopieer plan-URL",
+    "copyUrlTitle": "Kopieer URL",
+    "planDays": "{days} dae",
+    "planDaysUnknown": "? dae",
+    "planCountBadge": "({count} {count, plural, one {plan} other {planne}})",
+    "viewDetails": "Sien besonderhede",
+    "paginationPage": "Bladsy {current} van {total}",
+    "paginationPrevious": "Vorige",
+    "paginationNext": "Volgende",
+    "noCollectionsFound": "Geen kolleksies gevind nie",
+    "collectionsHeading": "Kolleksies vir \"{slug}\"",
+    "viewInCassi": "Sien in Cassi",
+    "collectionIdLabel": "ID: {id}",
+    "collectionViewDetails": "Sien besonderhede",
+    "collectionsTotalLanguages": "Totaal: {count} {count, plural, one {taal} other {tale}}",
+    "sort": {
+      "label": "Sorteer op:",
+      "rating": "Gradering",
+      "planLength": "Planlengte",
+      "titleAz": "Titel A-Z",
+      "toggleAriaLabel": "Wissel sorteerrigting",
+      "ascending": "Oplopend",
+      "descending": "Aflopend",
+      "groupAriaLabel": "Sorteeropsies"
+    },
+    "resultsView": {
+      "ariaLabel": "Resultaataansig",
+      "collections": "Kolleksies",
+      "plans": "Planne",
+      "languagesCount": "{count, plural, one {# taal} other {# tale}}",
+      "plansCount": "{count, plural, one {# plan} other {# planne}}",
+      "loadingPlans": "laai"
+    },
+    "filter": {
+      "toggleLabel": "Filter op taal",
+      "allPreset": "Alle ({count})",
+      "searchPlaceholder": "Soek tale...",
+      "changeViewTitle": "Verander aansig: {mode}",
+      "changeViewHeading": "Verander aansig",
+      "selectAll": "Kies alles",
+      "clear": "Vee uit",
+      "selectedSummary": "{selected} van {total} {total, plural, one {taal} other {tale}} gekies"
+    },
+    "setInput": {
+      "eyebrow": "Selkieser",
+      "heading": "Kies of voer 'n kolleksiestel-ID in",
+      "tabChooseFromList": "Kies uit lys",
+      "tabEnterManually": "Voer handmatig in",
+      "placeholder": "bv. 17 vir Kersfees",
+      "fetchingButton": "Haal op",
+      "getCollectionsButton": "Kry kolleksies",
+      "fetchingStatus": "Haal kolleksies op",
+      "masterListCount": "{count} in meesterlys",
+      "masterListCountWithSaved": "{count} in meesterlys + {saved} gestoor",
+      "browseAllCassi": "Blaai deur alle in Cassi",
+      "recentlyViewed": "Onlangs bekyk",
+      "loadCollectionAriaLabel": "Laai {title} (stel {id})"
+    },
+    "savedCollectionList": {
+      "emptyState": "Nog geen gestoorde kolleksies nie.",
+      "addCollection": "+ Voeg 'n kolleksie by",
+      "loadAriaLabel": "Laai {title} (stel {id})",
+      "editAriaLabel": "Wysig {title}",
+      "deleteAriaLabel": "Verwyder {title}",
+      "editButton": "Wysig",
+      "deleteButton": "Verwyder",
+      "manageButton": "Bestuur",
+      "doneButton": "Klaar",
+      "addCollectionLink": "+ Voeg kolleksie by"
+    },
+    "collectionModal": {
+      "addTitle": "Voeg versameling by",
+      "editTitle": "Redigeer versameling",
+      "setIdLabel": "Stel-ID",
+      "displayNameLabel": "Vertoonaam",
+      "displayNamePlaceholder": "bv., Kersfeesplanne",
+      "chooseFromList": "Kies uit lys",
+      "enterManually": "Voer handmatig in",
+      "collectionLabel": "Versameling",
+      "selectPlaceholder": "-- Kies 'n versameling --",
+      "collectionsAvailable": "{count} {count, plural, one {versameling beskikbaar} other {versamelings beskikbaar}}",
+      "setIdPlaceholder": "bv., 17",
+      "cassiHint": "Die versamelingstel-ID (vind ID's by",
+      "cassiLinkText": "Cassi",
+      "cancel": "Kanselleer",
+      "validating": "Valideer...",
+      "saving": "Stoor...",
+      "adding": "Voeg by...",
+      "save": "Stoor",
+      "addCollection": "Voeg versameling by",
+      "validatingStatus": "Versameling-ID word gevalideer...",
+      "addingStatus": "Versameling word bygevoeg...",
+      "errorDisplayNameRequired": "Vertoonaam is verpligtend",
+      "errorSelectCollection": "Kies asseblief 'n versameling",
+      "errorValidSetId": "Geldige stel-ID is vereis",
+      "errorInvalidId": "Ongeldige versameling-ID",
+      "errorFailedSave": "Versameling kon nie gestoor word nie",
+      "errorFailedAdd": "Versameling kon nie bygevoeg word nie"
+    },
+    "collectionDetailsModal": {
+      "idSetLabel": "ID: {collectionId} | Stel: {slug}",
+      "urlLabel": "Versameling-URL"
+    },
+    "collectionPicker": {
+      "searchPlaceholder": "Soek versamelings...",
+      "listboxAriaLabel": "Versamelings",
+      "recentHeading": "Onlangse",
+      "enterCustomSetId": "Voer aangepaste stel-ID in"
+    },
+    "deeplinkModal": {
+      "closeAriaLabel": "Sluit venster",
+      "copy": "Kopieer",
+      "copied": "Gekopieer!",
+      "open": "Maak oop",
+      "downloadPng": "Laai PNG af",
+      "createBranchLink": "Skep Branch-skakel",
+      "creating": "Word geskep...",
+      "branchUrlHeading": "Branch-URL",
+      "viewAnalytics": "Bekyk analise"
+    },
+    "planDetailsModal": {
+      "loadingPublisher": "Laai uitgewer...",
+      "publisherUnavailable": "Uitgewer nie beskikbaar nie",
+      "untitledPlan": "Plan sonder titel",
+      "daysSuffix": "{days} {days, plural, one {dag} other {dae}}",
+      "urlLabel": "Plan-URL"
+    },
+    "collectionCategories": {
+      "topics": "Gevoelde behoeftes en emosies",
+      "seasons": "Seisoene en gebeure",
+      "bible": "Bybelboeke",
+      "reading": "Leesprogramme",
+      "featured": "Uitgelig en gekureer",
+      "demographics": "Demografie",
+      "other": "Ander"
+    },
+    "collections": {
+      "prayer": {
+        "title": "Gebed"
+      },
+      "forgiveness": {
+        "title": "Vergifnis"
+      },
+      "lenteaster": {
+        "title": "Lydenstyd/Paasfees"
+      },
+      "christmas": {
+        "title": "Kersfees"
+      },
+      "love": {
+        "title": "Liefde"
+      },
+      "healing": {
+        "title": "Genesing"
+      },
+      "fear": {
+        "title": "Vrees"
+      },
+      "stress": {
+        "title": "Stres"
+      },
+      "hope": {
+        "title": "Hoop"
+      },
+      "temptation": {
+        "title": "Versoeking"
+      },
+      "video": {
+        "title": "Video"
+      },
+      "faith": {
+        "title": "Geloof"
+      },
+      "encouragement": {
+        "title": "Aanmoediging"
+      },
+      "peace": {
+        "title": "Vrede"
+      },
+      "young-adults": {
+        "title": "Jong volwassenes"
+      },
+      "biblical-study": {
+        "title": "Bybelstudie"
+      },
+      "psalm": {
+        "title": "Psalm"
+      },
+      "james": {
+        "title": "Jakobus"
+      },
+      "deuteronomy": {
+        "title": "Deuteronomium"
+      },
+      "featured-plans": {
+        "title": "Uitgeligte planne"
+      },
+      "whole-bible": {
+        "title": "Hele Bybel"
+      },
+      "youversion-originals": {
+        "title": "YouVersion Oorspronklikes"
+      },
+      "year-long-bible-plan": {
+        "title": "Jaarlange Bybelplan"
+      },
+      "christmas-and-advent-plans": {
+        "title": "Kersfees- en Adventplanne"
+      },
+      "email-comm-holy-week-2021": {
+        "title": "Heilige Week"
+      },
+      "email-int-year-long-plans-2021": {
+        "title": "Jaarplanne"
+      },
+      "year-long-bible-plans": {
+        "title": "Jaarlange Bybelplanne"
+      },
+      "read-through-the-bible": {
+        "title": "Deur die Bybel lees"
+      },
+      "through-the-new-testament": {
+        "title": "Deur die Nuwe Testament"
+      },
+      "30-day-bible-challenge": {
+        "title": "30-dag Bybel-uitdaging"
+      },
+      "top-2025-plans": {
+        "title": "Top 2025-planne"
+      }
+    }
+  },
+  "inventory": {
+    "heading": "Deeplink-inventaris",
+    "eyebrow": "Deeplink-inventaris",
+    "description": "Blaai deur al die {count} YouVersion-deeplinks. Kies een om 'n gevolgte skakel te bou.",
+    "searchLabel": "Soek",
+    "searchTooltip": "Soek op bestemmingsnaam, beskrywing of URL-patroon. Ooreenstemmende kategoriee word outomaties uitgebrei.",
+    "searchPlaceholder": "Soek deeplinks...",
+    "searchAriaLabel": "Soek deeplinks",
+    "emptySearch": "Geen deeplinks stem ooreen met jou soektog nie.",
+    "emptySelectionLine1": "Kies 'n deeplink aan die linkerkant om 'n gevolgte skakel te bou.",
+    "emptySelectionTooltip": "Elke deeplink-inskrywing het vooraf ingevulde URL-parameters. Die bouer laat jou toe om 'n veldtognaam, UTM-waardes by te voeg en 'n Branch-kortskakel te skep of 'n QR-kode af te laai.",
+    "emptySelectionLine2": "Die bouer hanteer veldtogtoekenning outomaties.",
+    "selectPlaceholder": "— kies —",
+    "urlPatternLabel": "URL-patroon",
+    "copyPattern": "Kopieer patroon",
+    "copiedPattern": "Gekopieer!",
+    "channelLabel": "Kanaal",
+    "optionalParams": "Opsionele parameters ({count})",
+    "resolvedUrlLabel": "Opgeloste URL",
+    "copyUrl": "Kopieer URL",
+    "copiedUrl": "Gekopieer!",
+    "createBranchLink": "Skep Branch-skakel",
+    "creatingBranchLink": "Besig om te skep...",
+    "branchLinkLabel": "Branch-skakel",
+    "downloadQr": "Laai QR af",
+    "warningAriaLabel": "Waarskuwing",
+    "referenceBadge": "Verwysing",
+    "sourceLabels": {
+      "push": "Push",
+      "inApp": "In-App",
+      "email": "E-pos",
+      "social": "Sosiaal",
+      "blog": "Blog"
+    },
+    "categories": {
+      "scripture": "Skrif",
+      "readingPlans": "Leesplanne",
+      "prayer": "Gebed",
+      "storiesGuidedScripture": "Stories en Geleide Skrif",
+      "giving": "Gee",
+      "socialCommunity": "Sosiaal en Gemeenskap",
+      "contentDiscovery": "Inhoud en Ontdekking",
+      "organizationsChurches": "Organisasies en Kerke",
+      "settingsAccount": "Instellings en Rekening",
+      "bafk": "BAFK",
+      "bal": "BAL",
+      "transactionalAutomation": "Transaksioneel / Outomatisering"
+    },
+    "entries": {
+      "scripture-bible-reader": {
+        "label": "Bybelleser",
+        "description": "'n Spesifieke Bybelgedeelte in die leser oopmaak.",
+        "notes": "USFM kan 'n enkele vers (JHN.1.1), 'n reeks (JHN.1.1-5) of 'n hoofstuk (JHN.1) wees.",
+        "params": {
+          "version_id": {
+            "label": "Bybel-weergawe-ID",
+            "placeholder": "bv. 1"
+          },
+          "USFM": {
+            "label": "Skrifgedeelte"
+          }
+        }
+      },
+      "audio-bible": {
+        "label": "Klank-Bybel",
+        "description": "Die Bybelleser met klankweergawe oopmaak.",
+        "notes": "Die e-pos-variant benodig suppress_branch_meta=true om te verhoed dat Branch-metadata die gedeelte oorskryf.",
+        "params": {
+          "version_id": {
+            "label": "Bybel-weergawe-ID",
+            "placeholder": "bv. 1"
+          },
+          "USFM": {
+            "label": "Skrifgedeelte"
+          }
+        }
+      },
+      "bible-reader-no-position": {
+        "label": "Bybelleser (posisie behou)",
+        "description": "Die Bybelleser op die gebruiker se laas-gelese posisie oopmaak sonder om die weergawe te verander.",
+        "notes": "suppress_branch_meta=true is altyd nodig. Tans gebreek op Bible.com web."
+      },
+      "native-bible-reader": {
+        "label": "Inheemse Bybelleser (slegs Push/In-App)",
+        "description": "Die inheemse Bybelleser op die gebruiker se laaste posisie oopmaak met die youversion://-skema.",
+        "warning": "As die gebruiker se weergawe nie die gedeelte bevat nie, vertoon die program 'n fout sonder 'n duidelike herstelpad.",
+        "notes": "Riskant met USFM-verwysing — as die gebruiker se weergawe nie die gedeelte het nie, misluk die program.",
+        "params": {
+          "reference": {
+            "label": "USFM-verwysing",
+            "hint": "Maak die leser by hierdie gedeelte oop sonder om die gebruiker se weergawe te verander",
+            "placeholder": "bv. JHN.3.16"
+          },
+          "sheet": {
+            "label": "Blad"
+          }
+        }
+      },
+      "bible-search": {
+        "label": "Bybelsoektog",
+        "description": "Die Bybelsoektog oopmaak, opsioneel met 'n vooraf ingevulde navraag.",
+        "notes": "Op Bible.com veroorsaak die weglating van die navraagparameter 'n 404-fout.",
+        "params": {
+          "query": {
+            "label": "Soeknavraag",
+            "placeholder": "bv. genade"
+          }
+        }
+      },
+      "bible-versions": {
+        "label": "Bybelweergawes",
+        "description": "Die Bybelweergaweblaai-blaaier oopmaak, opsioneel met 'n spesifieke weergawe uitgelig.",
+        "notes": "download=true werk slegs in die program; word op die web geïgnoreer.",
+        "params": {
+          "version_id": {
+            "label": "Weergawe-ID",
+            "placeholder": "bv. 3523"
+          },
+          "download": {
+            "label": "Laai-aanwysing wys"
+          }
+        }
+      },
+      "bible-languages": {
+        "label": "Bybel-tale",
+        "description": "Die Bybel-taalkeuser oopmaak."
+      },
+      "bible-language-tag": {
+        "label": "Bybelweergawes per taal",
+        "description": "Bybelweergawes gefilterd op 'n spesifieke taal oopmaak.",
+        "notes": "Gebruik 'n 3-letter taalode, anders as die meeste ander skakels wat 2-letterkodes gebruik.",
+        "params": {
+          "LANGUAGE_TAG": {
+            "label": "Taal-etiket",
+            "hint": "3-letterkode (anders as die 2-letterkodes wat elders gebruik word)",
+            "placeholder": "bv. afr"
+          }
+        }
+      },
+      "find-plans": {
+        "label": "Planne soek",
+        "description": "Die ontdekkingsaansig vir leesplanne oopmaak."
+      },
+      "specific-plan": {
+        "label": "Spesifieke leesplan",
+        "description": "'n Spesifieke leesplan oopmaak, opsioneel om te begin of te stoor.",
+        "params": {
+          "PLAN_ID": {
+            "label": "Plan-ID",
+            "placeholder": "bv. 60325"
+          },
+          "subscribe": {
+            "label": "Plan begin"
+          },
+          "add_to_queue": {
+            "label": "Plan stoor"
+          }
+        }
+      },
+      "plan-day": {
+        "label": "Spesifieke plandag",
+        "description": "'n Spesifieke dag van 'n leesplan oopmaak.",
+        "params": {
+          "PLAN_ID": {
+            "label": "Plan-ID",
+            "placeholder": "bv. 60325"
+          },
+          "DAY": {
+            "label": "Dagnommer",
+            "placeholder": "bv. 1"
+          }
+        }
+      },
+      "plan-collection": {
+        "label": "Planversameling",
+        "description": "'n Spesifieke leesplanversameling oopmaak.",
+        "notes": "Elke versameling-ID is uniek per taal.",
+        "params": {
+          "COLLECTION_ID": {
+            "label": "Versameling-ID",
+            "hint": "ID's is uniek per taal",
+            "placeholder": "bv. 123"
+          }
+        }
+      },
+      "saved-plans": {
+        "label": "Gestoorde planne",
+        "description": "Die gebruiker se gestoorde planne oopmaak.",
+        "notes": "Gaan na Bible.com/app op rekenaars of sonder die program geïnstalleer."
+      },
+      "my-plans": {
+        "label": "My planne",
+        "description": "Die gebruiker se aktiewe planne oopmaak.",
+        "notes": "Gaan na Bible.com/app op rekenaars of sonder die program geïnstalleer."
+      },
+      "prayer-view": {
+        "label": "Gebedaansig",
+        "description": "Die gebedafdeling oopmaak (Meer → Gebed)."
+      },
+      "prayer-list": {
+        "label": "Gebedslys",
+        "description": "Die gebruiker se gebedslys oopmaak."
+      },
+      "prayer-add": {
+        "label": "Gebed byvoeg",
+        "description": "Die skerm vir die byvoeging van 'n gebed oopmaak, opsioneel vooraf ingevul.",
+        "params": {
+          "title": {
+            "label": "Gebedstitel",
+            "placeholder": "bv. Vir ons gemeenskap"
+          },
+          "description": {
+            "label": "Beskrywing"
+          },
+          "usfm": {
+            "label": "Skrifferwysing",
+            "placeholder": "bv. JHN.3.16"
+          }
+        }
+      },
+      "guided-prayer": {
+        "label": "Geleide gebed",
+        "description": "Die geleide gebed van vandag oopmaak (guide_id 1).",
+        "notes": "Slegs guide_id 1 (Geleide Gebed) is tans in gebruik.",
+        "params": {
+          "GUIDE_ID": {
+            "label": "Gids-ID",
+            "hint": "Gebruik 1 vir Geleide Gebed. Geen ander gids-ID's is tans in gebruik nie.",
+            "placeholder": "1"
+          },
+          "day_of_year": {
+            "label": "Dag van die jaar",
+            "hint": "'n Spesifieke dag se geleide gebed wys in plaas van vandag se",
+            "placeholder": "bv. 180"
+          }
+        }
+      },
+      "guided-scripture": {
+        "label": "Geleide Skrif (vandag)",
+        "description": "Die geleide Skrifverhaal van vandag oopmaak.",
+        "params": {
+          "cohort": {
+            "label": "Groep",
+            "hint": "Gee \"kids\" om die Kinder-Bybelervaring-verhaal te wys"
+          }
+        }
+      },
+      "guided-scripture-id": {
+        "label": "Spesifieke geleide Skrif",
+        "description": "'n Spesifieke geleide Skrifverhaal per ID oopmaak.",
+        "params": {
+          "STORY_ID": {
+            "label": "Verhaal-ID",
+            "placeholder": "bv. 12345"
+          }
+        }
+      },
+      "votd": {
+        "label": "Vers van die dag",
+        "description": "Die aansig van die Vers van die dag oopmaak.",
+        "warning": "Werk nie op Android nie. Fout: BA-7285 (VOTD-druk-kennisgewing open grys skerm)."
+      },
+      "votd-image-share": {
+        "label": "Vers-prentjie deel",
+        "description": "Die deel/stoor-blad vir 'n spesifieke vers-prentjie oopmaak.",
+        "params": {
+          "LANGUAGE_TAG": {
+            "label": "Taal-etiket",
+            "placeholder": "bv. af"
+          },
+          "USFM": {
+            "label": "Skrifferwysing",
+            "placeholder": "bv. JHN.3.16"
+          },
+          "IMAGE_ID": {
+            "label": "Prent-ID",
+            "placeholder": "bv. 42"
+          }
+        }
+      },
+      "giving": {
+        "label": "Gee",
+        "description": "Die gee-aansig oopmaak, opsioneel met fonds, frekwensie en bedrag vooraf ingevul.",
+        "params": {
+          "fund": {
+            "label": "Fonds"
+          },
+          "frequency": {
+            "label": "Frekwensie"
+          },
+          "amount": {
+            "label": "Bedrag",
+            "placeholder": "bv. 25"
+          }
+        }
+      },
+      "giving-history": {
+        "label": "Gee-geskiedenis",
+        "description": "Die gee-geskiedenis oopmaak, opsioneel gefilterd per jaar.",
+        "notes": "?year= werk op iOS maar nie op Android of web nie. Die web wys geskiedenis selfs sonder aanmelding sonder enige terugvoer.",
+        "params": {
+          "year": {
+            "label": "Jaar",
+            "hint": "Die year-parameter werk slegs op iOS; word op Android en web geïgnoreer",
+            "placeholder": "bv. 2025"
+          }
+        }
+      },
+      "giving-scheduled": {
+        "label": "Geplande gee",
+        "description": "Die bestuurder vir herhalende gee oopmaak.",
+        "notes": "Wys geen aanduiding van afgemelde toestand wanneer sonder verifikasie besoek word nie."
+      },
+      "giving-impact": {
+        "label": "Gee-impak",
+        "description": "Die Gee-impak-bladsy oopmaak."
+      },
+      "giving-donate": {
+        "label": "Gee — /donate (verouderd)",
+        "description": "Verouderde /donate-pad wat in ou blogplasings gebruik word.",
+        "notes": "Nie meer deur Bemarking gebruik nie. Kan steeds in ou blogplasings voorkom.",
+        "params": {
+          "fund": {
+            "label": "Fonds"
+          },
+          "frequency": {
+            "label": "Frekwensie"
+          },
+          "amount": {
+            "label": "Bedrag",
+            "placeholder": "bv. 25"
+          }
+        }
+      },
+      "connections": {
+        "label": "Vriende byvoeg",
+        "description": "Die aansig vir die byvoeging van vriende / verbindings oopmaak."
+      },
+      "community": {
+        "label": "Gemeenskap",
+        "description": "Die gemeenskapaansig oopmaak."
+      },
+      "friends": {
+        "label": "Vriende",
+        "description": "Die vriendeaansig oopmaak."
+      },
+      "badges": {
+        "label": "Kentekens",
+        "description": "Die kentekenaansig oopmaak."
+      },
+      "share-app": {
+        "label": "Program deel",
+        "description": "Die deel-aansig van die YouVersion-program oopmaak."
+      },
+      "today": {
+        "label": "Vandag-voer / Program oopmaak",
+        "description": "Die Vandag-voer oopmaak (of die program-aflaaibladsy op die web)."
+      },
+      "discover": {
+        "label": "Ontdek",
+        "description": "Die Ontdek-aansig oopmaak."
+      },
+      "blog-en": {
+        "label": "Blog (Engels)",
+        "description": "Die Engelse YouVersion-blog oopmaak, opsioneel na 'n spesifieke plasing.",
+        "params": {
+          "p": {
+            "label": "Blog-plasing-ID",
+            "placeholder": "bv. 12345"
+          }
+        }
+      },
+      "blog-intl": {
+        "label": "Blog (internasionaal)",
+        "description": "Die YouVersion-blog in 'n spesifieke taal oopmaak, opsioneel na 'n plasing.",
+        "params": {
+          "LANGUAGE_TAG": {
+            "label": "Taal-etiket",
+            "placeholder": "bv. af"
+          },
+          "p": {
+            "label": "Blog-plasing-ID",
+            "placeholder": "bv. 12345"
+          }
+        }
+      },
+      "explore-churches": {
+        "label": "Kerkaansig",
+        "description": "Die kerkaansig in Ontdek oopmaak."
+      },
+      "explore-churches-near-me": {
+        "label": "Kerke naby my",
+        "description": "Die aansig van Kerke naby my oopmaak."
+      },
+      "in-app-share-plan": {
+        "label": "Planne-met-vriende-deelskakel",
+        "description": "In-program gegenereerde skakel om iemand na 'n Planne-met-vriende-plan te nooi.",
+        "notes": "Deur Firebase-agterkant gegenereer. Wys die uitnodigende gebruiker en die uitgenodigde plan.",
+        "params": {
+          "UUID": {
+            "label": "Uitnodiging-UUID",
+            "placeholder": "UUID van Firebase-agterkant"
+          },
+          "PLAN_ID": {
+            "label": "Plan-ID",
+            "placeholder": "bv. 60325"
+          }
+        }
+      },
+      "organization-page": {
+        "label": "Organisasiebladsy",
+        "description": "'n Spesifieke organisasie-/kerkverteenwoordigerbladsy oopmaak.",
+        "params": {
+          "ORGANIZATION_ID": {
+            "label": "Organisasie-ID",
+            "placeholder": "bv. 5923a1f7-cf0a-4832-9bcc-b88aca5c514a"
+          }
+        }
+      },
+      "organizations-following": {
+        "label": "Gevolg organisasies",
+        "description": "Die aansig van die gebruiker se gevolg organisasies oopmaak."
+      },
+      "share-plan-link": {
+        "label": "Plan-deelskakel",
+        "description": "Deelbare skakel na 'n spesifieke leesplan.",
+        "params": {
+          "PLAN_ID": {
+            "label": "Plan-ID",
+            "placeholder": "bv. 60325"
+          }
+        }
+      },
+      "notifications-inbox": {
+        "label": "Kennisgewing-inkassie",
+        "description": "Die kennisgewing-inkassie in die program oopmaak.",
+        "notes": "Gebruik eerder https://bible.com/settings vir e-pos-skakels."
+      },
+      "notifications-settings": {
+        "label": "Kennisgewinginstellings",
+        "description": "Die kennisgewinginstellings oopmaak.",
+        "notes": "Gebruik eerder https://bible.com/settings vir e-pos-skakels."
+      },
+      "settings-language": {
+        "label": "Taalinstellings",
+        "description": "Die taalinstellings oopmaak (program-koppelvlak, Bybelteks en plan-taalkeusers).",
+        "notes": "Bible.com gee 'n 404-fout op hierdie pad."
+      },
+      "settings-main": {
+        "label": "Instellings",
+        "description": "Die hoofinstellingsaansig oopmaak."
+      },
+      "settings-kids": {
+        "label": "Kinder-Bybelervaring-instellings",
+        "description": "Die Kinder-Bybelervaring-instelling oopmaak.",
+        "notes": "Gedrag verskil tussen iOS en Android. Kan met toekomstige Modus 1-veranderinge verouderd raak."
+      },
+      "help": {
+        "label": "Hulp",
+        "description": "Die YouVersion-hulpwerf oopmaak."
+      },
+      "privacy": {
+        "label": "Privaatheidsbeleid",
+        "description": "Die privaatheidsbeleid-bladsy oopmaak."
+      },
+      "terms": {
+        "label": "Gebruiksvoorwaardes",
+        "description": "Die gebruiksvoorwaardes-bladsy oopmaak."
+      },
+      "votd-subscription": {
+        "label": "VOTD-intekening",
+        "description": "Die VOTD-kennisgewinginstellings oopmaak, opsioneel met 'n kennisgewingteken.",
+        "notes": "Teken werk nie op die web-terugval nie; vereis steeds herverifikasie.",
+        "params": {
+          "token": {
+            "label": "Kennisgewingteken",
+            "placeholder": "kennisgewingteken"
+          }
+        }
+      },
+      "unsubscribe": {
+        "label": "Uitskryf",
+        "description": "Uitskryf van e-poscommunikasies.",
+        "params": {
+          "product": {
+            "label": "Produk"
+          },
+          "type": {
+            "label": "E-pos-tipe"
+          },
+          "token": {
+            "label": "Kennisgewingteken",
+            "placeholder": "kennisgewingteken"
+          }
+        }
+      },
+      "unsubscribe-manage": {
+        "label": "Uitskrywing bestuur",
+        "description": "Die volledige uitskrywingbestuurbladsy oopmaak.",
+        "params": {
+          "token": {
+            "label": "Kennisgewingteken",
+            "hint": "Verifieer outomaties wanneer teenwoordig",
+            "placeholder": "kennisgewingteken"
+          }
+        }
+      },
+      "share-app-link": {
+        "label": "Program-deelskakel",
+        "description": "In-program gegenereerde skakel om die program te deel of 'n vriend by te voeg (presiese URL-pad onbekend).",
+        "notes": "Die presiese URL-padsegmente is onbekend — deur die program gegenereer. Behandel as verwysing slegs."
+      },
+      "bafk-landing-ba": {
+        "label": "BAFK-landers (via BA)",
+        "description": "Die BAFK-landers binne die hoof Bybel-program oopmaak.",
+        "notes": "Maak binne die hoof BA oop, nie in BAFK self nie."
+      },
+      "bafk-website": {
+        "label": "BAFK-webwerf",
+        "description": "Die BAFK-webwerf in 'n ingeboude blaaier oopmaak.",
+        "notes": "Maak binne die hoof BA oop, nie in BAFK self nie."
+      },
+      "bafk-open": {
+        "label": "BAFK oopmaak",
+        "description": "Die BAFK-program oopmaak."
+      },
+      "bafk-story": {
+        "label": "Spesifieke BAFK-verhaal",
+        "description": "'n Spesifieke verhaal in BAFK oopmaak.",
+        "params": {
+          "STORY_ID": {
+            "label": "Verhaal-ID",
+            "placeholder": "bv. 123"
+          }
+        }
+      },
+      "bal-votd": {
+        "label": "BAL: Vandag / VOTD deel",
+        "description": "Vandag-aansig van BAL. Gee share=true om die VOTD-deelblad te oopmaak.",
+        "notes": "BAL gebruik 'n sleutel/waarde-paar: sleutel = \"route\", waarde = hierdie URL-sjabloon. 200-karakter-limiet op die waarde.",
+        "params": {
+          "share": {
+            "label": "Deelblad oopmaak"
+          }
+        }
+      },
+      "bal-reader": {
+        "label": "BAL: Leser",
+        "description": "Leser-aansig van BAL. Gee opsioneel 'n USFM-verwysing.",
+        "notes": "BAL gebruik 'n sleutel/waarde-paar: sleutel = \"route\", waarde = hierdie URL-sjabloon. 200-karakter-limiet. USFM-reekse word nie ondersteun nie — gebruik die +-notasie.",
+        "params": {
+          "reference": {
+            "label": "USFM-verwysing",
+            "hint": "BAL ondersteun nie reekse (JHN.1.1-5) nie — gebruik die formaat JHN.1.1+JHN.1.2",
+            "placeholder": "bv. JHN.3.16"
+          },
+          "version": {
+            "label": "Weergawe",
+            "hint": "Gee 0 om die gebruiker se huidige weergawe te behou",
+            "placeholder": "0"
+          }
+        }
+      },
+      "bal-guides": {
+        "label": "BAL: Gidse",
+        "description": "Gidse-aansig van BAL.",
+        "notes": "BAL gebruik 'n sleutel/waarde-paar: sleutel = \"route\", waarde = hierdie URL-sjabloon. 200-karakter-limiet."
+      },
+      "bal-profile": {
+        "label": "BAL: Profiel",
+        "description": "Profiel-aansig van BAL.",
+        "notes": "BAL gebruik 'n sleutel/waarde-paar: sleutel = \"route\", waarde = hierdie URL-sjabloon. 200-karakter-limiet."
+      },
+      "tx-badge-earned": {
+        "label": "Kenteken verdien / Vlak verhoog",
+        "description": "Transaksioneel: skakel na die gebruiker se kentekentoekenningsbladsy (gebeure badge_earned, badge_leveled_up)."
+      },
+      "tx-contact-joined": {
+        "label": "Kontak aangesluit",
+        "description": "Transaksioneel: skakel na die nuwe kontak se profiel (gebeurtenis contact_joined)."
+      },
+      "tx-friendship-accept": {
+        "label": "Vriendskap aanvaar",
+        "description": "Transaksioneel: skakel na die vriend se profiel (gebeurtenis friendships_accept)."
+      },
+      "tx-friendship-offer": {
+        "label": "Vriendskapversoek",
+        "description": "Transaksioneel: skakel na die aanbiedende gebruiker se profiel (gebeurtenis friendships_offer)."
+      },
+      "tx-friendship-pending": {
+        "label": "Vriendskap hangende",
+        "description": "Transaksioneel: skakel na vriendskapversoeke (gebeurtenis friendships_pending).",
+        "notes": "Terugval gaan tans na Bible.com/app."
+      },
+      "tx-org-post": {
+        "label": "Organisasieplasing",
+        "description": "Transaksioneel: skakel na 'n organisasieplasing (gebeurtenis organizations_post)."
+      },
+      "tx-plans-friends-action": {
+        "label": "Planne-met-vriende-aksie",
+        "description": "Transaksioneel: dinamiese URL van Braze-data (gebeure plans_with_friends_accepted, _comment, _invitation)."
+      },
+      "tx-my-plans": {
+        "label": "My planne (transaksioneel)",
+        "description": "Transaksioneel: skakel na My planne (gebeure plans_with_friends_start_date_changed, my planne bekyk)."
+      },
+      "tx-prayer": {
+        "label": "Gebedkennisgewings",
+        "description": "Transaksioneel: skakel na 'n spesifieke gebed (gebeure prayers_answered, _archived, _commented, _prayed_for_you, _shared, _updated)."
+      },
+      "tx-today": {
+        "label": "Vandag (VOTD-kommentaar)",
+        "description": "Transaksioneel: skakel na die Vandag-voer (gebeurtenis votd_comment_added)."
+      },
+      "tx-yv4c-plan": {
+        "label": "YV4C Uitgesoekte plan",
+        "description": "Transaksioneel: dinamiese plan-URL van Braze (gebeurtenis yv4c_featured_plan)."
+      },
+      "tx-forgot-password": {
+        "label": "Wagwoord vergeet",
+        "description": "Transaksioneel: wagwoordterugstelskakel (AmbulanceForgotPassword-e-pos)."
+      }
+    }
+  },
+  "nav": {
+    "deeplinks": "Deeplinks",
+    "planCollections": "Planversamelings",
+    "tutorials": "Tutoriale",
+    "apiDocs": "API-dokumentasie",
+    "deeplinkBuilder": "Deeplink-bouer",
+    "prayerBuilder": "Gebedsbouer",
+    "audioBible": "Klankbybel",
+    "deeplinkInventory": "Deeplink-inventaris",
+    "customQr": "Pasgemaakte QR",
+    "sectionDeeplinks": "Deeplinks",
+    "tagline": "YouVersion groei",
+    "fallbackUser": "YouVersion-spanmaat",
+    "logout": "Teken uit",
+    "openMenu": "Maak navigasie-kieslys oop",
+    "closeMenu": "Maak navigasie-kieslys toe",
+    "mainNav": "Hoofnavigasie",
+    "account": "Rekeningkieslys"
+  },
+  "admin": {
+    "token": {
+      "eyebrow": "Admin",
+      "title": "Sessie-inligting",
+      "description": "Wayfinder gebruik nou Auth.js-sessiekoekies in plaas van Firebase ID-tokens.",
+      "loading": "Laai...",
+      "signInPrompt": "Jy moet eers aanmeld om jou huidige sessie te sien.",
+      "goHome": "Gaan na tuis en meld aan",
+      "signedInAs": "Aangemeld as",
+      "emailLabel": "E-pos:",
+      "userIdLabel": "Gebruikers-ID:",
+      "whatChangedHeading": "Wat het verander",
+      "changeNote1": "Admin- en invoerroetes staaf nou deur jou blaaier-sessie. Hulle aanvaar nie meer gekopieerde Firebase ID-tokens nie.",
+      "changeNote2": "As 'n eksterne skrip nog 'n beskermde roete moet bel, moet dit 'n API-sleutelstroom gebruik of opgedateer word om in 'n gestaafde blaaier-konteks te loop."
+    },
+    "notifications": {
+      "eyebrow": "Admin",
+      "title": "Teams-kennisgewingsinstellings",
+      "description": "Stel Microsoft Teams-webhooks op om kennisgewings oor nuwe funksies te ontvang.",
+      "accessDenied": "Jy moet 'n admin wees (@youversion.com-e-pos) om hierdie bladsy te besoek.",
+      "addWebhook": "Voeg webhook by",
+      "sending": "Stuur...",
+      "sendNow": "Stuur kennisgewings nou",
+      "loadingWebhooks": "Laai webhooks...",
+      "emptyState": "Geen webhooks opgestel nie. Klik \"Voeg webhook by\" om te begin.",
+      "unnamedChannel": "Naamlose kanaal",
+      "active": "Aktief",
+      "inactive": "Onaktief",
+      "createdBy": "Geskep deur {by} op {date}",
+      "testing": "Toets...",
+      "test": "Toets",
+      "delete": "Vee uit",
+      "modalTitle": "Voeg Teams-webhook by",
+      "webhookUrlLabel": "Webhook-URL *",
+      "webhookUrlHint": "Kry dit van die Teams-kanaal → ... → Werkvloeie → \"Plaas in 'n kanaal wanneer 'n webhook-versoek ontvang word\"",
+      "channelNameLabel": "Kanaalnaam (opsioneel)",
+      "channelNamePlaceholder": "Ingenieursspan",
+      "add": "Voeg by",
+      "alertUrlRequired": "Webhook-URL is vereis",
+      "errorLoadWebhooks": "Kon nie webhooks laai nie",
+      "confirmDelete": "Is jy seker jy wil hierdie webhook uitvee?",
+      "confirmSend": "Stuur kennisgewings oor nuwe funksies van die afgelope week na alle aktiewe webhooks?",
+      "alertTestSuccess": "Toets-kennisgewing suksesvol gestuur!",
+      "alertSendSuccess": "Kennisgewings suksesvol gestuur!"
+    }
+  },
+  "books": {
+    "GEN": "Genesis",
+    "EXO": "Eksodus",
+    "LEV": "Levitikus",
+    "NUM": "Numeri",
+    "DEU": "Deuteronomium",
+    "JOS": "Josua",
+    "JDG": "Rigters",
+    "RUT": "Rut",
+    "1SA": "1 Samuel",
+    "2SA": "2 Samuel",
+    "1KI": "1 Konings",
+    "2KI": "2 Konings",
+    "1CH": "1 Kronieke",
+    "2CH": "2 Kronieke",
+    "EZR": "Esra",
+    "NEH": "Nehemia",
+    "EST": "Ester",
+    "JOB": "Job",
+    "PSA": "Psalms",
+    "PRO": "Spreuke",
+    "ECC": "Prediker",
+    "SNG": "Hooglied",
+    "ISA": "Jesaja",
+    "JER": "Jeremia",
+    "LAM": "Klaagliedere",
+    "EZK": "Esegiel",
+    "DAN": "Daniel",
+    "HOS": "Hosea",
+    "JOL": "Joel",
+    "AMO": "Amos",
+    "OBA": "Obadja",
+    "JON": "Jona",
+    "MIC": "Miga",
+    "NAM": "Nahum",
+    "HAB": "Habakuk",
+    "ZEP": "Sefanja",
+    "HAG": "Haggai",
+    "ZEC": "Sagaria",
+    "MAL": "Maleagi",
+    "MAT": "Matteus",
+    "MRK": "Markus",
+    "LUK": "Lukas",
+    "JHN": "Johannes",
+    "ACT": "Handelinge",
+    "ROM": "Romeine",
+    "1CO": "1 Korinthiers",
+    "2CO": "2 Korinthiers",
+    "GAL": "Galasiers",
+    "EPH": "Efesiers",
+    "PHP": "Filippense",
+    "COL": "Kolossense",
+    "1TH": "1 Thessalonicense",
+    "2TH": "2 Thessalonicense",
+    "1TI": "1 Timoteus",
+    "2TI": "2 Timoteus",
+    "TIT": "Titus",
+    "PHM": "Filemon",
+    "HEB": "Hebreers",
+    "JAS": "Jakobus",
+    "1PE": "1 Petrus",
+    "2PE": "2 Petrus",
+    "1JN": "1 Johannes",
+    "2JN": "2 Johannes",
+    "3JN": "3 Johannes",
+    "JUD": "Judas",
+    "REV": "Openbaring"
+  },
+  "braze": {
+    "endpoints": {
+      "plan-collections": {
+        "label": "/api/braze/plans/{planId}/collections",
+        "description": "Lys versamelingstelle wat 'n plan bevat",
+        "params": {
+          "planId": {
+            "label": "Plan-ID",
+            "placeholder": "{{custom_attribute.${plan_day_last_plan_id}}}"
+          }
+        }
+      },
+      "plan-in-set": {
+        "label": "/api/braze/plans/{planId}/sets/{setId}",
+        "description": "Kyk of 'n plan aan 'n versamelingstel behoort",
+        "params": {
+          "planId": {
+            "label": "Plan-ID",
+            "placeholder": "{{custom_attribute.${plan_day_last_plan_id}}}"
+          },
+          "setId": {
+            "label": "Stel-ID",
+            "placeholder": "2"
+          }
+        }
+      },
+      "plan-details": {
+        "label": "/api/braze/plans/details/{id}",
+        "description": "Haal planmetadata van YouVersion op",
+        "params": {
+          "id": {
+            "label": "Plan-ID",
+            "placeholder": "{{custom_attribute.${plan_day_last_plan_id}}}"
+          }
+        }
+      },
+      "validate-set": {
+        "label": "/api/braze/plans/collections/validate/{setId}",
+        "description": "Bevestig dat 'n versamelingstel bestaan",
+        "params": {
+          "setId": {
+            "label": "Stel-ID",
+            "placeholder": "2"
+          }
+        }
+      },
+      "collections-by-set": {
+        "label": "/api/braze/plans/collections/{setId}",
+        "description": "Kry versamelings van 'n stel gegroepeer per taal",
+        "params": {
+          "setId": {
+            "label": "Stel-ID",
+            "placeholder": "2"
+          }
+        }
+      },
+      "languages": {
+        "label": "/api/braze/plans/languages",
+        "description": "Lys beskikbare taalmerkers en saamgestelde stelle",
+        "params": {}
+      },
+      "version": {
+        "label": "/api/version?id={id}",
+        "description": "Valideer 'n Bybelweergawe-ID",
+        "params": {
+          "id": {
+            "label": "Weergawe-ID",
+            "placeholder": "111"
+          }
+        }
+      }
+    }
+  },
+  "languages": {
+    "names": {
+      "en": "Engels",
+      "es": "Spaans",
+      "fr": "Frans",
+      "pt": "Portugees",
+      "de": "Duits",
+      "it": "Italiaans",
+      "nl": "Nederlands",
+      "ru": "Russies",
+      "ja": "Japannees",
+      "ko": "Koreaans",
+      "zh": "Chinees",
+      "ar": "Arabies",
+      "af": "Afrikaans",
+      "sw": "Swahili",
+      "zu": "Zoeloe",
+      "xh": "Xhosa",
+      "yo": "Yoruba",
+      "ig": "Igbo",
+      "sn": "Shona",
+      "mg": "Malgassies",
+      "am": "Amharies",
+      "so": "Somalies",
+      "rw": "Kinyarwanda",
+      "nd": "Noord-Ndebele",
+      "tn": "Tswana",
+      "pl": "Pools",
+      "ro": "Roemeens",
+      "uk": "Oekraïens",
+      "cs": "Tsjeggies",
+      "sk": "Slowaaks",
+      "hu": "Hongaars",
+      "bg": "Bulgaars",
+      "hr": "Kroaties",
+      "sr": "Serwies",
+      "sl": "Sloweens",
+      "mk": "Masedonies",
+      "sq": "Albanees",
+      "el": "Grieks",
+      "tr": "Turks",
+      "da": "Deens",
+      "sv": "Sweeds",
+      "no": "Noors",
+      "fi": "Fins",
+      "is": "Yslannds",
+      "lt": "Litaus",
+      "lv": "Letties",
+      "et": "Estnies",
+      "be": "Wit-Russies",
+      "cy": "Wallies",
+      "ga": "Iers",
+      "gl": "Galisies",
+      "ca": "Katalaans",
+      "eu": "Basks",
+      "fo": "Feroëes",
+      "hi": "Hindi",
+      "th": "Thais",
+      "vi": "Viëtnamees",
+      "id": "Indonesies",
+      "ms": "Maleis",
+      "tl": "Tagalog",
+      "ta": "Tamilies",
+      "te": "Telugu",
+      "ml": "Malayalam",
+      "kn": "Kannada",
+      "mr": "Marathi",
+      "bn": "Bengaals",
+      "pa": "Punjabi",
+      "gu": "Gujarati",
+      "ur": "Oerdoe",
+      "fa": "Persies",
+      "he": "Hebreeus",
+      "hy": "Armeens",
+      "ka": "Georgies",
+      "az": "Aserbeidjaans",
+      "km": "Khmer",
+      "lo": "Laotiaans",
+      "my": "Birmaans",
+      "mn": "Mongools",
+      "si": "Sinhala",
+      "ne": "Nepalees",
+      "ht": "Haïtiaanse Kreools",
+      "tw": "Twi",
+      "ti": "Tigrinya",
+      "kmr": "Kurmanji Koerdies",
+      "ku": "Koerdies",
+      "gn": "Guarani",
+      "zh_CN": "Chinees (Vereenvoudig)",
+      "zh_TW": "Chinees (Tradisioneel)",
+      "zh_HK": "Chinees (Hong Kong)",
+      "pt_PT": "Portugees (Portugal)",
+      "pt_BR": "Portugees (Brasilië)",
+      "es_ES": "Spaans (Spanje)",
+      "es_LA": "Spaans (Latyns-Amerika)",
+      "en_US": "Engels (VSA)",
+      "en_GB": "Engels (Verenigde Koninkryk)",
+      "fr_CA": "Frans (Kanada)",
+      "ku_IQ": "Koerdies (Irak)",
+      "my_MM": "Birmaans (Mianmar)"
+    },
+    "displayModes": {
+      "language_locale": "Taal (streek)",
+      "language_only": "Slegs taal",
+      "locale_only": "Slegs streek",
+      "locale_language": "Streek (taal)"
+    }
+  },
+  "theme": {
+    "label": "Tema",
+    "light": "Lig",
+    "dark": "Donker",
+    "system": "Stelsel"
+  },
+  "versions": {
+    "manageHeading": "Bestuur my weergawes",
+    "emptyState": "Nog geen weergawes gestoor nie.",
+    "edit": "Wysig",
+    "delete": "Verwyder",
+    "deleting": "...",
+    "addVersion": "Voeg weergawe by",
+    "modal": {
+      "editHeading": "Wysig weergawe",
+      "addHeading": "Voeg weergawe by",
+      "versionIdLabel": "Weergawe-ID",
+      "displayNameLabel": "Vertoonnaam",
+      "displayNamePlaceholder": "bv., NIV",
+      "versionIdPlaceholder": "bv., 111",
+      "versionIdHint": "Die bible.com-weergawe-ID (gevind in URL soos bible.com/bible/<strong>111</strong>/JHN.3.16)",
+      "saving": "Stoor...",
+      "adding": "Besig om by te voeg...",
+      "errorNameRequired": "Vertoonnaam is verpligtend",
+      "errorIdRequired": "Weergawe-ID is verpligtend",
+      "errorInvalidId": "Ongeldige weergawe-ID",
+      "errorFailedSave": "Kon nie weergawe stoor nie",
+      "errorFailedAdd": "Kon nie weergawe byvoeg nie"
+    }
+  },
+  "usfm": {
+    "versesLabel": "Vers(e)",
+    "versesHelper": "Bou 'n passasieverwysing visueel en voeg dit in die deeplink in.",
+    "bibleVersionLabel": "Bybelweergawe",
+    "bookLabel": "Boek",
+    "bookSelectDefault": "Kies boek",
+    "chapterLabel": "Hoofstuk",
+    "chapterPlaceholder": "bv. 3",
+    "verseStartLabel": "Beginvers",
+    "verseStartPlaceholder": "bv. 16",
+    "verseEndLabel": "Eindvers (opsioneel)",
+    "verseEndPlaceholder": "bv. 18",
+    "resetButton": "Herstel"
+  },
+  "error": {
+    "heading": "Iets het verkeerd gegaan",
+    "body": "ʼn Onverwagte fout het voorgekom. Probeer asseblief weer.",
+    "errorIdPrefix": "Fout-ID:",
+    "tryAgain": "Probeer weer"
+  },
+  "brazeLiquid": {
+    "heading": "Braze Liquid-bouer",
+    "description": "Genereer <code>connected_content</code>-fragmente vir Braze-veldtogte. Gebruik openbare kas-eerste afleweringsroetes onder <code>/api/braze/plans/*</code>.",
+    "endpointLabel": "Eindpunt",
+    "multiSetModeLabel": "Multi-stel-modus",
+    "multiSetModeDesc": "Genereer een blok per stel-ID met 'n gekombineerde if/elsif/else-voorwaardelike.",
+    "setIdsLabel": "Stel-ID's",
+    "addButton": "Voeg by",
+    "setIdSelectDefault": "— kies 'n stel —",
+    "postSetIdLabel": "set_id",
+    "postTargetLangsLabel": "target_langs",
+    "postTargetLangsPlaceholder": "en, es, fr",
+    "postTargetLangsSubtle": "Komma-geskeide taalcodes",
+    "postPlanLimitLabel": "plan_limit",
+    "postPlanArrayLimitLabel": "plan_array_limit",
+    "saveVarLabel": "Gestoorde veranderlike naam",
+    "saveVarSubtle": "Verwys as <code>{varName}</code> in jou boodskap.",
+    "generatedLiquidLabel": "Gegenereerde Liquid",
+    "liquidEmptyState": "— kies 'n eindpunt en vul die velde hierbo in —"
+  }
+}
