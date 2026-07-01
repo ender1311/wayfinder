@@ -7,12 +7,19 @@ import {
 } from "@/lib/server/rate-limiter";
 import { timingSafeEqualStrings } from "@/lib/security/constant-time";
 
-const authProxy = authkitProxy();
+// Public demo: skip WorkOS entirely. Evaluated at module load so authkitProxy()
+// (which requires WorkOS env at construction) is never called in demo mode.
+const DEMO = process.env.DEMO_MODE === "true";
+const authProxy = DEMO ? null : authkitProxy();
 
 export default async function proxy(
   request: NextRequest,
   event: NextFetchEvent,
 ) {
+  if (DEMO || !authProxy) {
+    return NextResponse.next();
+  }
+
   const { pathname } = request.nextUrl;
 
   // Only apply rate limiting to API routes

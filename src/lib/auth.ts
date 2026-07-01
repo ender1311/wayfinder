@@ -1,4 +1,5 @@
 import { withAuth } from "@workos-inc/authkit-nextjs";
+import { isDemoMode } from "@/lib/demo";
 
 export const ALLOWED_DOMAINS = [
   "@youversion.com",
@@ -21,6 +22,19 @@ export interface Session {
 }
 
 export async function auth(): Promise<Session | null> {
+  // Public demo: return a stub session without calling withAuth (the AuthKit
+  // middleware is bypassed in demo mode, so withAuth would throw).
+  if (isDemoMode()) {
+    return {
+      user: {
+        id: "demo-user",
+        email: "demo@youversion.com",
+        name: "Demo User",
+        image: null,
+      },
+    };
+  }
+
   const { user } = await withAuth();
 
   if (!user) {

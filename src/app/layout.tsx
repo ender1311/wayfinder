@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import { Inter } from 'next/font/google';
 import { withAuth } from '@workos-inc/authkit-nextjs';
+import { isDemoMode } from '@/lib/demo';
 import { NextIntlClientProvider } from 'next-intl';
 import { getLocale, getMessages } from 'next-intl/server';
 import { AppProviders } from '@/providers/AppProviders';
@@ -34,7 +35,11 @@ export const viewport: Viewport = {
 };
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
-  const auth = await withAuth();
+  // Public demo: skip WorkOS (middleware bypassed). The client AuthProvider
+  // supplies the demo user via NEXT_PUBLIC_DEMO_MODE.
+  const auth = isDemoMode()
+    ? ({ user: null } as Awaited<ReturnType<typeof withAuth>>)
+    : await withAuth();
   const { accessToken: _accessToken, ...initialAuth } = auth;
   const locale = await getLocale();
   const messages = await getMessages();
