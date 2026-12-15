@@ -99,7 +99,7 @@ You are accountable for long-term health, not just the current ticket.
 ```bash
 # Full automated workflow
 ~/.claude/scripts/auto-ship.sh
-# → push → find/create MR → wait for CI → check Greptile → merge
+# → push → find/create MR → wait for CI → merge
 ```
 
 Manual steps if needed:

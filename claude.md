@@ -256,10 +256,7 @@ bun run lint:fix     # ESLint auto-fix
 bun run format       # Prettier
 
 # Shipping
-~/.claude/scripts/auto-ship.sh           # Push → create MR → wait for CI → check Greptile → merge
-~/.claude/scripts/merge-when-resolved.sh # Poll until all Greptile threads are resolved, then merge
-                                         # Usage: merge-when-resolved.sh [MR_IID] [max_minutes]
-                                         # Auto-detects MR from current branch if IID omitted
+~/.claude/scripts/auto-ship.sh           # Push → create MR → wait for CI → merge
 ```
 
 ## Dependency Policy
